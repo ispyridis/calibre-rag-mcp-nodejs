@@ -1,0 +1,17 @@
+{
+  "id": "chunk_127",
+  "text": "FORI•lTONMP \n10770 IF !MPR>2 THEN 10840 \n10780 PRINT USING\"\n######.### iiii##.II#II';J;LN(I);LM(l); \n10790 \nIF BP- 0  OR ELU> 1. 1 THEN PRINT:GOTO 10840 \n10800 \nIF COMB(I)=O AND ELU< 1.1 THEN PRINT' d'Execution' \n10810 IF COMB(!)* 1 THEN PRINT \" Quasi-Permanente' \n10820 IF COMB(l)•2 THEN PRINT\" Frequente' \n1 0830 IF COMB(l)-3 THEN PRINT \"  Rare' \n10840 IF IMPR< 2 THEN 10910 \n10850 LPR!NT USING\"## \n11#1111.### #II#II.###';I;LN(I);LM(I); \n10860 \nIFBP•OORELU>l.1 THENLPRINT:GOTO 10910 \n10870 \nIF COMB(I)=O AND ELU<l.l THEN LPRINT' d 'Execution' \nI 0880 IF COMB(I)= 1 THEN LPRINT \" Quasi-Permanente' \n10890 IF COMB(I)• 2 THEN LPRINT\" Frequente\" \n10900 IF COMB<0-3 THEN LPR!NT\" Rare\" \n10910 NEXT! \n10920 IF BP>O AND !MPR<3 THEN PR!NT:PRINT USING\"Moment du aux Charges Permanentes • 1111.#11# \nMNm\";MGP \n10930 IF BP>O AND !MPR>1 THEN LPRINT:LPRINT USING'Moment du aux Charges Permanentes • 11#.11## \nMNm';MGP \n10940 RETURN \n10950REM \n10960 REM \nRepetition des Donnees Aciers \n405 \n\n10970 IF SORTI-4 THEN 11180",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 127,
+    "line_start": 4163,
+    "line_end": 4195,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

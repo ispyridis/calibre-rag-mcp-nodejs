@@ -1,0 +1,17 @@
+{
+  "id": "chunk_682",
+  "text": "/8 + 1,5 X 2 X 4/4 = 13 37 kNm/m pour un metre \ne argeur. ' \nMoment \nreduit: ll = M'utl (b di crbu) = 0,01337 I (0,06\n2 \nX 17) = 0,2185 < 0,37 \nBras de levier: z\n1 \n= 0,5 d\n1 \n(1 + J1-2f.l.) = 0,05251 tn \nAc~er n~cessaire: A'st = M'utl (Zt <rsu) = 0,01337 X 10\n4\n/ \n(0,05251 X 434,8) = 5,86 cm\n2 \nActer necessaire pour reprendre Ies seules charges permanentes \ng + 8 · \nMul = 1,35 (1,88 + 1,96)L\n2\nf8 = 10 37 kNm/m \n1 \n2 \n· \nll = 0,1694 , \nZt = 0,05439 m \nAst = 4,38 cm\n2 \n690 \nDaile entiere avec charges d'exploitation q\n2 \n= 1,5 q\n2 \nL\n2 \n18 = 1,5 x 2,5 X 4\n2 \nI 8 = 7,5 kNm/m \n~:,ZMu\n2\n1 (b di crbJ = 0,0751 (0,14\n2 \nX 14,17) = 0,027 .. \n= 0 5,; (1 + J1-2f.l.) = 0,5 X 0,14 (I + J1-2 X 0,027) = 0,1381 m \nZ2 ' \"'2 2 \nA \n= M \n2\n1 (z\n2 \n<rsu) = 1,25 em \ns2 u , _ 2 \nSection d'acier totale :As= Max [A st ; Ast + Aszl -5,86 em \n8.4.3. Verification des contraintes en ELS \nPredalle seule avec charge de chantier \nM' \n1 \n= (g\n1 \n+ 8z) L\n2\n18 + Q\n1 \nLl4 = 7,68 + 2 = 9,68 kNmfm \nModule d'Young du beton de predalle: E\n1 \n= 11 000 V3f5 = 34 180 MPa \nModule",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 682,
+    "line_start": 24031,
+    "line_end": 24098,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

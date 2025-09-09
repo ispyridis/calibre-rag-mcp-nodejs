@@ -1,0 +1,17 @@
+{
+  "id": "chunk_569",
+  "text": "1470 X•XR(l) \n1480 GOSUB 1600 \n1490 \nNEXT! \n1500 FOR !•1 TO NC \n1510 X•XC(I) \n1520 FORJ1•1TONR \n1530 IF XR(J1)•X lllEN 1560 \n1540 NEXT J1 \n1550 GOSUB 1600 \n643 \n\n1560NEXTI \n1570 \n1•99:X•L:GOSUB 1600 \n1580 PRINT \n1590RETURN \n1600 \nXVG• O:XVD- O:XMG• O:XMD• O:XROT• O:XFL• O \n1610 GOSUB 1750 'Calcul de V . M . Rot. Fleche \n1620 IF 1• 0 THEN XVG- O:XMG- 0 \n1630 IF I - 99 THEN XVD-O:XMD- 0 \n1640 PRINT USlNG\"U U.fU UAifUit fUUitf U.UIIU itUUU \ntitit.Uf\";I;X;XVG;XVD;XMG;XMD;XROT\"1000;XFL\"1000 \n16\n50RETURN \n1~REM----------------------\n1670 REM Calcul des Reactions \n1680 FOR 1•1 TO NR \n1690 RH(I)-A(l.MM+ 1) \n1700 R()(l)- A(NR+I.MM+ 1) \n1710 NEXT I \n1720 RETURN \n1730 REM \n17 40 REM Calcul des Sollicitations et Deformations de la Poutre \n1750FORJ- l TONR \n1760 A-XR(J):P• -RH(J):C--R()(J):GOSUB 2110 \n1770 XVG-XVG+VG:XVD•XVD+VD:XMG-XMG+MG:XMD-XMD+MD \n1780 GOSUB 2210:XROT- XROT+ROT\"P:XFL- XFL+FL\"P \n1790 GOSUB 2310:XROT- XROT+ROT\"C:XFL-XFL+FL\"C \n1800 NEXT J \n1810 FOR J - 1 TO NC \n1820 A - XC(J):P-P(J):C-T(J):GOSUB 2110",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 569,
+    "line_start": 20148,
+    "line_end": 20190,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

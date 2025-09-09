@@ -1,0 +1,17 @@
+{
+  "id": "chunk_354",
+  "text": "4DRLLRUPT \nVoulez-Vous Modifier les Donnees : Oui=l, Non=O =? 0 \nMoment Maximum Aciers paralleles a Ox: m= 67.5666 kNm/m \nVoulez-vous Refaire un autre Passage pour plus de Precision, \nen 1 imitant I 'Amplitude de Variation des Parametres aux Valeurs Suivantes: \nLambda( de 8. 100 a 16.550 \nLambda2 de 4.000 a 7.900 \nLambda3 de 0. 100 a 2.500 \nOui=1 , Non=O =? 1 \nMoment Maximum Aciers parol leles a Ox: m= 68. 0566 kNm/m \nVoulez-vous Refaire un autre Passage pour plus de Precision, \nen limitant I 'Amplitude de Variation des Parametres aux Valeurs Suivantes: \nLambda1 de 10.213 a 14.438 \nLambda2 de 4.000 a 5 .950 \nLambda3 de 0.100 a 1.300 \nOui=1 , Non=O =? 1 \nMoment Maximum Aciers parol leles a Ox: m= 68.5251 kNm/m \nVoulez-vous Refaire un autre Passage pour plus de Precision, \nen 1 imitant I 'Amplitude de Variation des Parametres aux Valeurs Suivantes: \nLambda( de 12.325 a 14.438 \nLambda2 de 4.975 a 5.950 \nLambda3 de 0 . 700 a I . 300 \nOu i = 1 Non=O =? 0 \n6.5.5. Resultats de DALLRUPT \nDONNEES",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 354,
+    "line_start": 12543,
+    "line_end": 12568,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

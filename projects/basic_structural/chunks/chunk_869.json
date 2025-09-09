@@ -1,0 +1,17 @@
+{
+  "id": "chunk_869",
+  "text": "2 \n-«RAYLEIGH» Calcul de Ia periode de vibration propre  des structures suivant Ia \nmethode \nde Rayleigh, calcul au vent suivant NV 65, calcul au seisme suivant PS 69 (p. 164). \n3 \n-  « TASSOL » Calcul de tassement des semelles superficielles en terrains multicouches \n(p. 203). \n4 \n-« SEMDEV » Semelles rectangulaires en flexion deviee -Calcul des contraintes du \nsol-Diagrammes triangulaires ou rectangulaires (p. 216). \n5 -« SEMRECT » Semelles rectangulaires -Dimensionnement et ferraillage (p. 249). \n6-« POUELAS » Poutres sur sol elastique avec ou sans decollement, charges quelconques. \n(Presses des \nPonts) (p. 302). \n7 \n-<< PIEUHOR » Efforts horizontaux sur des tetes de pieux dans un terrain multicouche \n(p. 372). \n8 \n-  «  FLEXCOMP »Flexion composre de sections quelconques. Verification ou courbes \nd'interaction \n(p. 381). \n9 \n-  « SEMPIEUX » Semelles sur pieux. Dimensionnement et ferraillage (p. 435). \n10-« NAVIER »Dalles rectangulaires appuyees sur 4 cotes, chargees sur des rectangles.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 869,
+    "line_start": 32245,
+    "line_end": 32268,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_162",
+  "text": "1 \net ~ = ~ -  a2 \nLe bras de levier vaut : z = 1,3 Max [A-\n1 \n; Ail \nLes angles e. et e2 sont donnes par: \ntg e\n1 \n= z I A-\n1 \net tg e\n2 \n= z I~ \nEffort maximum de traction dans le tirant T = Max[Fp\n1 \ncotg e\n1 \n; FP\n2 \ncotg e\n2\n] \nHauteur utile: \nd = z + 0 avec 0 = T I (2 b CJb) et hauteur totale: h = d + 0,05 \nEffort maximum de compression dans la bielle = Max[Fy\n1\n1 sin e\n1 \n; Fp\n2\n/ sin \nOv \nContrainte maximum de comrression dans Ia bielle au droit du poteau : \nabc= 0,5 Max [Fp\n1\n/ \n(a\n1 \nb sin 9\n1\n); Fp\n2\n/ \n(a\n2 \nb sin\n2 \n9\n2\n)] \nContrainte maximum de compression dans la bielle au droit du pieu : \nl \n1 \nI \n420 \n4 [ Fp1 Fp2 ] \nCJ bp = -  Max · _ _.::..::.:.__ \nn D\n2\nsin \n2\ne  ' D\n2\nsin \n2\ne \nI \nI \nI \nI \n1 1 2 2 \nh. \nFig. 19-Seme/le sur deux pieux avec moment \nFerraillage \nLes armatures pourront etre disposees en paniers en forme de U (Fig.20) ou bien suivant \nles principes courants des poutres (Fig.21). \ne \nFig.20-Ferraillage en paniers \nCadres vert lcaux \nFig.21-Ferraillage variante \"poutre\" \nEXEMPLE: Poteau earn~ centre avec moment \nDonnees:",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 162,
+    "line_start": 5243,
+    "line_end": 5324,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

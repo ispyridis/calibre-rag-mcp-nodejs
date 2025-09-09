@@ -1,0 +1,17 @@
+{
+  "id": "chunk_592",
+  "text": "., \n.. \nFig. 21-Plancher a poutres crois~es 3 x 3 \nSi l'inertie I~ des poutres deportees Lx est faible et que Ly « Lx, on est en droit de enser \nque le fonct10~ement de I' ensemble est celui de nervures de portees Lx reposant f'ur des \n~utr~ de portees Ly. Par contre pour les memes portees Lx et Ly, mais avec des inerties I \ntr~ f~1bles par rapport a lx,ce serait !'inverse. Entre les deux on aurait un plancher a poutr~ \ncrmsees. ' \nLa \nn:che a.u tiers de Ia J>?rlee d'une poutre soumise a deux charges concentrees au tiers et \naux eux-llers de Ia portee est donnee par (voir chapitre 2 cas 4) · \nf=-5PL\n3\n1(162EI) ' . \nAinsi \nl'egalite des fleches entraine : \nRL! (P-R)L; \np \n= \nou \nR = --::---\n11L..,3 \n1+--\n• . • . I..,L~ \nLa ~eacllon R est negligeable si Ie denominateur est tres eleve. Par exemple si \nI\n1\nL.., \n-3> 100. \nI..,L\n1 \n(1) \n~ sera alors d~s Ia configuration poutres nervurees reposant sur des poutres principales. \nmoment maximum dans les nervures \ndeportees Lx vaut M = R Lx 13. \n654",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 592,
+    "line_start": 20926,
+    "line_end": 20961,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

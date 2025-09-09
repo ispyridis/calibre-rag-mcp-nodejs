@@ -1,0 +1,17 @@
+{
+  "id": "chunk_725",
+  "text": "Les goujons peuvent etre soudes de fayon automatique, d'ou l'interet economique de ce \ntype de connecteur. \n9.5.5. Cisaillement et aciers dans Ia dalle \nComme pour une poutre en Te en beton anne,.~ aciers doiv:n~ rep~e~dre Ia moitie de \n!'effort de glissement par unite de longueur (mottle de chaque cote), smt · \nAs IS = 0,5 Vt'Ys I /yk \navec au moins un acier entre chaque connecteur. , . \nL'effort \nde glissement est transmis dans Ia dalle par des bielles a 45o horizontales a parttr \ndes connecteurs. II convient de verifier, comme pour Ies poutres en Te en beton anne, que \nle cisaillement table-nervure convient. \nLe cisaillement moyen vaut 'tm = 0,5 FRd l,(ho ~cr). ·~ \n1 \n. 'Bement maximum \nest \nPour une travee isostatique et des charges reparttes urn. orm~! ~ ctsat . _ \n2 \n't \nIe double du cisaillement moyen (effort tranchant vartant.h~earr~m~~t). ~max-.m· en \nD 'a pres Ie BAEL 91, ce cisaillement maximum 'tmax dmt etre. ~eneur a 0,20 fc, I 'Yb",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 725,
+    "line_start": 25412,
+    "line_end": 25431,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

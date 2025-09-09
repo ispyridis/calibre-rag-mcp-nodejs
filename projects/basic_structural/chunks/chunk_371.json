@@ -1,0 +1,17 @@
+{
+  "id": "chunk_371",
+  "text": "A defaut de justification, on admet une surtension forfaitaire de 100 MPa pour les aciers de \nprecontrainte de section A   . • \nLe calcul est effectue en flexion composee de beton arme avec un effort de precontrainte \nP+ 100AP. . \n7.3.7. Verification locale en ELU \nPour les planchers-dalles, et les planchers-champignons qui sont des planchers-daUes avec \nretombees au droit des poteaux, \non doit verifier les bandes d'appui de largeur (Fig.58): \n534 \nd ,. Min [d\n0 \n+ d I 10; <X d) avec : . \nl,. largeur de bande generate (d\n1 \n, \nd\n2 \n, \nd\n3 \n... Ftg.59). , .. \nb ,. largeur du poteau dans le sens de Ia largeur de l:iande etud1ee \nh \"' epaisseur de Ia dalle \nd ==b+3h \n0\n,. charges permanentes \nQ .. charges variables \nd (G+4Q) \na \nfl.= d(G+Q) \n1 \nt \nd.A;~::}b \nF \n0 I_!..._-·--·--·--!~_J \n0 \n0 \n',~ .... f ~IT) \nb \n1 \n9 \n0 \nh \nI \nI \nFig. 58-Planchers-dalles -Bandes d'appuis \nTrames \n• \nBan des \n• \nFlg.i9-Planchers-dal/es-Bandes generales \nAvec les sollicitations N' u = (d, I d) Nu et M' u = <X Mu",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 371,
+    "line_start": 12945,
+    "line_end": 12996,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

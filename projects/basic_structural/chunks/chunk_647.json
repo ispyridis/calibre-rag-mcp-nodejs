@@ -1,0 +1,17 @@
+{
+  "id": "chunk_647",
+  "text": "677 \n\n6.4.4. Donnees sur ecran \nPLRNCM \nVoulez-Vous Entrer les Donnees : I = au Clavier , 2-en DATA? 1 \nVoulez-Vous Repeter les Donnees des Profiles Nor~al ises:Oui=l,Non=O? 0 \nCode \n< CN66 = I   , EC3 =  2 >  =? I \nLi~ite Elastique <NPa> =? 235 \nNo~bre Total de Poutres Calculees =? 3 \nNo~bre Haxi~u~ de Charges Concentrees par Poutre =? 5 \nNo~bre Maxi~~ de Charges Trapezoidales par Poutre =? 2 \nATTENTION: las Poutres Porteuses Doivent Etre Decrites apres les Poutres Portees \nNo~,Nbre,Profil <ou X,P,< ... ,> ... ,l ... ,H ... > et Portee<~>=? P3,15,X,2.8 \nNb.Ch.Conc. ,   Nb.Ch.Trap. =? 0,2 \npi , p2 , a1 , a2 , coe( <kN/~ et ~) =? 16, 16,0,2.8, 1.5 \npi , p2 , at , a2 , coef <kN/~ et ~> =? 0.56,0.56,0,2.8, 1.333 \nNo~,Nbre,Profi I (ou X,P,< ... ,> ... ,I ... ,H ... ) et Portee(~)=? P2,4,X,g.6 \nNb.Ch.Conc. ,   Nb.Ch .Trop. =? 5,0 \nCharge <kN> <ou Nu~ero da Poutre +G ou +D>, Abscisse <~>, Coef.Pond.=? P3G, 1.6,0 \nCharge <kN> <ou Nu~ero de Poutre +G ou +D), Abscisse (~), Coef.Pond.•? P3G,3.2,0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 647,
+    "line_start": 22954,
+    "line_end": 22974,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

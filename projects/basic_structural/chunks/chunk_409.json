@@ -1,0 +1,17 @@
+{
+  "id": "chunk_409",
+  "text": "ner : \nV\"ou = (Lx-a) (Lyl + Ly2 + 2 b) I 8 \nLa verification est rea Iisee si V\"ou $ 0,05 fc\n2\ns (b + h) d I Yb \nen supposant un epanouissement a 45° de Ia largeur b du poteau. \nOn procede de meme pour le sens Oy. \nPLANCHER-DALLE. Conditions d'emploi de Ia  methode simplifiee \n-maille reguliere : pas de poteaux manquants dans Ia maille rectangulaire, \n-  dalle d'epaisseur \nh constante, \n-  poteaux interieurs tous identiques, \n-  poteaux \nde rive de section au moins egale a Ia moitie de celle des poteaux interieurs, \n-  poteaux d'angle \nde section au moins egale au quart de celle des poteaux interieurs, \n-\nIa structure est contreventee par ailleurs, \n-  au minimum 2 travees \ndans chaque direction, \n-  Q < 2 G /3 (charges d'exploitation inferieures aux deux-tiers des charges permanentes) \n-  portees entre axes \ndes poteaux, \n-  rapport \nde 2 travees consecutives compris entre 0,5 et 2 \n-  calcul \nen poutres continues, sans tenir compte des poteaux, \n-\nferrailler les poteaux de rive pour reprendre 0,2 M\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 409,
+    "line_start": 14200,
+    "line_end": 14229,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

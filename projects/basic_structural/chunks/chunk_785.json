@@ -1,0 +1,17 @@
+{
+  "id": "chunk_785",
+  "text": "fo = contrefleche a rni-portee que l'on s'impose lors de Ia mise en place de l'etai (positive \nvers le haut) = 22 \nmm (soit 1/ 545° de Ia portee). Le choix de cette valeur permet d'obtenir \nune fleche maximum dans Ies Iimites du 1 \n1 400° pour notre exemple. \np =reaction de l'etai lors de sa pose \nP \n=-648 (fo-/g1) Ea Ia I (23 L\n3\n) \n=-40,24 kN (negative vers Ie haut) \nR =reaction de I'etai Iors de sa depose \nR = 118\n2 \nLl 30-P  = 59,21 kN (positive vers Ie bas) \nFr = effort de retrait du beton de Ia dalle \nFr = Er Ea I [1 I Aht + n I Ac + (vht -0,5 h\n0\n)\n2 \nI Ihd = 569,2 kN \nMr = moment du au retrait \nMr = Fr (vhl -0,5 h\n0\n) \n= 95,2 kNm \nMRdl =moment resistant de Ia poutre seule (voir !'article 6.2 ci-dessus) \nMRdl = 2 S/yfra = 470,0 kNm (avec/y = 235 MPa et 'Ya = 1,10) \nMRd2 =moment resistant de I' ensemble poutre-dalle \nMRd2 = Aa/y z I 'Ya avec z = 0,5 h + h\n0\n-\n0,5 y ei y = Aa/y 'Yc I (Ya belf0,85 fcv si l'axe \nneutre est dans Ia dalle, c'est-a-dire si y < h\n0 \n(voir !'article 9.3 ci-dessus) \nlei :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 785,
+    "line_start": 28024,
+    "line_end": 28060,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

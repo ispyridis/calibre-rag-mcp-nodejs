@@ -1,0 +1,17 @@
+{
+  "id": "chunk_504",
+  "text": "appu · I I d' \n, ales aux charges arnenees par es poteaux sur e ra ter. \n~ harge a prendre en compte pour le calcul de Ia dalle est egale a Ia difference de Ia charge \n~ndante (reaction du sol, poussee de l'eau) et du poids propre de Ia dalle (ce dernier etant \n~:~cule avec le coefficie~t 1 en ELU, c~r act.ion favorable)_. . .. .. \nLe taux de travail des acters en ELS dmt temr compte de sttuatton prejudtctable ou non, de \nIa presence en permanence de l'eau en sous-face eventuellement ( + 48 11). \nNaturellement, les chapeaux sur appill sont situes en partie inferieure et les aciers en travee \nen partie superieure. \n12.12. Retrait \nLe faible ferraillage des dalles de petite portee, souvent dimensionnees pour des raisons \nautre que \nIa resistance (fleche admissible, acoustique ... ),  peut etre insuffisant pour assurer \nune bonne maitrise de \nIa fissuration. \nOn ne peut, sauf a mettre des pourcentages tres eleves, empecher Ia fissuration. II faut",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 504,
+    "line_start": 17667,
+    "line_end": 17682,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_63",
+  "text": "990 LPRINT US!NG'Moment en Tete -illlil.illlll MNm';MT \n1000 IF ENC- 2 mEN ENCA$•'Encastre' ELSE ENCA$•'Articule' \n1010 LPRINT ENCA$;' en Tete' \n1020 FORII•1 TONC \n1030 IF IPE<3 THEN PRINT USING'Couche Noilll, Epaisseur •ilil.illlll m. Module du So1•ililllilil.ll# MPa/ \nm';JI;HC(Jl);KC(II) \n1040 IF IPE>1 mEN LPRINT US!NG'Couche Noll!# , Epaisseur •1111.111111 m. Module du Sol •1111111111.11!1 \nMPa/ m';II;HC(I!);KC(II) \n1050 NEXTil \n1060 IF !PE<3 THEN PRINT: PRINT 'RESULTATS':PRINT\"--' \n1070 IF IPE> 1 THEN LPRINT:LPRINT 'RESULTATS':LPRINT'--  ' \n1080RETURN \n1090REM\n----------------------------------------\n1100 REM Conditions aux Extremites \n1110 J2•MM+ 1:BE•111 \n1120 Kl•KC(l):LA~(K1'B/411/D)A.2511 \n1130MT1•MT/ 2/ D:VT1•VT/ 2/ D ' Conditions en Tete-Equation 1 et 2 \n1140 IF ENC• l THEN 1180 \n1150 \nD(l,l)•-LA:D(1,2)- LA:D(1,3)•LA:D(l,4)•LA \n1160 D(l,J2)-0 \n1170 GOTO 1200 \n1180 D(l,2)•-LAI\\2:D(1,4)=LAA2 \n1190 D(1,J2)•MT1 \n1200 \nD(2,l)• LAA3:D(2,2)• LAI\\3:D(2,3)• -LAI\\3:D(2.4)-LA113 \n1210 D(2,J2)•VT1 \n1220",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 63,
+    "line_start": 1955,
+    "line_end": 1983,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

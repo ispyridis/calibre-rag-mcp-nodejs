@@ -1,0 +1,17 @@
+{
+  "id": "chunk_255",
+  "text": "sommier-c'est-a-dire une poutre en tete-qui interessera les panneaux voisins et que l'on \npeut calculer comme une semelle rectangulaire superficielle. \nLa paroi peut etre circulaire et dans ce cas elle est autostable (record 105 m de diametre \npour 12 m de profondeur). En general, Ia paroi est plane. \nElle est \ncalculee en phase de chantier et en phase definitive comme une poutre continue sur \ndes appuis qui sont des tirants, des planchers ou un encastrement dans le sol en pied de \nparoi, sournise \na des poussees des terres et de l'eau eventuellement. \nEXEMPLE: Soit a calculer une paroi moulee de 15 m de hauteur, 0,60 m d'epaisseur \nrecevant en phase definitive \nune charge verticale permanente G = 1,26 MN/m et une charge \nvariable \nQ = 0,48 MN/m. Le sol a  un angle de frottement interne cp = 25°, une cohesion \nnulle et un module de reaction k = 60 MPa/m. . \nLes differentes phases de construction sont decrites sur Ia figure 37. \n462 \n~,zs• \nc .. () \n1S·.,s \n~~,0 \nd \na \nb \nc \nFig.\n37 \n_Phases de construction",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 255,
+    "line_start": 8222,
+    "line_end": 8249,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

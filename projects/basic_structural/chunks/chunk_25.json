@@ -1,0 +1,17 @@
+{
+  "id": "chunk_25",
+  "text": "Gregory Chebotariof \n \nSoil Mechanics In \nEngineering Practice By \nCharles B. Peck      \n PROGRAM DISCLAIMER: Any use of the programs to solve problems other than those \ndisplayed is the role responsibility of the user as to whether the output is correct or correctly \ninterpreted.   \n \n                                                 \n \n\n259 \n \n                                                               \n \n                                        My first generation home computer         \n \nRET WALL.Is a program that sizes and designs the stem, heel and toe of a cantilever retaining \nwall by using the Ultimate Strength Design theory. The program determines the stability of \nthe section i.e. sliding, overturning and uplift pressure at heel and toe. Determines the \nrequired areas of steel reinforcements at base slab, heel and toe. Prints on the monitor \nscreen required equation locate cutting points of steel with given area of steel",
+  "metadata": {
+    "book_id": 34880,
+    "title": "BASIC-STRUCTURAL-388457483-Retaining-Wall-Design-Analytical-and-Computer-Methods-By-Ben-David-CE",
+    "authors": "Ben David",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 39295,
+    "chunk_index": 25,
+    "line_start": 1083,
+    "line_end": 1105,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

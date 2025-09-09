@@ -1,0 +1,17 @@
+{
+  "id": "chunk_581",
+  "text": "portee entre nus L = 1,25 m, \nhauteur totale \nh = 0,08 m, \nhauteur utile \nd = 0,06 m. \nLe moment maximum sur appui est donne par un chargement Pmax sur les deux premieres \ntravees: \nMua =-[1 + (0,8)\n3\n)] Pmax L\n2 \nI (1,8 X 8,5) = 1,57 kNm{m d'apres Caquot \nmoment \nreduit J..l = 1,57 10-\n3\n1 (0,06\n2 \nx 14,17) = 0,0307 < 0,37 done cru = 435 MPa \nbras de levier \nz = 0,5 d (I + J1-2J..l) = 0,5 X 0,06 (I + J1-2 x 0,0307) = 0,059 m \nacier As= Mua I (z Ou) = 1,57 10-\n3\n1 (0,059 X 435) 10\n4 \n= 0,61 cm\n2\nlm, soit 3 HA6 par metre \n(0,85 cm\n2\n1m). \nLe moment maximum \nen travee est obtenu avec une charge maximum en premiere travee \net une charge minimum en deuxieme travee. \nSur appui: \nMua =-[pmax + (0,8)\n3 \nPmin)J L\n2\n1 {1,8 X 8,5) \n=-(10,15 + 0,512 X 2,646) 1,25\n2\n1 (1,8 X 8,5) = 1,175 kNmfm \nmoment isostatique \nM\n0 \n= Pmax L\n2 \nI 8 = 1,982 kNmfm \nmoment \na mi-travee Mut = M\n0 \n+ Mua 12 = 1,395 kNm{m \nUne regie de trois avec l'acier trouve precedemment (c.e qui va dans le  sens de Ia securite",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 581,
+    "line_start": 20601,
+    "line_end": 20653,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

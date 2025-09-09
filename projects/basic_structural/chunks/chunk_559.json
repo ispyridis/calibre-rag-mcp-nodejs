@@ -1,0 +1,17 @@
+{
+  "id": "chunk_559",
+  "text": "rectangle d'ame. \nLa valeur du coefficient 1vz est fonction du rapport x I y. Elle est donnee dans le tableau \nresume «Torsion» en fin de ce chapitre. Pour des rectangles tres plats (x 1 y < 0,1), le \ncoefficient vaut \n113. \nEn assirnilant l'ame a un rectangle de hauteur h -0,75 h\n0 \net de largeur b\n0\n, \nsoit \n0,30 X 0,5375 m, on trouve ~ = 0,216 et pour la table de 0,15 x 1,50 m: ~ = 0,312, d'ou \nK = 0,216 X O,Jl X 0,5375 + 0,312 X 0,15! X 1,5 = 0,004714 m\n4 \n638 \nLe coefficient d'e1asticite ala torsion des poutres en Te vaut kc = 2 G K I L \nec G .. E 12 (1 + v) = 0,4 E \n:~it kc = K E / (1,15 L) = 0,004714 x 30 000/11,50 = 12,30 MNm/rd \n(Voir le \nprogramme« INER!ORS » ap_res le programme« POUAPELAS ») \n1 \n• donnees au clavter \n3 \n' 3 ressorts \n1 \n• 1 charge concentree \n23 \n• portee \n1\no 18.79 12.30 ' abscisse, ressorts en MNim et MNm/rd \n11.5 18.79 12.30 'dito \n1\n3  18.79 \n12.30 'dito \n11.5 0.12 0 '  abscisse, charge (MN), moment \n30000 • Young \n0.000422 '  inertie (m\n4\n) \nPOUAPHAS \nUoulez-Uous",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 559,
+    "line_start": 19796,
+    "line_end": 19836,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

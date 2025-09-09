@@ -1,0 +1,17 @@
+{
+  "id": "chunk_257",
+  "text": "Moments \nFig.38-Premiere phase de terrassement \nPoussee \n463 \n\nLa paroi est equivalente a un pieu articule en tete, situe sous Ia cote H soumis a un effort \nhorizontal \nF\n1 \n= 0,5 p H\n1 \n= 0,5 X 7,308 X 3,32 = 39,8 kN/m et a~ moment en tete \nM\n1 \n= F\n1 \nH\n1\n/3 = 43,77 kNm/m. \nOn utilisera le programme « PIEUHOR » avec Ies donnees suivantes : \nlongueur: \n12,70 m, largeur: I m, epaisseur: 0,60 m. \nNous trouvons en resultat un moment maximum Mmax = 58,32 kNrnfm. \nCe moment estle meme que celui d'une poutre console fictive deportee L\n1 \ntelle que : \n7,308 Li I 6 = Mmax = 58,32 d'ou L\n1 \n= 3,611 m. \nLa longueur d'encastrement vaut A= L\n1 \n-\nH\n1 \n= 3,631 -  3,3 = 0,331 m. \nCas b (Fig. 39) \nLa poutre verticale peut etre consideree comme simplement appuyee en A et encastree \nelastiquement en \nB. \nH,-/---~ --\nJ,J~ \nH2 • \n4,10 6 \n8,60 \nFig.39-Phase 7 \nFig.40-Cas a -Poutre equivalente \nEn premiere approche, on peut considerer Ia meme longueur d'encastrement que ci-dessus ; \non a ainsi",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 257,
+    "line_start": 8286,
+    "line_end": 8333,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

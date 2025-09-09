@@ -1,0 +1,17 @@
+{
+  "id": "chunk_690",
+  "text": "~f longu~ur, soit environ un maximum a~t;: ~~~g~l a Ia variation de )'effort F2 par unite \ne du glt~e~ent moyen :f= 2 F I L '2 = m e ort tranchant maximum, ega! au dou-\npeut en dedutre le cisaillement \nde2g/ I ) 2 X 4~, 109 I 2 = 44,109 kNim de longueur. On \n't' = f I 1    2 -tssement maxtmum : \nA m   -44 kPa = 0,044 MPa en ELS. \nV \ncette valeur, on ajoutera le cisaillement d A • I \n= q2 Ll 2 = 2,5 x 2 = 5 kN u a  a charge d'exploitation q\n2 \n= 2,5 kNim2 \n694 \not == v 1 d\n2 \n=51 0,14 = 35,7 kPa \n'tun total de 71,7 kPa en ELS et environ 1,4 x 71,7 = 100 kPa = 0,1 Mpa en ELU. \nSOl \n3 \nOn se rappelle que le cisaillement limite tolere en ELU est de 0.35 MPa (BAEL, \nrt A.5.3.3), calcule en cisaillement d'effort tranchant pour toutes les charges ultimes, \n~u;elles soient appliquees avant ou apres le coulage du beton de deuxieme phase. \nDans notre exemple, on a : \nVu = [1,35 (gl + 82) + 1,5 q2] Ll 2 = 1,35 (1,88 + 1,96) + 1,5 X 2,5] 4 I 2 = 17,87 kN \nd'ou 'tu = Vu I b d\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 690,
+    "line_start": 24432,
+    "line_end": 24456,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

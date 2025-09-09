@@ -1,0 +1,17 @@
+{
+  "id": "chunk_214",
+  "text": "IF U1>m TIIEN m-U1 \n3460 U 1• (PMAS(I9)+PPRO INP)IUB(I9)\" 1.451TAN(TH(I9)) \n3470 IF U1>m TIIEN m-U1 \n3480 NEXTI9 \n3490 DELTA-mi21SBB \n3500 IF ICOUR•O THEN H•Z+DELTA+ENRA:D=H-ENRA \n3510 \nIF ICOUR•1 TIIEN Z·H-DELTA-ENRA:D•H-ENRA \n3520 PPRO•AIRE\"H\"PSPEC \n3530RETURN \n3~0R8M:-----------------\n3550 R8M Charges Maxi et Mini sur Pieux \n3560H1• H \n3570 IF H(KN)>.1 THEN H1•H(KN) \n3580 FOR 15•1 TO NP:PM(I5)•0:PM1(15)• 1000:PMAS(l5)•0:PMIS(l5)•1000:NEXT 15 \n3590 PMA•O:PPMAX•O:PPMIN•1000:PMXS•O:PMIS•1000 \n3600 \nFOR 11•1 TO NCH \n3610 IF PABR(KN,Il)>PMA THEN PMA•PABR(KN,Il) 'Charge Maxi sur poteau \n3620 ON NP GOTO 3630.3650.3680.3720 \n3630 U(l)•PABR(KN.Il) \n3640 \nGOTO 3760 \n3650 U(1)•(1-D1CIE1)\"PABR(KN,l1)-cAR(KN.I1)1E1-WVA(KN.Il)\"HIIEI \n3660 U(2)•DICIEI\"PABR(KN.Il)+CAR(KN.II)IEI +WV A(KN.Il)\"HIIEI \n3670 GOTO 3760 \n3680 U(l) • .5 \"PABR(KN,Il)\" (l-DICIE3)-(CAR(KN,Il) + WVA(KN.Il) \"HI) I E3 -(CBR(KN.Il) + WVB(KN,Il) \n\"HI) I El \n3690 U(2) -.5 \" PABR(KN.Il) • (l-DICIE3) -  (CAR(KN,Il) + WVA(KN,Il) \" HI) I E3 + (CBR(KN.Il) +",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 214,
+    "line_start": 7035,
+    "line_end": 7063,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

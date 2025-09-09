@@ -1,0 +1,17 @@
+{
+  "id": "chunk_536",
+  "text": "Entre axes \nE \nm \n0,6200 \n0,6200 \nCharges \nPoids propre poutrelle \n9o \nkN/m 0,2773 \n(-23,5 kN/m\n3 \nx 0,0118m~ \nPoids entrevous + baton CSP \ng1 \nkN/m 1,7300 \n(catalogue fabricant) \nExploitation chantier \nqo \nkN/m 0,5000 \n(BAEL 91 8.6.8. 412) \nExploitation \n(batiment) \nq1 \nkN/m 0,9300 \n(• 0,62 m x 1,5 kN/m~ \nPrecontrainte \nEffort \nMN \nNombre de fils 05 \n3 \nSection d'un fil \nmm\n2 \n19,6 \nSection d'acier \nAp \nmm\n2 \n58,8 \nContrainte \na Ia mise en ten-\nsion \n• \nOpJ \nMPa \n1 575 \nP\n1\n-\n0,09261 \nContrainte apres detension ** \nOpo \nMPa \n1 417 \nP\n0\n-\n0,08332 \nContrainte a Ia pose \nOp1 \nMPa \n1 339 \np1 .. 0,07873 \nContrainte finale \nOp \nMPa \n1 \n260 \np-0,07409 \n(') • Min (0,85 x 1 860; 0,95 x 1 658] •1575 MPa \n<:\"'>On a suppos~ 10% de partes lnstantan~es, 10% de partes diff~r~es totales dont 5% jusqu'illa pose sur chan-\nt1er ' \nPortees \nEntre nus \nEntre \netais \nI~ \n1\n5,74 \n2,87 \nLes contraintes limites (CPT-Planchers) sont les suivantes en ELS : \n• •. en_ cons~ction avec etais, contrainte en partie superieure sous poids propre au droit de \n1 etat, supeneure \na -4 MPa,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 536,
+    "line_start": 18606,
+    "line_end": 18689,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

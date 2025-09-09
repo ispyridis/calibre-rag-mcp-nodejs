@@ -1,0 +1,17 @@
+{
+  "id": "chunk_827",
+  "text": "(6) \nfo/f \n3 \n4 \nFig.58 -Acceleration en fonction du rapport frequence forceejfrequence propre \n-Pic d'acceleration (eq. 5 avec fj -0,04 eta (q 1 p) -1) \nEXEMPLE: Pour une fraction de 30% d'une charge repartie de 1 kNim\n2\n, \nagissant sur un \nplancher de 7 kNim\n2\n, \nen admettant un coefficient d' amortissement du plancher de 3  %, pour \nf= fo, on trouve une acceleration relative donnee par (6): \n1,3 x 0,3 x 1 1 (2 x 0,03 x 7) = 0,928 g, soit 93 % de g, valeur tout-a-fait inacceptable pour \nles personnes. \nPour d'autres frequences, on trouve d'apres (5): \nfJ f \ny/g \n0,0 \n0,056 \n0,5 \n0,074 \n0,8 \n0,153 \n0,9 \n0,282 \n1,0 \n0,928 \n1,1 \n0,253 \n1,2 \n0,125 \n1,3 \n0 ,080 \n1,5 \n0,044 \n2,0 \n0,018 \n3,0 \n0,007 \n5 ,0 \n0,002 \n10,0 \n0,0006 \n753 \n\nOn constate que po~ des frequences propres superieures de 20 % a Ia frequence agissante, \nIa gene est peu senstble (1 %de g). Ainsi, pour fo ~ 1,2/, le deuxieme terme sous le radical \nde \n!'equation (5) peut etre neglige du fait que l'amortissement ~ est de quelques %. On \ntrouve ainsi : \ng \nl,3aqlp \nJ (///) 2-1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 827,
+    "line_start": 29758,
+    "line_end": 29813,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_122",
+  "text": "9790 \nIF JZ•2 OR IZ-3 THEN U1•U3\"El:U2-E9\"E2 \n9800 IF IZ•4 OR IZ-5 THEN Ul-U3\"El:U2•U3\"E2 \n9810 \nIF IZ-6 OR IZ-7 THEN Ul- E9\"El:U2-U3\"E2 \n9820 \nIF IZ>4 THEN W4•HT-W4 \n9830 \nIF ABS(W4)>990 THEN W4-999.999 \n403 \n\n9840 IF IMPR>2 THEN 9870 \n9850 PRINT USING'NIIIIIIItllll.llllllll #1111.11111111 #1111.#11# #II##.IIIIII';KN2;Fl;F2;W4;EO; \n9860 PRINT USING' \n1111##.#1111 #IIIIII.###';UI;U2 \n9870 \nIF IMPR<2 THEN 9900 \n9880 LPRINT USING'II## ####.#####II#.#######.### U##.#II#';KN2;FI;F2;W4;EO; \n9890 LPRINT USING'####.*## ####.###';Ul;U2 \n9900RETURN \nWIOREM------------------------\nW20 REM Repetition des Donnees \nW30 PRINT:INPU'I\"Suite \";UU:CLS \nW40 IF IMPR> 2 THEN W80 \n9950 PRINT'DONNEES\" \nW60PRIN1\"'''''' .. \nW70PRINT \n9980 IF IMPR<2 THEN 10020 \n9WO LPRlN'I\"DONNEES\" \n10000 \nLPRlN'I\"\"\"\"\" \n10010 LPRINT \n10020 IF ELU>l.l THEN 10130 \nI 0030 IF IMPR<3 THEN PRIN'I\"Ca.lcul en ELS' \n10040 IF IMPR> 1 THEN LPRIN'I\"Ca.lcul en ELS' \n10050 IF BP>O THEN 10150 \n10060 \nIF IMPR> 2 THEN 10090 \n10070 PRINT USING\"",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 122,
+    "line_start": 4025,
+    "line_end": 4063,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

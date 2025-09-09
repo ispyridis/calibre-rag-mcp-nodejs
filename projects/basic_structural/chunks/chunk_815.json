@@ -1,0 +1,17 @@
+{
+  "id": "chunk_815",
+  "text": "et une charge d'exploitation \n(courte \nduree) de 5 kN/m\n2\n. \nLe beton a  une resistance caracteristique de 25 MPa, et les aciers utilises ont une limite \nelastique de 400 MPa. \nSi la section d'acier est constante sur toute Ia travee, on peut ne donner qu'une seule valeur. \nDans notre exemple, Ia section d'acier superieur est constante sur 1/5 de Ia travee. \nLes cas de charges peuvent correspondre par exemple au poids mort pour le premier, a un \ntype de charge variable pour le deuxieme, etc. \nLes resultats obtenus correspondent a : \n-la fleche avant et apres chaque etape de chargement (mise en place des chapes, des cloi-\nsons, des surcharges en totalite ou fractionnee, ... ). \nLe coefficient Kfl est le coefficient de fluage. On remarque, sur les resultats, qu'il est gene-\nralement different de 2, et d'autant plus petit que le beton est age ; \n-la contrainte maximum du beton comprime ; \n-Ia contrainte maximum de l'acier. \nDonnees: \n1° Ligne \n3° Ligne \n5° Ligne \n6° Ligne \n748 \nL, b, h, d , b\n0\n, \nh\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 815,
+    "line_start": 29273,
+    "line_end": 29301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

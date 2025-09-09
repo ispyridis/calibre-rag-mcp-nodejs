@@ -1,0 +1,17 @@
+{
+  "id": "chunk_739",
+  "text": "Eft. resist. profile Fa kN 3 050,73 \nHauteur table comprimee y \nmm \n97,2214 \nBras de levier z  = 0,5 h + h\n0\n-\ny/2 \nmm 226,39 \nMoment resistant MAd= Fa Z \nkNm \n690,65 \nMoment agissant ultime Msd kNm 643,31 < 690,65 \n9.8.4. Phase d'exploitation-Fleche \nLes sections sont homogeneisees en equivalent acier en divisant les sections betons _par le \nrapport \nEa 1 Ec avec Ea = 210 000 MPa et Ec = 30 500 MPa (Eurocodes 2 et 4, au heu de \n32 160 MPa avec le  BAEL). \nPour ce qui est \ndu fluage, on admet de calculer les deformations ~vee un mo~ul~ ~'Young \ndu beton ega! au tiers du module instantane, ou en utilisant ?es sectiOns homogene1sees avec \nun coefficient \nd' equivalence acier ega! a Ec I 630 000 au heu de Ec I 210 000. \nLes caracteristiques geometriques de !'ensemble avec un coeficient d'equivalence n peu-\nvent \nse calculer de Ia far,;on suiv~nte : \n-  a ire \nhomogeneisee : Ah = A a + b ~JJ ho I n \n-  moment statique par rapport a Ia fibre superieure de Ia dalle : \nmh = Aa (v + h\n0\n) \n+ 0,5 b~ffh\n0\n2 \nIn",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 739,
+    "line_start": 25961,
+    "line_end": 25996,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

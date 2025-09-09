@@ -1,0 +1,17 @@
+{
+  "id": "chunk_800",
+  "text": "(*) \nlnstantane \n-\ncharge accidentelle \n.. \n(*) depend des cond1t1ons locales \nClasse de duree de charge \nClasse \nPerm a Long Moyen Court \nIn stan-\nValeurs \nde kmod \nde \nsc.rvice \n-nente \nterme terme    terme \ntane \n1 0,60 0,70 0,80 0,90 1,10 \nBois massif, lamella, contreplaque 2 0,60 0,70 0,80 0,90 \n1 '10 \n3 0,50 0,55 0,65 0,70 0,90 \nPanneaux de particules selon prEN 1 0,40 0,50 0,70 0,90 \n1 '10 \n312-6(*) et -7, OSB salon CEN/TC 2 0,30 0,40 0,55 0,70 0,90 \n112.107, \ngrades 3 et 4 3 -\n----\nPanneaux de particules salon prEN 1 0,30 0,45 0,65 0,85 \n1 '10 \n312-6(*) \net -5, OSB salon CEN/TC 2 0,20 0,30 0,45 0,60 \n0,80 \n112.107, \ngrades 2(*), panneaux de 3 \n----\n-\nfibres \nselon prEN \n622-2 \n(emploi \nexterieur) \nPanneaux \nde fibres selon prEN 622-\n2 \n(emploi interieur et exterieur), pan-1 0,20 0,40 \n0,60 0,80 \n1 '10 \nneaux \nmedium de \nprEN \n622-3 2 \n-\n-\n-\n--\n(emploi exterieur humide ou pro-\n3 \n-\n-\n--\n-\ntege), panneaux de fibres fabriques \na sec salon prEN 622-5 (emploi \nexterieur humide ou \nprotege) \n(*) Ne peuvent Atre utilises en classe de service 2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 800,
+    "line_start": 28755,
+    "line_end": 28820,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

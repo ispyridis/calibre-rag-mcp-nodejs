@@ -1,0 +1,17 @@
+{
+  "id": "chunk_304",
+  "text": "..o.4 :o.4 ::o.4 . :.o.4 \nFig. 18 -ACI-318-Methode directe \nDonnees: (calcul dans Ia direction Ox) \n- epaisseur de Ia dalle = 0 16 m \n-\nr~t~mbee des poutres = 0,34 m \n-  reststance du \nbeton = f'c = \n25 \nMPa \n-  hauteur des poteaux -  3 \n00 d   d \n-charge variable q = 5-kN/m:F e essus de plancher a dessous de plancher \n-  module d'Young = \nEc = 4730 Jl'; = 23 650 MPa \nConditions : \n-  minimum 3 travees \n-\nLmaJLmin = 6,4/4,4 = 1,45 < 2 \n-  LJL;+t= 1,227 \n< 1,33 \n-q = 5 < 3 g  = 12 kN/m2 \n-\nL'! = 4 > 0,65 X 4,4 = 2,86 m \n-  ratdeur des poutres d'appuis : \n494 \natq \n0,2S --\n2 \nS5? \na2LI \nEcblb 23 650 X b h\n3 \nX \n12 \n(l ----\n1  -Ecsls -23 650 X B e\n3 \nX 12 \nb = epaisseur de \nIa poutre = 0,40 m \nh = hauteur de Ia poutre = 0,50 m \nB = largeur de Ia dalle = 4 ou 5 m avec~= 4,40 met 5,40 m \ne = epaisseur de Ia dalle = 0,16 m \npour \nB = 4 m ~ a\n1 \n= 3,05 \npour B = 5 m ~ a\n1 \n= 2,44 \npour \nB = 6 m ~ a\n1 \n= 2,03 \nValeurs de a\n1 \n~\n2\n/ ~ L\n1\n2 \ncomprises entre \n0,2 et 5? \n0.1 Llf~l1\n2 \nL\n1 \n• 5.4 \nL1 .. 6,4 \nL\n2 \n= 4,4 \n0,83 \n0,71 \nL\n2 \n.. 5,4 \n1,00 \n0,85 \nOK",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 304,
+    "line_start": 10208,
+    "line_end": 10288,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

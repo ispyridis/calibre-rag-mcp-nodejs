@@ -1,0 +1,17 @@
+{
+  "id": "chunk_260",
+  "text": "= M + Nmax (d-h f 2) = 0,0661 + 2,421 (0,52-0,30) = 0,599 MN m \nMoment \nreduit = 0,117 < 0,39 OK . t \n· ·  · · 1 • 'd te car elle correspond a un momen \nLa section d'acier \nnecessaire sera mfeneure a  a prece en \nen flexion composee de compression inferieur. \n465 \n\nSEMELLES SUR PIEUX SOUS CHARGE P, SANS MOMENT \na et b = cotes du poteau \nD = diametre du pieu \na= 1-af(2e) \ne = entre axe des pieux d = hauteur utile \nd = z + o Beton: crb = 0,85fc\n28\n1 'Yb \na'= 1 -J;;b I (2 e) pour 3 et 4 pieux \nSemelle sur 2 pieux \nSemelle sur 3 pieux \nSemelle sur 4 pieux \nsymetriques \nen triangle equilateral \nen carre \nemini \ne=3D \ne•3D \ne =3D \nzmini \n0,5 (e-0,5 a) \n0,58 (e -0,5 Jib) \n0,71 (e-0,5 Jib) \nz conseille \n0,65 \n(e-0,5 a) \n0,75 (e-0,5 ../ab) 0,92 (e-0,5 Jib) \nEfforts T \nTirant: \n1 ) Cerces + quadrll/age : \n1) Cerces + quadril/age ou \nde \nT=Pael(4z) \nTc = P a ' e I (9 z) barres de c6te + quadr : \ntraction \n(T-Tc) T c = P' a ' e I (8 z) \ndans \n(T = Tc) \nles \naciers \nTq=0,2Tc \nT .. 2,4 (P-P')a' el(8z) \nP\n9 \nentre 0,75 Pet 0,85 P",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 260,
+    "line_start": 8411,
+    "line_end": 8464,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_51",
+  "text": "0 \nEncastre en tete \n(Mmax-1 00 kNm) \nFig. 7-Deformations horlzontales pour un effort horizontal de 0, 1 MN en t~te. \n8.1. Exemple -Etude d'un pieu \nSoit un pieu articule en tete de 0,60 m de diametre et 6 m de longueur. Le module d'Young \ndu beton vaut 30 000 MPa pour des actions de courte duree (vent par exemple). Le module \nde reaction du sol est k = 10 MPa/m. \nLes sollicitations ELS (on utiliserait Ia meme methode pour un calcul en ELU) appliquees \nen tete de pieu sont donnees dans le tableau suivant : \n371 \n\nSOLLICITATIONS \nen tete des pieux \nCas de \nEffort \nnormal \nMoment \nEffort \nhorizontal \ncharge NenMN Men MNm \nHen MN \n1 \n0,91 \n0,018 \n0,032 \n2 \n0,52 \n0,009 \n0,026 \n3 \n0,18 \n0,021 0,038 \nEn appliquant le programme « PIEUHOR », on trouve les resultats suivants : \nRESULTATS << PIEUHOR >> \nCas de \nEffort normal Moment maxi Profondeur \nDeformee \nContrainte maxi \nCharge \nNen MN enMNm enm en tete (mm) du sol (kPa) \n1 \n0,91 \n0,0404 1,50 \n4,55 \n45,5 \n2 \n0 ,52 \n0,0284 1,80 3,49 34,9 \n3 \n0,18 \n0,0477 1,50 5,38 53,8",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 51,
+    "line_start": 1496,
+    "line_end": 1547,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

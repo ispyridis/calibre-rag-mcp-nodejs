@@ -1,0 +1,17 @@
+{
+  "id": "chunk_766",
+  "text": "1 \net g\n2 \nPour Ie calcul des moments, on pourra utiliser les formules des cas 70, 71 et 72 du formu-\nlaire du chapitre 2 \nou les tableaux 1, 3 et 4 situes en fin du meme chapitre. \nNous ne calculerons \nen detail que le point situe au milieu de Ia travee 1. Les autres resultats \nsont donnes dans les tableaux suivants. \nLes moments dus \nau poids pro pre de Ia poutre g \n1 \nsont calcules en isostatique et representes \npar 3 paraboles de valeur maximum a mi-travee: 1,35 g\n1 \nL\n2 \n18 = 42,61 kNm. \nLes moments dus au poids propre \nde Ia dalle g\n2 \nsont representes par des para boles dont Ie \nminimum \nsur appuis vaut : -1,35 g\n2 \ne 1 10 =  -243,39 kNm, \nIa valeur \na mi-travee de rive: 3 X 1,35 g2 L\n2 \nI 40 = 182,54 kNm \n• Calcul des moments dus aux charges d'exploitation \nCas de charge 4: charge unite repartie sur Ia travee 1, \nmoment sur 2e appui =-L\n2 \nI 15 =-14,s2 I 15 =-14,017 \nmoment a mi-travee 1 = 11 L\n2 \n1 120 = 11 x  14,5\n2\n1 120 = 19,273 \nmoment \nsur 3e appui = L\n2 \nI 60 = 14,5\n2 \nI 60 = 3,504",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 766,
+    "line_start": 26938,
+    "line_end": 26983,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

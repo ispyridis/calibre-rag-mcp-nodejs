@@ -1,0 +1,17 @@
+{
+  "id": "chunk_460",
+  "text": "Trapeze \n2 -1.0 0.0560 0.0320 0.0320 0.0120 0 .000384 \n6 Trapeze \n2 -1.0 0.0680 0.0320 0.0180 0 .0130 0.000325 \n7 Trapeze \n2 -1.0 0.0810 0.0180 0.0180 0.0910 0.001638 \n8 Trapeze 2 -1.0 0 .1720 0.0180 0.0000 0.0140 0.000126 \n9 Trapeze \n2 -1.0 0 .1860 0.0000 0.0100 0.0140 0.000070 \nRESULTATS \nh s v \nv' \nI/ v \n1/v' rho \nz \nm \nm2 m m m4 m3 m3 m m \n0.200 0.1321 0.101 0 .099 0.000642 0.00635 0.00649 0.486 0 .070 0 .140 \nLa Largeur au Centre de Gravite est 0.290 m \nLa Largeur Mlnlmum vaut 0.290 m \n9.5.5. Listing « CARAMEC » \n10 REM Calcul des Caracteristlques Meoanlques de Sections Que1conques \n20 REM composees de Sucoesslon de trapezes avec Vides et Aciers \n30 REM en Forme de Trapezes. Deml-<:>ercles ou Cercles \n40 REM 'CARAMEC\"- H.TIIONIER-Septernbtre 1992 \n582 \n: \nSO ON ERROR GOTO 70 \n60GOT080 \n70 PRINT USING\"Erreur•fU . LigneUUI!':ERR:ERL:STOP \n80 NC•lO · Nbre de Troncons pour SIMPSON \n90 N9•1 0 · Nornbre de Points de Dessin \n100 DIM A(5l),B(51).H(5l),Z(NC+ 1),Y(NC+ 1).Al(6,51).U(l5),UMY(15)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 460,
+    "line_start": 16275,
+    "line_end": 16307,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

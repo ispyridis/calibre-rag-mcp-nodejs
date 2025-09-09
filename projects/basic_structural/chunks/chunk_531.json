@@ -1,0 +1,17 @@
+{
+  "id": "chunk_531",
+  "text": "-isolation thermique conformement aux arretes des 12/3/1976 et 24/3/1982 ainsi \nqu'au DTU-Regles Th-K77, \n-   etancheite des toitures-terrasses suivant Ie DTU 20.12, \n-de realisation des plafonds suivant les DTU 25.221 et 25.232. \nRemarque \nL'affaiblissement acoustique d'un mur ou d'un plancher est fonction de la masse de Ia paroi \net assez peu de \nIa nature du materiau. Cet affaiblissernent est une fonction logarithmique \nde \nIa masse que l'on peut ecrire sous Ia forme: \n618 \nA= 17 1og\n10 \n(m) + 3,7 pour m < 145 kg/m\n2 \nA= 40 1og\n10 \n(m)-46 pour m;;:: 145 kg/m\n2 \navec m = masse en kg/rn\n2 \netA en dB \nSachant que Ies parois cornportant des corps creux ont \nun affaiblissement acoustique reduit \nde 3 \na 4 dB par rapport a la paroi pleine de meme masse. \nEXEMPLE: Pour un planchet a entrevous de 280 kg/m\n2 \net de 0,20 m  d' epaisseur, on \ntrouve A= 52 dB, auquel on retranche 4 dB pour tenir compte du fait que c'est un corps \ncreux, soit un affaiblissement de 48 dB. \n3.3. Calculs",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 531,
+    "line_start": 18382,
+    "line_end": 18413,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

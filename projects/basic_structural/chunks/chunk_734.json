@@ -1,0 +1,17 @@
+{
+  "id": "chunk_734",
+  "text": "calculs plus precis, on peut utiliser un module d'Young egal au tiers du module d'Young \ninstantane, soit \nEc I 3. \nLe calcul est effectue en section homogeneisee en assimilant Ia section de beton a une \nsection \nd'acier de meme centre de gravite dont la section vaut Ac~ = Ac In, n represente le \ncoefficient \nd'equivalence, rapport des modules d\n1\nYoung Ea I Ec et Ac la section de beton \n710 \n1 \nfil \n·\n1 \nb    y si l 'axe neutre est dans la \n. , 't b    h si I' axe neutre est dans e pro 1 sot ~ff o \nompnme , sot ~JJ o  . \n~lle (v~ir remarque ctts-desd'~~e sont done homogeneises, et la fleche decoule des formu-\nsecuons et momen , . \nLeSd .:.~istance des matenaux. \ntes \ne r= \n9.8. Exemple numerique (Fig.44) \n9.\n8.1. Donnees \n.  d stn'el recevant une charge d' e xploitation q = lO kN/m2 \nPlancher \nm u ' d   3 50 \nme\n'talliques HEA 360, espacees e I m \npoutr\nes \nD\nalle: epaisseur 0 ,10 m \nd' is L = 8 86 m \nPo~ee entreu~~e di'lf~ite elas;ique/y = 235 MPa (classe S2351 e~ Fe 360)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 734,
+    "line_start": 25657,
+    "line_end": 25693,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

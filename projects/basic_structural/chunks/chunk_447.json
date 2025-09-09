@@ -1,0 +1,17 @@
+{
+  "id": "chunk_447",
+  "text": "v' \nm \nv'\n1 \n= 0,09893 \nv'•0,1000 \nModule d'inertie 1/v \nm3 \n(lfv)\n1\n-\n0,0063499 (1/v) -0,0066980 \nModule d'inertie 1/v' \nm3 \n(lfv')\n1\n= 0,0064873 (1/V')-0,0066980 \nBras de levier z m \nz\n1\n-\n0,1402 \nz-0 ,1491 \nLargeur au centre de \nm boi = 0,290 \nb\n0 \n• \n0,330 \ngravite b\n0 \nd' (torons) \nm \nd'\n0 \n~ 0,0315 d' ... 0,0315 \nExcentricite torons m e\n01 \n=-0,06743 e\n0 \n• \n-0,06850 \n9.4.2. Estimation des valeurs des contraintes \nde l'acier \nde precontrainte \nLa contrainte de l'acier lors de la mise en tension est donnee par: \ncrpo = Min [ 0,85 .[p,\n8\n; \n0,95 /peg 1 = Min [ 0,85 X 1860 ; 0,95 X 1660 1 = 1577 MPa pour un \nacier de classe 1860 TBR. \nOn admettra pour un dirnensionnement rapide, que les pertes de precontrainte sont de : \n-\n10 % lors de Ia detension des aciers et mise en compression du beton ; on couvre ainsi \nles pertes \ndues au glissement de l'annature par rapport a son ancrage, les frottements \nparasites, les effets \ndu traitement thermique du beton et le racourcissement elastique du \nbeton;",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 447,
+    "line_start": 15712,
+    "line_end": 15770,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

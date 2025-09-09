@@ -1,0 +1,17 @@
+{
+  "id": "chunk_320",
+  "text": "0,6 F \n~ \n-\n0,5 F \nTotal des \nmoments des \n0,04 F L \n--\n0,022 F L \n-\n0,022 F L \npoteaux \nNote 1 : F represente Ia charge totale ELU de Ia bande de dalle entre les poteaux adjacents consideres. \nNote 2 : L represent& Ia portae effective -portae entre axes -2 a (3 \nNote 3 : Les moments ne doivent pas lUre redistribues. \nLa repartition du moment ainsi calcule entre bande centrale et bandes de rive s'effectue \nsuivant les dispositions \ndu tableau 9. \nTableau 9 \nDistribution des moments \nProportion entre bande de poteaux \net bande centrale exprimee en \npourcentage des moments totaux \npositif \net negatif \nbande de poteau \nbande centrale \nNegatif \n75% 25% \nPositif \n55% \n45% \n504 \n5. DALLE CffiCULAIRE SOUS CHARGE \nDE REVOLUTION \n5.1. Solution mathematique (Voir « Resistance des \nMateriaux » de J. Courbon [53]) \nL'equation de Lagrange transformee en coordonnees polaires s'ecrit : \ncfw 2 d\n3\nw 1 d\n2\nw 1 dw 1 d { d [ 1 d ( dw)~} P (r ) \ndr\n4 \n+ r dr\n3 \n-\nr\n2 \ndr\n2 \n+ ? dr = --,. dr r dr r dr r dr u = ---n",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 320,
+    "line_start": 11024,
+    "line_end": 11076,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_301",
+  "text": "L:?)L\n1 \n-\na1 l2/l1 = 0 ~I= 0 \n~~~2.5 \na1 L2/L1 ~ 1 ~~= 0 \n~~~2.5 \ninterpolations possibles \nEcbc \navec P\n1 \n= \n2Ecsls \n0,5 \n100 \n75 \n100 \n90 \nEcb =module d'elasticite du beton de la poutre \nEcs =module d'elasticite du beton de la dalle \nEcc =module d'elasticite du beton du poteau \nls =moment d'inertie de Ia dalle de largeur b = B e\n3 \nI 12 \nlb =moment d'inertie de Ia section brute de Ia poutre \nIc =moment d'inertie de Ia section brute du poteau \n( ) \nx3y \nc = L: 1 -o,63~ \n3 \n(Fig. I?) \nEcblb \n<X\n1 \n= ET\" dans Ia direction L\n1 \ncs s \nX \nFig.17-Rectangle \n1,0 \n100 \n75 \n100 \n75 \nxsy \n-travee de rive, cote appui interieur ou travee interieure \n(moments negatifs) \nTableau 3 \nL2fl\n1 \n= \n0,5 \na1 L2fl\n1 \n= 0 \n75 \na1 L2fl\n1 \n~ 1 \n90 \n-travee quelconque (moments positifs) \nTableau 4 \nL2/L1 = \n0,5 \na1 l2/l1 = 0 \n60 \na1 L:?JL1 ~ 1 \n90 \n1,0 2,0 \n75 75 \n75 45 \n1,0 2,0 \n60 60 \n·75 \n45 \n2,0 \n100 \n75 \n100 \n45 \nCoefficients des moments repris par Ia poutre axee de poteau a poteau \nSi <X\n1 \n~\n1 \n~ 1  : 85 % du moment de Ia bande centrale est a reprendre par Ia poutre, \nsi \n<lt Lu\"L\n1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 301,
+    "line_start": 10004,
+    "line_end": 10092,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

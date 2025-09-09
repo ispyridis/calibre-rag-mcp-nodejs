@@ -1,0 +1,17 @@
+{
+  "id": "chunk_224",
+  "text": "5780 LPRINT USING'x IIII.##';ILB4; \n5790 LPRINT USING' Croch•lllllll# ' ;IRET4\"1000; \n5800 LPRINT USING' 1111 U HAIIII \";NBAR1;PH1; \n5810 IF NP•3 THEN LPRINT USING's•II.IIIIII';C2/NBAR1;:GOTO 5840 \n5820 LPRINT USING\"x IIII.IIII' ;ILB; \n5830 LPRINT USING' Croch•llllllll ';IRET'1000 \n5840 IF NP·3 THEN LPRINT TAB(33);:LPRINT USING\"Long. Moy.•IIII.IIU m Long.Moy.-1111.111111 \nm';LOMI;LOM \n5850 AHOR• AHOR(IS1) \n5860 JCER•O:GOSUB 6050 ' Cadres \n5870 LPRINT TAB(20); \n5880 \nLPRINT USING\"Cadres Hor.• !Ill HAIIII x IIII.II#\";NCA;PHIT;LCA; \n5890 \nIF NP•3 THEN LPRINT:GOTO 5910 \n5900 \nLPRINT USING\" (1111.!11111 x IIII.#U)\";A-2\"ENR;B-2\"ENR; \n5910 \nIF NP<3 THEN LPRINT USING' Densite•Jfiiii.#Jf kgjm3\";AO/VOLS(IS1) :GOTO 5990 \n5920 AHOR•ACERC(ISI) \n5930 ICER•1 \n:GOSUB 6050 'Cerces \n5940 LPRINT TAB(20); \n5950 LPRINT USING\"CERCES HOR.• ## HA#II x Jfii.U\";NCA;PHIT;LCA; \n5960 \nIF NP•3 THEN LPRIN1\"' '; :GOTO 5980 \n5970 \nLPRINT USING\" (U.IIU x U.IIII#)\";A-2\"ENR;B-2\"ENR; \n5980 \nLPRINT USING' Densite•JfU.U kg/m3';AO/VOLS(ISI)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 224,
+    "line_start": 7366,
+    "line_end": 7395,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

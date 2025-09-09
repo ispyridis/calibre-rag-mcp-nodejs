@@ -1,0 +1,17 @@
+{
+  "id": "chunk_760",
+  "text": "L\n0 \n= 0,7 L pour travee intermediaire de poutre continue \ny = hauteur de dalle comprimee \nOn \ndetermine ainsi yet on verifie que y est inferieur a l'epaisseur h\n0 \nde la daile. Sinon, on \ncherche un equilibre avec un axe neutre dans !'aile de Ia poutre, voice dans l'ame . \nEXEMPLE NUMERIQUE \n• Donnees \nPlancher de trois travees continues de memes portees L = 14,50 m, compose de poutres \nIPE \n600, calcules en classe 1, espacees de 3,50 m entre axes et supportant une dalle colla-\nborante de \n0,10 m d'epaisseur, recevant une charge d'exploitation de 10 kN/m\n2\n. \nLe beton a  une resistance caracteristique de 30 MPa et l'acier une limite elastique de \n235 MPa. Bien que le DAN (document d'application nationale) de l'EC4 nous autorise a \nutiliser un coefficient (provisoirement) \"fa= 1,00 au lieu de 1,10, nous conserverons cette \nderniere valeur qui est celle \nde I'EC4, version europeenne. \nLa precontrainte Pest exercee par deux cables 3 T15 S situes de part et d'autre de !'arne de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 760,
+    "line_start": 26604,
+    "line_end": 26627,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

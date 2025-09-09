@@ -1,0 +1,17 @@
+{
+  "id": "chunk_812",
+  "text": "rapport des modules de l'acier et du bet on, est forfaitairement pris egal a 15. (n = Es I Eb) \n1 M nM \nLa courbure vaut alors r = Elb = Els \nPour une charge p appliquee a une travee de portee L, encastree avec des moments M a \nl'appui gauche et M2 a l'appui droit, le moment flechisssant a l'abscisse X vaut : I \nM(X) = 0,5 p X (L-X)+ M\n1 \n(1 -X I L) + M\n2 \nX I L \nLe moment d'inertie d 'une section en Te, avec aciers tend us A\n5 \net com primes A's est donne \npar: \n(b-b\n0\n) \n(h\n0\n-v)3 \n3 +nA(d-v)\n2\n+nA' (v-d')2 \nou Ia valeur v represente Ia distance du centre de gravite de Ia secti'On homogene a Ia fibre \nIa plus comprimee (Fig.57). \nv = \nb\n0\nh\n2 \n12 + (b-b\n0\n) \nh~/2 + n (Ad+ A' d') \nb\n0\nh+ (b-b\n0\n)h\n0\n+n(A+A') \nb \n-1--\nd' \n• \nL \n\" \nbo \nh \nv' \nFig. 57-Section en Tenon fisssuree \nPour une section rectangulaire b x h, sans acier comprime, on obtient : \nbh\n2 \n12 + nAd bv\n3 \n· \nv = et I = -\n3 \n+ nA (d-v) \n2 \nbh+nA \n746 \n11.1.2. Section jissuree \nLa courbure est determinee en prenant en compte : \n-  le coefficient",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 812,
+    "line_start": 29124,
+    "line_end": 29189,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

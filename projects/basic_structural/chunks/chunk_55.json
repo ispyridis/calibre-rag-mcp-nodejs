@@ -1,0 +1,17 @@
+{
+  "id": "chunk_55",
+  "text": "k = module de reaction du sol (MPafm). \n373 \n\nDonnees a l'ecran de« PIEUHOR » \nPIEUHOR \nVoulez-Vous Entrer les Donnees \n1  = \nau Clavier, 2 = en DATA en Fin de Programme =? 1 \nVoulez-Vous les Resultats \n1  =  a I 'Ecran seulement, \n2 =a I 'Ecran et sur I' lmprimante \n3 = sur I' lmprimante seulement. \n=? 3 \nSection du Pieu: 0 = Circulaire, 1  = Aectangulaire, 2  = Quelconque. =? 0 \nDiametre et Longueur du Pieu (m): Phi et L=? u.6 6 \nModule d ' Young du Beton <MPa)=? 30000 \nLe Pieu est-i I :   1 = Articule en Tete, 2  = Encastre en Tete. =? 1 \nEffort Horizontal <MN) =  ? 0.032 \nMoment en Tete <HNm) =? 0.018 \nHombre de Points de Calcul =? 20 \nHombre de Couches de Terrain =? 1 \nCouche No 1 , Epaisseur <m> et Module du Sol <MPa/m) =? 6 10 \nVoulez-Vous les Dessins :  oui=1 , non=O =? 1 \nResultats de« PIEUHOR » \nDONNEES \nDiametre du Piau = 0 .600 m \nLongueur \ndu Piau = 6 .000 m \nModule dYoung du Beton = 30 000 MPa \nEtfort Horizontal en Tete a 0 .032 MN \nMoment en Tete m 0.018 MNm \nArticule en Tete",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 55,
+    "line_start": 1673,
+    "line_end": 1704,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_699",
+  "text": "Fig.38-Flexion de Ia poutre metallique -Contraintes en ELU \nSoit S le moment statique de Ia partie de la poutre siruee au dessus de son centre de gravite \npar rapport a celui-ci. Cette valeur figure dans les catalogues des produits siderurgiques \n[10). \n696 \n' S peut etre calcule de }a fayOll \nutres symetriques en I ou en H, sans conges, \npour des \npo \nsuivante. \nsoient: 1' '1 \n1\nargeur totale \nde at e, \nb, 1a tota1e de Ia poutre, . \nh, 1a ha~teur d l'aile (a dans 1es notations franyatses) \nt, l'epat~eur de l'am~ ~ (e dans les notations franyaises) \nr 1' 'patsseur e ' 2 (b t ) t \nt,., e . otale vaut : Aa = h tw + -w f \nl'aire de la sect_10n t , al .. S = h2 t 18 + 0,5 (b-tw) (h-tf) tl \n1 \nmoment stauque \nest eg a  . w \ne d ' ar · \nLe moment resistant est onne P . v v \n_ vJ dF ::: J ybcrdy == cr J bydy ::: 2cr f bydy == 2crS == 2Sf/'Ya· \nM.Rd -Y , - v' 0 \n-v' -v \n9.2. Phase de construction-Deformation \n' . t effectue dans le domaine e1astique. \nLe calcul de la deformatton es . etai Ia fleche est donnee par :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 699,
+    "line_start": 24675,
+    "line_end": 24705,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

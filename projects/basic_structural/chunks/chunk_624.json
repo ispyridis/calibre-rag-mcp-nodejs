@@ -1,0 +1,17 @@
+{
+  "id": "chunk_624",
+  "text": "2440 FOR J•l TO NX:ll•(I-I)'NX+J:UI•RX{ll)/E:GOSUB 2610:GOSUB 3080: NEXT J \n2450 LPRINT:LPRINT' ';:LPRINT\" ry•'; \n2460 FOR J•l TO NX:ll•(I-I)'NX+J:UI•RY(ll)/E:GOSUB 2610:GOSUB 3080: NEXT J \n2470 LPRINT:LPRINT\" ';:LPRINT\" fx•'; \n2480 FORJ•I TO NX:ll•(I-I)'NX+J:UI•FX(II)/E:GOSUB 2610:GOSUB 3100: NEXT J \n2490 LPRINT:LPRINT\" ';:LPRINT\" fy•'; \n2500 FOR J•l TO NX:Il•(l-I)'NX+J:UI• FY(ll)/E:GOSUB 2610:GOSUB 3100: NEXT J \n2510 LPRINT:LPRINT \n2520NEXT! \n2530 GOSUB 3320:GOSUB 2650 ' Calcu!s et Ecritures des Reactions d'Appuls \n2540 LPRINT:LPRINT\"Va!eurs Maximum en Valeur A.bsolue :' \n2550 LPRINT USING'Elf.Tr. •111111.111111 kN ';VMA \n2560 LPRINT USING'Moment •111111.111111 kNm ';CMA \n2570 LPRINT USING'Rotation • 111111.111111 milliemes de radian';RMA \n2580 LPRINT USING'Fleche • 111111.111111 mm';FMA \n2590RETURN \n2600REM--\n2610 LPRINT USING'IIIIII.IIIIII';U1; \n2620RETURN \n2630 \nREM ------\n2640 REM Ecriture des Reactions d'Appuis \n2650 LPRINT:LPRINT 'Appuis' :LPRINT\"-' \n2660 FOR JA•1 TO 4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 624,
+    "line_start": 22202,
+    "line_end": 22226,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

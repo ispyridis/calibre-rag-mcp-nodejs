@@ -1,0 +1,17 @@
+{
+  "id": "chunk_405",
+  "text": "portees de deux travees consecutives sont compris entre 0,5 et 2 \n-  les portees sont prises entre axes des poteaux. ' \n8.3.2. Methode de calcul \nChaque bande generale de Ia figure 66 est calculee comme une dalle continue (methodes \ndes trois moments, de Caquot \nou des regles forfaitaires) avec des chargements par travees \nentieres (1,35 g + 1,5 q pour les Regles forfaitaires). \nLes poteaux de rive devront etre capables de reprendre : \n-\n0,2 M0 , si Ia largeur du poteau est inferieure a deux fois l 'epaisseur de Ia dalle, \n-\n0,4 M\n0 \ndans le cas contraire (poteau raide), \nM\n0 \nrepresente le moment isostatique de Ia travee consideree dans Ie sens etudie : \nM\n0 \n= p Ly L/ I 8 dans Ia direction Ox par exemple. \nDans le cas d'application des Regles forfaitaires, qui rappelons-le dispense d'etudier \nIes \ncas de travees chargees-dechargees, on verifiers en outre que les moments sur appuis sont \nau moins \negaux a Ia moitie des moments isostatiques de chacune des deux travees adja-\ncentes.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 405,
+    "line_start": 14117,
+    "line_end": 14142,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_509",
+  "text": "2 \nou concentree de 2 kN \nouP=L: \nCPT: 2 kN/m\n2 \nsur 0,60 m donne M  = 0,6 L\n2 \n1 4 = 0,15 L\n2 \n(courbe 2) \nINRS: 2  kN/m\n2 \nX \n0,60 m x L\n2\n/8 = 0,15 L\n2 \n(courbe 2) \nCPT: L\n2\n/4 = 0,25 L\n2 \npoutrelle (courbe 3) \n606 \nM I.N.on \n4l \n4o \n8 \n' \n4 \na \" ' L-\nFig. 100 -Comparaison des moments a prendre en compte \nPLANCHERS EN BETON ARME OU PRECONTRAINT \nFAISANT L'OBJET D'UN AVIS TECHNIQUE DU CSTB \n(Cahiers du CSTB ) \nPlanchers en beton arme \nNom du procede \nWEBO-PORTEUR \n(plancher \na poutrelles tubulaires) \nPredalle FERT \n(poutrelles et planchers \na predalles avec \nraidisseurs en treillis) \nPredalle FILIGRANE \n(planchers a predalles avec raidisseurs en \ntreillis) \nSIMPLEX \n(planchers a poutrelles en I et entrevous} \nFabricant (no de departement) . \nSte Parisienne des Planchers WEBO \n(77} \nSte de Prefabrication en Beton Arme \n(13) \ndito \ndito \n607 \n\nPlanchers en beton precontraint a poutrelles et entrevous \nNom du procede Fabricant (no de departement) \nAD6 \nEts Guimard (49) \nSTUPF \nComptoir Quintinais de Materiaux (22) \nRECTOR crante",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 509,
+    "line_start": 17779,
+    "line_end": 17843,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

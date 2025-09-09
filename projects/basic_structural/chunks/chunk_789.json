@@ -1,0 +1,17 @@
+{
+  "id": "chunk_789",
+  "text": "de \n44,06 mm (1/272°), soit 14,3 mm de plus. \n3. N?us.avons suppose, ~ans notre exemple, que les charges d'exploitation pouvaient etre \n~ppltquees ~n ~~n?ue duree. C'est ~urqu?i, nous avons utilise le moment d'inertie de Ia sec-\ntto~ h~mogenetse~ avec un coeffictent d'equivalence egal a 3 n = 20,66. Si les charges d'ex-\nplottattonsont ~OUJOurs de courte duree, Ia deformee maximum vaut 26,14 mm, ( 1/ 459°) so it \n7,2 mm \nen moms. \n4. Pour une hauteur libre de 2,90 m sous poutre, ]'effort de compression dans I'etai est egal \na F = P  J 1 + L \n2\n/ \n(9H\n2\n)) = 1,70 P = 68,41 kN. \n5. En r~te, I~ fleches doivent etre plus irnportantes que Ies fleches qui ont ete calculees \n?vee. \nune mertte constante. L'EC4 donne une methode pour tenir compte de Ia plus faible \nmertte des zones de moment negatif ou le beton tendu est fissure. \n6. P~ur les batimenst courants, ou le retrait de base est inferieur a 4 w-4 ou si Ie rapport",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 789,
+    "line_start": 28213,
+    "line_end": 28232,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

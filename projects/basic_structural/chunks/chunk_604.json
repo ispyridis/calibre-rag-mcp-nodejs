@@ -1,0 +1,17 @@
+{
+  "id": "chunk_604",
+  "text": "3 \nI 4 096 \nou \npar unite de largeur en divisant par a I 4: \nM = 75 p a\n2 \nI 1 024 = p a\n2 \nI 13,65 \nEssayons avec \nun nombre plus eleve de poutres (Programme« POUCROI »),on trouve les \ndenominateurs \nk permettant de calculer le moment par unite de largeur M = p a\n2 \n1 K pour \nn poutres: \nOn constate une convergence vers Ia valeur 13,33, qui est eloignee de Ia valeur des dalles \ncalculees a Ia rupture (p a\n2 \n1 24) ou calculees suivant le tableau du BAEL (p a\n2 \n1 27). \nLa raison provient du fait que l '\non a neglige la raideur a Ia torsion des poutres. \nEXEMPLE : une dalle representee par 2 nervures croisees dans chaque direction, calculees \nen tenant compte \nde Ia tociion (Fig.21) · \nLes 4 nreuds ont des valeurs de tleches et rotations identiques. \nNous serons amenes a calculer : \n• Ia rotation de flexion sous les deux charges concentrees 0,5 P aux 113 et 213 de Ia portee \nqui est egale a l'aire hachuree de Ia figure 25, a Ia constante E I pres (rotation = integrale \ndeMfEI): \nO,SP 1 O,SP \n~!)> \nml I",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 604,
+    "line_start": 21285,
+    "line_end": 21319,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_482",
+  "text": "donnee par: \n't $ 332 p hI L + 0,085 MPa avec \nh = epaisseur totale du plancher = 0,22 m \nL = \nportee du plancher = 6,4 m \np = pourcentage \nd' acier = As I ( b d) \nd =hauteur utile= 0,22-0,0314 = 0,1886 m \nsoit p  = \n11,9510,1886 X 10-4 = 0,006336 \net 't :s; 332 X 0,006336 X 0,2216,4 + 0,085 = 0,157 MPa \nL'effort tranchant vaut :· \n0,375 \np L = 23,64 kN sur appui de rive avec p = g + q = 5,582 + 4 = 9,582 kNim\n2 \n0,625 p L = 39,41 kN sur appui central \nPosition \nEffort tranchant V (kN) 't (MPa) \nAppui de rive \n0,375p L 23,64 0,144 < 0,157 \nAppui central 0,625p L 39,41 0,240 > 0,157 \nAbscissa 1 ,39 m a partir de \nl'appui central \n25,76 \n0,157 \nOK \nNV \nOK \nLe point dont le cisaillement est ega] au cisaillement limite est a 1,39 m du nude I'appui \ncentral. \nOn devra alors disposer d'aciers Iongitudinaux capables de reprendre Ia difference. \nAinsi, par une \nregie de trois, on trouve : \n11,95 \nx (39,41-25,76)/25,76 = 6,33 cm\n2\n,quenousobtiendrons par desHA 14,s = 0,240 m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 482,
+    "line_start": 17040,
+    "line_end": 17076,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

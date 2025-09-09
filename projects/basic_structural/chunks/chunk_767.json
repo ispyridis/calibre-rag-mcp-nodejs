@@ -1,0 +1,17 @@
+{
+  "id": "chunk_767",
+  "text": "sur 3e appui = L\n2 \nI 60 = 14,5\n2 \nI 60 = 3,504 \nAvec une redistribution de 40 % sur appui, on obtient : \nmoment sur 2e appui =-0,6 X 14,017 =  -8,41 \nmoment \na mi-travee 1 = L\n2 \n1 8  -  8,41 12 = 22,076 \nmoment sur 3e appui = 0,6 L \n2 \nI 60 = 2,102 \nCas de charge 5: charge unite repartie sur Ia travee 2, \nmoment \nsur 2e appui =-L\n2 \nI 20 =-14,5\n2\n120 =-10,512 \nmoment a mi-travee 1 =-L\n2 \n140 =-5,256 \nAvec une \nredistribution de 40 % sur appui, on obtient : \nmoment \nsur 2e appui = -0,6 X 10,512 = -6,307 \nmoment \na mi-travee 1 =-0,5 x 6,307 =-3,154 \nCas de charge 6 : charge unite repartie sur Ia travee 3, \nmoment sur \n2e appui = 3,504 \nmoment \na mi-travee 1 = 1,752 \nAvec une \nredistribution de 40% sur appui, on obtient: \nmoment sur 2e appui = 0,6 X 3,504 = 2,102 \nmoment a mi-travee 1 = 0,5 x 2,102 = 1,051 \nOn calcule les moments dus aux differents cas de charges et a leurs combinaisons aux \ndifferentes abscisses, que nous avons volontairement \nlimites dans cet exemple pour ne pas \nalourdir",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 767,
+    "line_start": 26979,
+    "line_end": 27021,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

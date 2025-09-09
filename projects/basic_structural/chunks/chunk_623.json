@@ -1,0 +1,17 @@
+{
+  "id": "chunk_623",
+  "text": "2290 FOR 1• 1 TO NX \n2300 LPRINT USING' II#.IIIIII';LG(I);:NEXT I \n2310 LPRINT \n2320 FOR 1• 1 TO NY \n2330 LPRINT:LPRINT' no•'; \n2340 FOR J•l TO NX:Il=(I-1)'NX+J:LPRJNT USING' 11111111 ' ;ll;: NEXT J \n2350 LPRINT:LPRINT USING' IIII';I;:LPRINT' Vx•'; \n2360 FOR J•l TO NX:Il=(I-1)'NX+J:Ul•VX(Il):GOSUB 26lO:GOSUB 3040: NEXT J \n2370 LPRINT:LPRINT USING'II.IIIIII';LG(NX+I);:LPRINT' Vy• ' ; \n2380 \nFOR J • l TO NX:Il•(l-l)'NX+J:Ul• VY(Il):GOSUB 2610:GOSUB 3040: NEXT J \n2390 LPRINT:LPRINT' (m)';:LPRIN'I\"' Mx•'; \n2400 FOR J• l TO NX:Il•(l-l)'NX+J:U1•CX(!l):GOSUB 2610:GOSUB 3060: NEXT J \n2410 LPRINT:LPRINT' ';:LPRIN'I\"' My•' ; \n2420 FOR J • l TO NX:!l•(l-l)'NX+J:Ul• CY(Il):GOSUB 2610:GOSUB 3060: NEXT J \n2430 LPRINT:LPRINT' ';:LPRINT' rx•' ; \n667 \n\n2440 FOR J•l TO NX:ll•(I-I)'NX+J:UI•RX{ll)/E:GOSUB 2610:GOSUB 3080: NEXT J \n2450 LPRINT:LPRINT' ';:LPRINT\" ry•'; \n2460 FOR J•l TO NX:ll•(I-I)'NX+J:UI•RY(ll)/E:GOSUB 2610:GOSUB 3080: NEXT J \n2470 LPRINT:LPRINT\" ';:LPRINT\" fx•';",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 623,
+    "line_start": 22185,
+    "line_end": 22206,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

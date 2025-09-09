@@ -1,0 +1,17 @@
+{
+  "id": "chunk_355",
+  "text": "Lambda2 de 4.975 a 5.950 \nLambda3 de 0 . 700 a I . 300 \nOu i = 1 Non=O =? 0 \n6.5.5. Resultats de DALLRUPT \nDONNEES \n3 Pcnametres 9 Points 6 Triangles 3 Fissures Mu •  0.60 \nX( l)s 0.000 Y( I)• 0.000 \nX( 2)-0.000 Y( 2)•  5.000 \nX( 3)•  8.000 Y( 3)• 5.000 \nX( 4)-8.000 Y( 4)• 0.000 \nX( 5)-Lambcl.al , Y( 5)• 5.000 \nX( 6)·Lambcla2 . Y< 6)·Lambcla3 \nPoint \n7 -Intersection des Droites (  3 4) et ( 56) \nPoint 8 • Intersection des Droites ( 4 5) et (  I  2) \nPoint 9 • Intersection des Droites (  8 6) et (  I  4) \nTriangle I \nde Sommets 1 2 6 de Pivot (  I  2) Fleche Maxi: Point No 6 Charge• 14.25 kN/m2 \nTriangle 2 de Sommets 2 6 3 de Pivot ( 2 3) Fleche Maxi: Point No 6 Charge· 14.25 kN/m2 \nTriangle 3 de Sommets 3 6 7 de Pivot (  2 3) Fleche Maxi: Point No 6 Charge· 14.25 kN/m2 \nTriangle 4 de Sommets 7 6 4 de Pivot ( 5 8) Fleche Maxi: Point No 6 Charge· 14.25 kN/m2 \nTriangle 5 de Sommets 9 4 6 de Pivot (58) Fleche Maxi: Point ~o 6 Charge· 14.25 kN/m2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 355,
+    "line_start": 12564,
+    "line_end": 12585,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

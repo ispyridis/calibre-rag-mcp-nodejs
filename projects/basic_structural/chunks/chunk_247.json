@@ -1,0 +1,17 @@
+{
+  "id": "chunk_247",
+  "text": "10710 \nT(l)•I/TAN(Tii( l)):T(2)•T(l):T(3)•1 / TAN(Tii(3)) \n10720 F(l)•T(l)'5IN(PHI)/51N(PH3):F(2)•F(l) \n10730 PHI•Pl/2-PH3:PH2•PHI:PH3•2'PH1 \n107 \n40 F(3)•1 /TAN(Tii(3))'SlN(PH1 )/5lN(PH3) \n10750 \nRETURN \n10760 IF X1•X2 TiiEN U1•Pl/2:GOTO 10780 \nI0770 U1•ATN((Y2-Y1)/(X2-XI)) \n10780 \nIF X3•X1 TiiEN U2•Pl/2:GOTO 10800 \n1\n0790 U2•ATN((Y3-Y1)/{X3-Xl)) \nI0800 PHJ•ABS{U1-U2) \n10810 \nRETURN \n10820REM---------------------\nI0830 REM LAP pour Quatre Pieux \n10840 X1•E1/2:Y1•E2/2 \n10850 OAX1•.25'PA:OAYI•.25'PB \n10860 X3•0AX1:Y3•0AYI \n10870 LAP(l)•5QR((X3-X1)/\\2+(Y3-Y1)112) \n10880 LAP(2)• LAP(l):LAP{3)• LAP{1):LAP(4)• LAP(1) \n10890 \nRETURN \n10900 REM : T(l) et F(l) pour 4 Pieux \n10910 FOR !6•1 TO NP: \n10920 T(l6)•1/ TAN(Tii(I6)) \n10930 F{I6)•T(l6)/SQR(2) \n10940 \nNEXT 16 \n10950 RETURN \n10960 REM : T(l) et F(l) pour 2 Pieux \n10970 T(l)•ljTAN(Tii(I)):F(!)•T(I) \n10980 T(2)•1jTAN(Tii(2)):F(2)-T(2) \n10990 RETURN \n11000 REM Donnees de Base: Diametres des Barres. Diametres des Mandrins de Cinlrage",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 247,
+    "line_start": 8060,
+    "line_end": 8097,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_443",
+  "text": "-  moindre etaiement \n(pas d'etaiement sauf pour les grandes portees), \n-  suppression de tous coffrages. \nInconvenients \n-\nCOllts de transport eJeves si J'usine est Join du chantier, \n-\nnecessite de disposer de moyens de Ievage importants pour les elements de grande portee \n(160 \nkN pour une portee de 15m en 2,40 m de largeur), \n-  limitation des porte-a-faux, \n-  percements ou trernies \nlirnitees en position et taille. \n9.3. Calculs \nLe cal cui est effectue suivant les prescriptions des Regles BAEL 91 et BPEL 91, completees \npar celles du CPT-Planchers-Titre III-Dalles alveolees [61]. \nLa portee est calculee entre nus d'appuis. La longueur des elements est obtenue a partir de \nIa portee entre nu, majoree des deux longueurs d'appui La. \nLa longueur d'appui La doit etre superieure aux. deux valeurs A\n1 \net A\n2\n• \nValeur deA\n2 \nDaile appuyee \nValeur \nen em en fonction de Ia sur poutre beton ou acler \ndeA\n1 \nportae Len m ou volle en ~ton \nL~10 \nA2~3 \nA1 = P a /15 (*} \n10 < L~ 12,50 A\n2\n~4 \n12,50 < L~ 15,00 A\n2\n~5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 443,
+    "line_start": 15567,
+    "line_end": 15606,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

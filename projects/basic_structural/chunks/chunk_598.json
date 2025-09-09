@@ -1,0 +1,17 @@
+{
+  "id": "chunk_598",
+  "text": "~utr~ de portees Ly. Par contre pour les memes portees Lx et Ly, mais avec des inerties I \ntr~ f~tbles par rapport a Ix ,ce sera it I 'inverse. Entre les deux, on aurait un plancher a poutr~ \nCrOISees. \nLa n:che a.u tiers de Ia J>?rtee d'une poutre soumise a deux charges concentrees au tiers et \naux eux-tters de Ia portee est donnee par (voir chapitre 2 cas 4) · \n/=-5PL\n3\n/(l62EI) ' . \nAinsi \nl'egalite des fleches entraine: \nRL! (P-R)L: \nT = Iy \nou \np \nR=---\n1 L \n1+~ \nLa ' · lxL: \n1 \nL~eactton Rest negligeable si le denominateur est tres eleve. Par exemple si \n~>100 \nI  L\n3 \n• \nX y \n(1) \nOn sera alors dans ]a c fi f . \nLe . on gura ton poutres nervurees reposant sur des poutres principales. \nmoment maxtmum dans les nervures \ndeportees Lx vaut M = R Lx /3. \n654 \nEXEMPLE : Prenons des portees Lx = 9 m et L = 6  m et pour simplifier des poutres de \nroeme largeur b = 0,25 m, une charge repartie uniforme p = I 0 kNim\n2\n. \nLa charge a reprendre \npar nreud vaut P = p Lx Ly /9 = 60 kN.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 598,
+    "line_start": 21058,
+    "line_end": 21094,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

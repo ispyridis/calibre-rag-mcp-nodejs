@@ -1,0 +1,17 @@
+{
+  "id": "chunk_88",
+  "text": "1120 SAD•.6\"F8 \n1130 IF KL-1 TIIEN SAT•-.7\"FT:SATG• SAT:GOTO 1290 \n1140 IF KL• 2 THEN SAT• -1.5\"FT:SATG•-.7\"FT:GOTO 1290 \n1150 IF KL•3 THEN SAT•-100:SATG•-100:GOTO 1290 \n1160IFCOMB(ICM)> 1 TI-J£N 1210 \n1170 SAD• .5\"F8 \n1180 IF KL•  1 THEN SAT• O:SATG• O:GOTO 1290 \n1190 IF KL• 2 TIIEN SAT•-1.5\"FT:SATG• O:GOTO 1290 \n1200 \nIF KL• 3  THEN SAT•-O:SATG•-100:GOTO 1290 \n1210 SAD\n•.6\"F8 \n1220 IFCOMB(ICM)> 2 THEN 1260 \n1230 IF KL• l TIIEN SAT• O:SATG• O:GOTO 1290 \n1240 IF KL•2 TIIEN SAT•-1.5\"FT:SATG=O:GOTO 1290 \n1250 \nIF KL•3 TIIEN SAT•-lOO:SATG•-lOO:GOTO 1290 \n1260 \nIF KL•  l  TIIEN SAT• O:SATG• O:GOTO 1290 \n1270 IF \nKL• 2 TIIEN SAT•-1.5\"FT:SATG• -FT:GOTO 1290 \n1280 IF KL•3 THEN SAT•-lOO:SATG•-lOO:GOTO 1290 \n1290 GOSUB 1820 ' Zone d 'Enrobage \n1300 IF KL<3 TIIEN GOSUB 1330 'Classe I ou II \n1310 IF KL• 3 THEN GOSUB 1890 'Classe III \n388 \n1320RETURN \n1330 REM \n1340 REM Colcul des Moments Resistants Maxi et Mini en Classe 1 et 2 \n1350 \nX•VlBH:SX•SAD:GOSUB 1510:MSUP•MK \n!360 X • V1BH-DP(NP)-ENP \n13 70 IF X >O TI-I£N 1400",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 88,
+    "line_start": 2815,
+    "line_end": 2847,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

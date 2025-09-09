@@ -1,0 +1,17 @@
+{
+  "id": "chunk_680",
+  "text": "verification. . .  . (BAEL 91 art.A.5.3.3) : \n0 \nt d . , d'armatures traversantes sous certames conditions , \nn es 1spense . ·ons) \n-\nla surface de reprise est rugueuse (avec m~e:tt le~tement variables, non susceptibles \n-  !'element n'est soumis qu'a des charges rep Jes, \nd'effets dynamiques ou \nde chocs, ELU \n-Ia contrainte tangente n'excede pas 0•  35 MPa en . ' \n-Ia contrainte nonnale eventuelle est une compressiOn. \n689 \n\nLe calc~l ~e Ia contrainte de cisaillement est effectue, en ELU sous )'action des ch \nd'explOitation q\n2\n. ' arges \n8.4. Exemple numerique \n8.4.1. Donnees \nPortee de Ia dalle : L = 4,00 m \nEpaisseur de \nIa predalle : h \n1 \n= 0,08 m \nEpa!sseur du beton coule sur place (CSP) h\n2 \n= 0,08 m \nEpa1sseur totale de \nIa dalle: 0,16 m \nHauteur utile predalle seule : d\n1 \n= 0,06 m \nHauteur utile dalle entiere : \n~ = 0,14 m \nEnrobage \na 1 'axe des aciers inferieurs : 20 mm \nLargeur de \nIa dalle b = 3,00 m \nB~ton de Ia predalle : fc\n28 \n= 30 MPa, so it cr bu = 0,85 fc\n28\nf 1,5 = 17 MPa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 680,
+    "line_start": 23949,
+    "line_end": 23991,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

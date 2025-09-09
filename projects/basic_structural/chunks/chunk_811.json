@@ -1,0 +1,17 @@
+{
+  "id": "chunk_811",
+  "text": "La deformation d'une poutre flechie est obtenue par double integration de la formule clas-\nsique de Ia Resistance des Materiaux (chap.  1, eq. 12): \nM 1 \ny\" = EI = r \nDans cette formule, M represente le moment flechissant applique a Ia section etudiee, E le \nmodule de deformation longitudinal, dit module d'Young et r le rayon de courbure de Ia \ndefonnee. \n745 \n\nLa valeur du moment d'inertie I est differente suivant que Ia section est fissuree ou non-\nfissuree. \n11.1.1. Section non-jissuree \nLe moment d'inertie de Ia section est calcule en section homogene, c'est-a-dire en section \nbrute du \nbeton augmentee de n fois Ia section des aciers.  Le coefficient d'equivalence n, \nrapport des modules de l'acier et du bet on, est forfaitairement pris egal a 15. (n = Es I Eb) \n1 M nM \nLa courbure vaut alors r = Elb = Els \nPour une charge p appliquee a une travee de portee L, encastree avec des moments M a \nl'appui gauche et M2 a l'appui droit, le moment flechisssant a l'abscisse X vaut : I",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 811,
+    "line_start": 29109,
+    "line_end": 29128,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

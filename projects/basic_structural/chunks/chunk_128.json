@@ -1,0 +1,17 @@
+{
+  "id": "chunk_128",
+  "text": "10960 REM \nRepetition des Donnees Aciers \n405 \n\n10970 IF SORTI-4 THEN 11180 \n10980 IF IMPR>2 THEN 11020 \n10990 \nPRINT:PRIN'rAciers BA\":PRIN'r--\" \n11000 PRIN'rNo Nbre Diametre Distance Section\" \n11010 PRINT' mm m cm2\" \n11020 IF IMPR<2 THEN 11060 \n11030 LPRINT:LPRINT'Aders BA\":LPRIN'r--\" \n11040 LPRIN'rNo Nbre Diametre Distance Section\" \n11050 LPRIN'r mm m cm2\" \n11060 U2•0 \n11070 FORI•! TON6 \n11080 IF E(l)<.0000009 THEN 11140 \n11090 Ul•(DIT([)/1000)1\\2\"PI/4 \n11100 \nll•E(I)/Ul \n11110 IF IMPR<3 THEN PRINT USING\"!Ht ##II 111111.11 ##11.11111111111111.1111\" ;l;ll;DIT(l);D(I);E(I)\"10000 \n11120 IF IMPR>l TI'IEN LPRINT USING\"IIII 111111 111111.11 llllll.lllllllllllllt.llll\" ;l;ll;DIT(l);D(I);E(I)\"IOOOO \n11130 U2•U2+E(I) \n11140 NEXT I \n11150 IF IMPR<3 THEN PRINT USING\" Section Totale d'Ader de Beton Arme • 11111111.11# cm2\";U2\"10000! \n11160 \nIF IMPR>l THEN LPRINT USING\" Section Totale d'Acier de Beton Anne •1111#11.#11 cm2\";U2\"10000 \n11170 IF TOUR >0 TI'IEN GOSUB 8500:GOSUB 9000' Caracteres Mecaniques de Ia Section",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 128,
+    "line_start": 4191,
+    "line_end": 4218,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

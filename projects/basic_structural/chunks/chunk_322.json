@@ -1,0 +1,17 @@
+{
+  "id": "chunk_322",
+  "text": "5.1.2. Bord articuli \nl [ \n2 \n2 \n(3+v)a\n2\n-(I-v)p\n2 \n(')] \nex. =  -87tD (a -r ) 2 ( 1 + v) a2 + (r2 + p2) Log a pour r ~ p \n___ I_ [ \n2 \n2 \n(3 + v) a\n2\n-(I-v) r\n2 \n2 \n( p) J \nex.-81tD (a -p) \n2\n(1+v)a2 + (r +p\n2\n)Log a pourr<p \nP = \n8\n~ [ (I-v) P\n2 \np-~\n2\n)-2 (I+ v) Log ( ~) J pour r ~ p \nP = \n8\nI1t [ ( 1-v) (1-::) -  2 ( 1 + v) Log ( ~)] pour r < p \nP = \n8\nI1t [ (I-v) (2-::-~:)-2 ( 1 + v) Log ( ~) J pour r ~ p \nP = 8~ [ (1-v) (1-::) -2 ( 1 + v) Log (~) J pour r < p \nPour ~e charge trapezoidale de revolution variant de p\n1 \nau rayon r\n1 \na p\n2 \nau rayon r\n2\n, \non a (Flg.29) : \nr2 \nw(r) = 27tfp(p)cx.(p,r)p dp \nrl \nr2 \nM, (r) \n= 27tfp(p)p(p,r)p dp \nrl \nr2 \nM\n6 \n(r) \n= 27tfp(p)8(p,r)p \ndp \nrl \navec \np(p) =pt+(p2-Pt)(p-rt)f{rz-r\n1\n) \n506 \nf \nj p:r1~ \n~ \np \nFlg.29-Charge trapezofdale \nde revolution \n5.2. Exemple. Programme « DALLCIRC » \nFig.30-Semelle clrcu/alre \nSemelle  circulaire de 0,50 m d'epaisseur, soumise a une charge concentree P =  1 MN \n(poteau) \net I' on suppose une repartition des contraintes triangulaire sur le sol (Fig.30) \np 2 \np = -\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 322,
+    "line_start": 11124,
+    "line_end": 11204,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

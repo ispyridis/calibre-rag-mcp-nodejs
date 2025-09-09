@@ -1,0 +1,17 @@
+{
+  "id": "chunk_557",
+  "text": "4.3.1. Mode d'emploi \nLorsqu'il y a plusieurs donnees sur une meme ligne, elles peuvent etre rentrees en format \nlibre \nen les separant par un (ou plusieurs) espace blanc. \n1°Ligne N, \nNombre de ressorts elastiques sous charges verticales ou sous couples \n2° Ligne Nc \nNombre d'abscisses differentes pour des charges ou couples concentres \n3° \nLigne L \n4° Ligne \n(Nr lignes) \n5° Ligne \n(Nc Lignes) \n7° Ligne \nPortee en metres \nxrtkp,kc \nx, = abscisse de !'emplacement du ressort \nkp = valeur du coefficient de ressort sous charge concentree verticale (MNim) \nkc = valeur du coefficient de ressort sous moment (MNm/rd) \nXc,P,C \nXc = abscisse du point d'application d'une charge concentree et d'un moment \nP = charge concentree (MN) \nC = moment concentre (MNm) \nE \nModule d'Young du materiau de Ia poutre (MPa) \nI \nMoment d'inertie de Ia poutre (m\n4\n) \n4.3.2. Donnees \nEn application de l'exercice precedent, on considerera une dalle de 23 m deportee pour \npouvoir negliger }'influence des appuis \nd'extrernites. \nOn a ainsi:",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 557,
+    "line_start": 19741,
+    "line_end": 19775,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

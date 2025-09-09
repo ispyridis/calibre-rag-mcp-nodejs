@@ -1,0 +1,17 @@
+{
+  "id": "chunk_722",
+  "text": "seule, \non peut admettre une repartition uniforme des goujons. \nDans \nce cas, on peut prendre en compte un effort de glissement moyen constant sur Ia \nlongueur critique L,, definie ci-dessus (pour une travee isostatique, Ia longueur critique est \negale it Ia demi-portee). \nDe plus, le nombre N de goujons peut etre calcule en fonction de !'effort normal reellement \napplique Fsd \n= k FRd et non de !'effort resistant du plancher FRd en verifiant que ce nombre \nest \nau moins egal it p N_.n N\n1\nrepresentant le nombre de goujons calcules avec !'effort resis-\ntant FRd· \nSi le moment applique Msd est inferieur au moment resistant de Ia seule poutre acier Mpl,a \n(l'indice pi pour plastique), ii n'est pas necessaire de disposer de connecteurs. Ceux-ci \nseront \ndetermines en fonction du moment au-delit de Mpl,a : Msd -Mpl,a. Cette difference \nsera \nit comparer it Ia difference de moment resistant : \nmoment \nresistant plancher mixte -moment resistant poutre seule = Mpi,Rd -Mpl,a",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 722,
+    "line_start": 25330,
+    "line_end": 25351,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

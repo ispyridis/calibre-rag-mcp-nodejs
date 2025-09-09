@@ -1,0 +1,17 @@
+{
+  "id": "chunk_571",
+  "text": "2070RETURN \n2080 \nREM.----------------\n644 \n***·*** \nQ90 REM Efforts Tranchants et Moments a Gauche et a  Oroite de l'Absclsse x \n~ \n100 \nREM sous une Charge P et un Couple C a l'Absclsse a \n2110 IF X> A THEN 2160 \n20 \nVG• P\"(L-A)/L+CjL:VD-VG \n2\n~\n30 \nMG• P\"(L-A)\"X/ L+C\"X/ L:MD•MG \n~\n140 \nIF x • A THEN VD•VG-P:MD-MG-C \n21\n50 GOTO 2180 \n2160 \nVG•-P\"A/ L+C/ L:VD-VG \n2170 \nMG• P\"A\"(lit-X/L)-C\"(lf-X/ L):MD-MG \n2180 RETURN \n2190 REM--------------\n2200 REM Fleche et Rotation en x sous Charge Unite en   a (phi et omega) \n2210B• L-A \n22\n20 IF X> A THEN 2260 \n22\n30 \nROT-B\"(3f\"X\"X+A\"A-2f\"A\"L)/ ElL/6f \n22\n40 FL• X\"(L-A)\"(X\"X +A\" A-2#\" A\"L)/ ElL/ 61 \n2250 \nGOTO 2280 \n2260 \nROT- A \"(6f\"L\"X-3it\"X\"X·A\" A-2f\"L\"L)/611/EIL \n2270 FL• A\"(L-X)\"(A\"A+X\"X-2f\"L\"X)/611/ElL \n2280RETURN \n2290 REM--·----\n2300 REM Fleche et Rotation en x sous Couple Unite en a (tau et rho) \n2310 ROTA-(A\"A/211-A\"L+L\"L/311)/ EIL \n2320 IF X> A THEN 2360 \n2330 ROT•X\"X/ 21/ ElL+ROTA \n2340 FL- X\"X\"X/611/ ElL+ROTA\"X \n2350 GOTO 2380 \n2360 ROT-(A\"L-L\"X+X\"X/ 21\n)/ElL+ROTA",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 571,
+    "line_start": 20220,
+    "line_end": 20270,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

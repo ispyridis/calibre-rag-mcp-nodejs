@@ -1,0 +1,17 @@
+{
+  "id": "chunk_96",
+  "text": "3240 \nIF BP<l OR ELU> 1.1 THEN READ U(O).U(l):GOTO 3380 \n3250 READ U(O).U(l),U(2):GOTO 3380 \n3260 PRINT:PRINT\"Eflort \nNormal (MN) et Moment (MNm) appliques \"; \n3270 lF ELU<l.l AND BP>O mEN PRINT', Cornbinaison :\"ELSE PRINT\":\" \n3280 \nIF BP< 1 OR ELU> 1.1 mEN 3340 \n3290 PRJNT\"avec \nCornbinaison : • \n3300 \nPRINT\" -0 pour Situation d'Execution· \n3310 PRINT\" -I pour Cornbinaison Quasi-Permanente.\" \n3320 PRINT\" -  2 pour Cornbinaison Frequente.\" \n3330 PRINT\" -  3 pour Cornbinaison Rare· \n3340 \n1F BP>O mEN PRINT\"(L'Eifort de Precontrainte n'est pas a  Decrire ici)\" \n3350 lF BP< I  OR ELU> 1.1 THEN INPUT'N et M (Fin-O) •\"; CL$:GOTO 3370 \n3360 \nINPUT'N Met Cornbinaison (Fin•O) •\"; CL$ \n3370 GOSUB 2290 ' Format Ubre \n3380 lF U(0)-0 AND U(l)•O THEN NMP•NMP-l:GOTO 3420 \n3390 \nLN(NMP)• U(O):LM(NMP)• U( l):COMB(NMP)-U(2) \n3400 \nNMP•NMP+ 1 \n3410 GOTO 3230 \n3420RETURN \n3430 \nREM--------------------\n3440 REM Aciers des Abaques Section non Circulaire \n34SO IF PHIP• O THEN INPUT'Enrobage (cm)•\";ENR:ENR•ENR/100 \n3460",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 96,
+    "line_start": 3107,
+    "line_end": 3139,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

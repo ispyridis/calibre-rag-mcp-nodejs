@@ -1,0 +1,17 @@
+{
+  "id": "chunk_120",
+  "text": "933\n0REM-----------------------\n9340 REM Resultats \n9350 IF TOUR>O THEN 9400 \n9360 \nIF !MPR<3 THEN PRINT:PRINT \"RESULTATS\" \n9370 \nIF IMPR<3 THEN PRINT'\"\"\"\"\"\"-\n9380 IF IMPR> I THEN LPRINT:LPRINT \"RESULTATS\" \n9390 IF IMPR> 1 THEN !.PRINT' ___ _ \n9400RETURN \n9410 \nREM-------------\n9420 REM Ecliture des Resultats en Tableau \n9430 IF SORTI<2 OR SORTI>2 THEN 9540 \n9440 \nIF !MPR> 2 THEN 9490 \n9450 \nPRINT \n9460 PRINT'(x -  Distance de Ia Fibre Neutre a Ia Fibre Superieure)\" \n9470 PRINT'(eo-Excentricite deN par Rapport au Cdg du Beton Seul)\" \n9480 PRINT'(Contraintes en MPa et Deformations en Milliemes) \n9490 IF IMPR<2 THEN 9540 \n9500 \n!.PRINT \n9510 LPRJNT'(x-Distance de Ia Fibre Neutre a Ia Fibre Superieure)\" \n9520 LPRJNT'(eo -Excentrlcite de N par Rapport au Cdg du Beton Seul)\" \n9530 LPRJNT'(Contraintes en MPa et Deformations en Milliemes) \n9540RETURN \n9550REM \n9560 \nPRINT \n9570 IF !MPR<3 THEN PRINT' N   M    x eo \"; \n9580 IF IMPR> 1 THEN LPRJNT' N   M    x eo \"; \n9590 SS$•\" s\":SC$• \" b\"",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 120,
+    "line_start": 3962,
+    "line_end": 3996,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

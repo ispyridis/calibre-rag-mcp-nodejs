@@ -1,0 +1,17 @@
+{
+  "id": "chunk_481",
+  "text": "kN/m \n1,00 \np+g kN/m \n5,85 \n1,33p+1,5g \nkN/m \n7,95 \nE \nMPa 210 000 \nEl MN.m\n2 \n0,19425 \nVERIFICATIONS Sans etai Avec 1 etai Avec2 etais \nPortee \nL m 6,4 3,2 2,13 \nCalcul du moment \net \nde Ia contrainte \np kN/m 7,95 7,95 7,95 \nMcpL\n2\n/8 \nkNm/m \n40,70 10,17 4,52 \ncr-M I (ltv) MPa 1 698 425 189 \nMPa > 330 >330 \n< 3300K \nCalcul de Ia fleche \np kN/m \n5,849 5,849 5,849 \nf \ncoeff. \n0,013 0,0054 0,00688 \n1-\nfois \npl\n4\n/EI \npl\n4\n/EI pl\n4\n/EI \n~ (mm) \n656,73 17,05 4,29 \nsoit 1 \n1 n de Ia portae \n10 \n188 497 \n<240 < 240 \nOK \nOn \nretiendra Ia solution avec deux etais. \n594 \n·Verification de non-glissement acier-beton imposee par I' Avis Technique du CSTB \nPour pouvoir considerer un systeme mixte acier-beton, i1 est necessaire de verifier Ia con-\ndition de non-glissement \na Ia jonction tole et beton. Pour des planchers de bureau, sans \ncharges dynarniques, \nmeme peu importantes, Ia contrainte de cisaillement limite en ELS est \ndonnee par: \n't $ 332 p hI L + 0,085 MPa avec \nh = epaisseur totale du plancher = 0,22 m \nL = \nportee du plancher = 6,4 m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 481,
+    "line_start": 16980,
+    "line_end": 17044,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

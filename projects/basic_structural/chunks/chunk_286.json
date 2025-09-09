@@ -1,0 +1,17 @@
+{
+  "id": "chunk_286",
+  "text": "3.3.4. Sorties sur imprimante \nDONNEES: \nModule d\n'Young -12000 MPa \nCoet. Poisson  -0.000 \nDimensions -20.000 X 5.000 m x m \nEpaisseur-0.200 m \nCharge-  5.00000 \nMN/m2, soit 0.20000 MN \nde X -3.000 a 3.200 m \ndeY -4.000 a 4.200 m \nRESULTATS \n·-------\nX •  3.0000 m \nY -4.1()()() m \nMx-0.01417 MNm/ m \nMy-0 .03774 MNm/m \nFt--o.oo392 m \nX-3.1000 m \nY-4.2000m \nMx-0.01316 MNm/ m \nMy-0.03597 MNm/ m \nFL- .0.00362 m \nVx-.0.00351 MN/ m \nVy-.0.03816 MN/ m \nX-3.1000m \nY-4.1000 m \nMx-0 .01403 MNm/ m \nMy-0.03776 MNm/m \nFL-.0.00393 m \nx-3.2000m \nY-4.l000m \nMx-0.01369MNm/m \nMy-0.03749MNm/ m \nFL--0.00393 \nm \n481 \n\nVx• 0.00122 MN/ m \nVy•-0.01472 MN/ m \nVx•-0.00365 MN/ m \nVy•-0.01476 MN/ m \nvx- -0.00836 MN;rn \nVy•-0.01473 MN;rn \nX  -3.1000m \nY-4.0000m \nMx• 0 .01463 MNm; m \nMy-0 .03744 MNm; m \nFL- -0.00420 m \nVx--o 00350 MN/m \nVy-0 .00862 MN/ m \nX-3.1000m \nY = s.oooom \nMx--o.ooooo MNm/ m \nMy• -0.00000 MNm/ m \nFL• 0.00000 m \nVx• 0.00000 MN/ m \nVy• -0.04905 MN/ m \nM/(0.75h)ll2-1.6780 MPa l.SV/h-0.3678 MPa \nCi.saillement de Poinconnement-0.7001 MPa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 286,
+    "line_start": 9264,
+    "line_end": 9323,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_500",
+  "text": "12.7. Precautions dans les angles \nDans les angles de panneaux de dalle, Ia deformation elastique de Ia dalle est telle qu'il ~ \na  un soulevement des angles qui est generalement gene. Pour un angle correspondant a \ndeux \ncotes articules, ou il n'y a pas d'acier superieur, il est done n~e de disposer \ndes armatures superieures pour eviter une fissure a 45° en partie supeneure de dalle. \nCes armatures peuvent \netre constituees de barres a 45° decalees ou d'un maillage rectan-\ngulaire (Fig.97). \nf \nFig. 97-Ferraillage des angles de dalles \n603 \n\n12.8. Charges localisees \n• Charges fixes (poteau reposant sur une dalle, sans continuite au-dessous par exemple) . \nverifier le \npoin~onnement autour de Ia surface d'application de Ia charge. Mettre des acie . \nverticaux (etriers ou epingles) dans Ia zone \nou le cisaillement depasse 0,045 fc\n28 \n1 'Yb (BAE~ \n§ A.5.2.42). Pour ce faire, Ia dalle doit avoir une epaisseur minimum de 0,22 a 0,25 m.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 500,
+    "line_start": 17604,
+    "line_end": 17625,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

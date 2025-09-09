@@ -1,0 +1,17 @@
+{
+  "id": "chunk_740",
+  "text": ") \n+ 0,5 b~ffh\n0\n2 \nIn \n- centre de gravite de Ia section homogeneisee : vh = mh I Ah \n-moment d'inertie de Ia section par rapport a Ia fibre superieure de Ia dalle: \n~\"sup= Aa (v + ho)\n2 \n+ Ia + b.jJho\n3 \nI (3 n) 0 ' \n-moment d'inertie de Ia section homogeneisee par rapport a son centre de gravtte: \nIh =~\"sup-Ah vh2 \nOn trouvera Ies resultats des calculs dans Ie tableau suivant. \n713 \n\nAinsi, dars notre exemple, Ia fleche de courte duree due aux charges d'exploitation \n(10 kNim sur 3,50 m de largeur) vaut: \n/q; = 5 q L \n4 \nI (384 E, Ih)  = 5 x  35 x  8,86\n4 \n1 (384 x 210 ooo x  85 838,8 w -8) = 15,58 mm \nDe meme en fleche differee, on obtient : 20,58 mrn. \nCoefficients d'equivalence \ncourte \nlongue \nduree \ndun~e \nn • \n6,8852 \n20,6557 \nSections homogeneisees \nBe~on \nAcier \navecn = \navec3n = \n6,8852 \n20,6557 \nAires \nem<! \n2 215,00 \n142,80 \n464,50 \n250,03 \nMoment statique par rapport a Ia fib. \ncm\n3 \n11 075,0 \n3 927,0 \n5 535,51 \nsup. \n4 463,17 \nMoment d'inertie par rap. \na Ia fib.sup. \ncm\n4 \n73 833,3 \n141 082,5 \n151 805 \n144 657",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 740,
+    "line_start": 25992,
+    "line_end": 26053,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

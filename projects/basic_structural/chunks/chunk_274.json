@@ -1,0 +1,17 @@
+{
+  "id": "chunk_274",
+  "text": "2.2.1. Daile soumise d une charge uniforme \ntransversalement \nLe calcul s'effectue comme pour une poutre avec un coefficient de Poisson nul pour les \nmoments. \nPour \nIa verification des deformations en ELS avec v = 0, on pourra utiliser le programme \n« DALLRECT ». \n473 \n\n2.2.2. Daile soumise d un chargement quelconque : \ncharges partielles, lineaires \nou concentrees \nLe calcul doit tenir compte d'un moment transversal de repartition des charges. \nPour une charge concentree, par exemple, \non constate que cette repartition transversale \nrevient \na supposer cette charge repartie sur une certaine largeur b' qui engendrerait le tneme \nmoment maximum par unite de largeur. \nEn premiere approximation, on peut reten.ir Ia regie conservatoire suivante : on prend une \nlargeur d'application \nb' egale a Ia largeur de la charge majoree de l'epaisseur de la dalle et \nde la distance de cette charge a l'appui le plus proche (Fig.6): \nb'., b\n0 \n+ h + L\n1 \n--------~----------------J~ \n, \nS--1 \nL",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 274,
+    "line_start": 8743,
+    "line_end": 8772,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

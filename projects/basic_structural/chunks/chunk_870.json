@@ -1,0 +1,17 @@
+{
+  "id": "chunk_870",
+  "text": "d'interaction \n(p. 381). \n9 \n-  « SEMPIEUX » Semelles sur pieux. Dimensionnement et ferraillage (p. 435). \n10-« NAVIER »Dalles rectangulaires appuyees sur 4 cotes, chargees sur des rectangles. \nCalcul des sollicitations. (Presses \ndes Ponts) (p. 478). \n11 -« DALLRECT » Dalles rectangulaires sur 4 cotes, articulees sur deux cotes opposes \n-\nChargement trapezoidal total. Calcul des sollicitations. (Presses de l'ENPC) (p. 478). \n12 \n-« DALLCIRC »Dalles circulaires articulees ou encastrees sur son pourtour sous char-\ngement \ntrapezoidal de revolution. Calcul des sollicitations. (Presses de l'ENPC) (p. 507). \n13-« DALLRUPT »Dalles de forme quelconque sous chargement quelconque calculees \na Ia rupture. Calcul des sollicitations. (Presses de l'ENPC) (p. 522). \n14 \n-« PLBP » Planchers precontraints par post-tension avec des cables non-adherents. \nCalcul des sollicitations, contraintes et aciers. (ITBTP) \n15 -« PLADA » Planchers-dalles suivant BAEL. Calcul des sollicitations, contraintes et",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 870,
+    "line_start": 32264,
+    "line_end": 32283,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

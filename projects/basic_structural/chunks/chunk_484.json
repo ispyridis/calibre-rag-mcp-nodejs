@@ -1,0 +1,17 @@
+{
+  "id": "chunk_484",
+  "text": "b\n2\n, \nb\n3\n, \n... correspondant a des largeurs de dalle £l:!, a\n3 \net 0 ~1g.88-~). On \ncalcule ensuite Ia travee isostatique de portee 2  b\n3 \nsoumise aux charges t.Fiangulatres et \ntrapezoi'dales comme indiquees sur Ia figure 88-b (voir chapitre 1, art. 13.1). \n595 \n\nLe moment obtenu correspond a des aciers perpendiculaires a Ia Iigne d'appui de longueur \na\n1\n. \nOn procede de meme pour chaque ligne d'appui, c'est-a-dire pour chaque panneau ainsi \nde limite. \npa1 \n2 b3 \n~ ~ \nFig. 88 -Daile quelconque -Delimitation des panneaux et charge \nSoit m le moment correspondant aux aciers perpendiculaires a l'appui. \nPour des aciers orthogonaux Asx et Asyo paralleles respectivement a Ox et Oy, tels que I' appui \ndu panneau fasse un angle e avec les aciers Aw on a Ia relation entre moments unitaires : \nm = mx sin\n2 \ne + my cos\n2 \ne + mxy sine cos e. \n11.1. Exemple 1 : dalle carn~e \nPour Ia largeur de ligne d'appui (Fig.89-a) egale a a, on obtient les charges a appliquer sur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 484,
+    "line_start": 17101,
+    "line_end": 17135,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_861",
+  "text": "Contreplaque (plywood), 740 \nDallages (slabs on grade) \n-calcul (design), 321 \n-en beton de fibre (fiber concrete), 339 \n-fondation (foundation), 329 \n-sous charge concentree (under axial load), \n332 \nDalles (slabs), \n471 \n-circulaires, 505 \n-dispositions constructives, 601 \n-\nepaisses, 604 \n-\nmixtes a bacs collaborants (profiled steel \nsheeting), 589 \n-precontrainte a cables non-adherents, 531 \n-  precontraintes alveolees (prestressed hol-\nlow core slabs), \n570 \n-  de forme quelconque, 510,595 \n-rectangulaires portant dans une direction, \n472 \n-rectangulaires articulees sur 4 cotes, 475 \n-rectangulaires articulees sur 2 cotes et \nencastrees, libres ou articulees sur les 2 \nautres, 482 \n-suivant l'ACI 318-89,489 \n-suivant le BS 8110,501 \nDigression \ndes charges d'exploitation, 169 \nDensite : voir poids \nspecifique \nDescente de charges (lowering of loads), 173 \nDimensionnement (design) :  voir pre-dimen-\nsionnement \nDispositions constructives (detailing) \n-dalles, 601 \n-pieux, 362 \nEffort tranchant (shear force), 4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 861,
+    "line_start": 31941,
+    "line_end": 31980,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

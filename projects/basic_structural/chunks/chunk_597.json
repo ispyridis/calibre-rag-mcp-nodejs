@@ -1,0 +1,17 @@
+{
+  "id": "chunk_597",
+  "text": "-  deux poutres de longueur Lx et d'inertie Ix \n-deux poutres de longueur Ly et d'inertie I  avec L < L \ny y X\" \nLes extremites sont supposees articulees, et Ia charge uniforme p est supposee concentree \naux \nnreuds au travers de quatre charges P = p L   L 1 9 Les charges r.tpartt' 't · , \nd · t , . x y • c es st uees pres \nes apputs son supposees transmtses directement a ces appuis. \n., \n. \nLx \nl..r \nly \nix \nLy \n., \n• \nFig. 21-Plancher a poutres croistJes 3 x 3 \nS\"J•· . \n1 \nmertte I:' des poutres deportees Lx est faible et que Ly << Lx, on est en droit de enser \nque \nle fonctw~ement de !'ensemble est celui de nervures deportees Lx reposant !ur des \n~utr~ de portees Ly. Par contre pour les memes portees Lx et Ly, mais avec des inerties I \ntr~ f~tbles par rapport a Ix ,ce sera it I 'inverse. Entre les deux, on aurait un plancher a poutr~ \nCrOISees. \nLa n:che a.u tiers de Ia J>?rtee d'une poutre soumise a deux charges concentrees au tiers et \naux eux-tters de Ia portee est donnee par (voir chapitre 2 cas 4) ·",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 597,
+    "line_start": 21035,
+    "line_end": 21062,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_140",
+  "text": "et B = dimensions en plan de Ia semelle \nC =cote equivalent du pieu s'il etait carre :  C = J1tD\n2 \nI 4 \nP = charge apportee par le poteau \ncrs = contrainte de calcul des aciers en ELU ou en ELS. \nLa methode des bielles pennet de calculer : \n. \nIa hauteur utile : d;?: (C-b) I 4 et d;?: (C -a) I 4 \n. Ia section d'acier: \nAs;?: P (C -b) I (8 d crs) etAs;?: P (C -a) I (8 d crs). \n411 \n\nC~pendant comme les differe~c~ <:; -a ~t C  -b sont faibles, on est amene alors : \n-\n~ p~endre une hauteur consetllee egale a 0,90 D et au minimum de 0 75 D \n-a dtsposer d'un pourcentage minimum d'acier (voir en 9.1 ci-dessus). \nQ, \n-\n1---L.. \nrl\"'\n1\niu.,.~; \n(ci pro \n•• l'pt~ou \nl•nj•~ :~; nooiP7C~wt) \nI \nI \nI \nv· \nI \n' \nI \nI \nI \nH \n:... \nfoe. \ntires Jr.,,..;3•\"t\"\"\" \nI \nI I \n-\n_, \n.;,.,......-\n-\nI> \nA \nEXEMPLE: \n3 \nu, \nItt. \n·,ra ,. rur ~ \n,.t.,_, p/cu \nf\"\">'•,~rr si \nmc-t'f J \n(d. \ntno \nr \nFig. 11 -Semelle sur un pieu \n~onnees.: Poteau 0,20 x 0,60 m transmettant une charge ELUde 1,6 MN, \npteu de dtametre D = 0 60 m \nbeton de resistance fc\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 140,
+    "line_start": 4579,
+    "line_end": 4641,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_406",
+  "text": "8.3.3. Decoupage des bandes generales en bandes \nsur appuis et en bandes en travees \nChaque bande generale comprise entre deux files de poteaux, est decoupee en (Fig.67) : \n-deux demi-bandes sur appuis de largeur L'ya = 1,5 (bl2 +h) chacune, pour !'evaluation \nde Ia resistance de Ia dalle aux moments sur appuis, \n-  une bande \nen travee de largeur L'yr = L'ya + Lx I 10 pour I' evaluation de Ia resistance de \nIa dalle aux moments en travee. \nOn devra verifier que ces valeurs ne depassent 0,25 L>-sauf pour les panneaux tres allonges \n(Lx > 2 Ly), ou Ia limite est portee a 0,3 Ly \n552 \nOeml-bande sur appul \nLx \nl'ya=1,5 O,Sb+h) \nFig. 67-Bandes d'appui et bandes centrales \n8.3.4. Rep~rtition des moments globaux et des aciers \nLes moments calcules pour une bande generale, de. iargeur (L~; + Ly;. \n1\n) \nI 2, sont a r~pa~ir \n· t J  es bandes sur appuis et Jes bandes en travee pour terur compte de Ia transmtsston \nswvan . , & bl (F\" 67) \nd charges vers Ies poteaux par",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 406,
+    "line_start": 14143,
+    "line_end": 14165,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

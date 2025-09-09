@@ -1,0 +1,17 @@
+{
+  "id": "chunk_508",
+  "text": "representent un poids de 1,55 kN). Pour un beton courant, supposons que le tas de beton \nforme, avant etalement, un parallepipede de 1,20 x 1,20 x 0,27 m. \nLa surepaisseur de beton est done de 0,27 -0,04 = 0,23 m pour une table de compression \nde 4 em (partie de beton coule sur les entrevous). \nPour une portee L, on peut admettre Ia disposition de charges de Ia figure 99 \navec P = 0,9 kN (poids d'un homme) \np = \n0,23 m x 23 kN/m\n3 \nx a = 5,29 a kNfm (pour une largeur transversale a) \nl\np 1\" IP \n1111111111111 t \nb' \nc' l \nC: A.& J c' \n1 \nL \nFig. 99-Charges dues au coulage du baton -Example \nLe moment maximum a mi-travee vaut : \nM = P c' + p (L\n2\n-4 b'\n2\n) /8 \navec b= 1,2m b'= 1,4m \nc = 1,8 m c'\"\" 1,1 m \nsoit M = \n0,45 L-0,81 + 1,587 a L-0,952 a \nPour a = 0,60 m (valeur courante), on obtient M  = 1,40 L -  1,38 \nSi on applique un coefficient de majoration dynamique de 2, on trouve : \nM \n= 2,80 L-2,76 kNm (courbe 1). \nComparaison \n(Fig.lOO) avec une charge repartie de 2 kN/m\n2 \nou concentree de 2 kN \nouP=L: \nCPT: 2 kN/m\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 508,
+    "line_start": 17744,
+    "line_end": 17783,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

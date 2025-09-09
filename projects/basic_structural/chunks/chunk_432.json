@@ -1,0 +1,17 @@
+{
+  "id": "chunk_432",
+  "text": "1.382 1.185 \n181.42 \n209.48 \n0.00 0.00 \n4 0.271 0.000 \n154.53 \n0.00 \n0.00 \n0.00 \nUmite Elastique de l'Acier: 500.0 MPa \nACIERS 1NFERIEURS \nNOTA: !ere Ugne -:Largeur (m). \n2eme Ugne -:Moment (kNm). \n3eme Ugne -:Aciers (cm2/m). \n• Repartition des Aciers • \n---------------------------------------·--------------------------------------\nDeml-Bande Centrale Banda SUI Appui Deml-Bande Centrale \nSuperieure \nInterleure \n------------------------------------------------------------------------------\n: \nTrav. \n: Appui \n: Mi : \nAppui \n: \nAppui \n: Mi : \nAppui \n: \nAppui \n: Mi \n: \nAppui \n: \nNo :Gauche : Trav. : \nDroit :Gauche : Trav. : Droit \n:Gauche : Trav. : Droit \n------------------------------------------------------------------------------\n1.750 1.250 1.750 1.500 2.540 \n~roo \n2.000 \n1.460 \n2.000 \n0.00 29.97 \n0 .00 0.00 44.96 \n.00 0.00 29.97 0.00 \n0.000 2.437 0.000 0.000 3.628 0.000 0.000 \n2.082 \n0.000 \n2 \n1.750 \n1.250 1.750 1.500 2.540 1.500 \n2.000 \n1.460 2.000 \n0.00 20.17 0.00 0.00 30.26 0.00 0.00 \n20. 17 \n0.00 \n0 .000 \n1.632 0.000 0.000 2.422 0.000",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 432,
+    "line_start": 15189,
+    "line_end": 15248,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

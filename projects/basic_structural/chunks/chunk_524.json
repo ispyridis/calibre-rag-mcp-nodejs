@@ -1,0 +1,17 @@
+{
+  "id": "chunk_524",
+  "text": "Calcul les sollicitations de poutres continues pour chaque cas de char-\nges \ntrapezo\"idales partielles, concentrees ou mobiles \n« \nBAEL» \nVerification des contraintes,  determination des aciers et metre estime \ndes quantites d'une poutre continue en baton arme suivant le BAEL 91 \n« CM» \nDetermination des contraintes enveloppes des cas de charge de poutres \ncontinues \nmetalliques \n« EC2» \nVerification des  contraintes, determination des aciers et metre estime \ndes quantites d'une poutre continue en \nbaton arme suivant I'Eurocode 2 \n614 \nProgramme \nde dalles \nDomaine d'application \nou planchers \nverification des contraintes, determination des aciers et metre estime \n« BS» \ndes quantites d'une poutre continue en baton arme suivant le reglement \nbritannique BS 8110 \nVerification des contraintes, determination des aciers et metre estime \n«\nACI» \ndes quantites d'une poutre continue en Mton arme suivant le reglement \namericain ACI318-89 \nVerification des contraintes,  determination des aciers et metre estime",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 524,
+    "line_start": 18223,
+    "line_end": 18252,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

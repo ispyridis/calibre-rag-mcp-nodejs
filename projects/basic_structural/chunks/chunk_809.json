@@ -1,0 +1,17 @@
+{
+  "id": "chunk_809",
+  "text": "11. CALCUL DE LAFLECHE D'UN PLANCHER \nLe calcul d'un plancher est effectue pour chaque element du plancher. \nAinsi, Ia fleche totale au milieu d'une dalle appuyee sur deux cotes est egale a Ia fleche de \nIa dalle proprement dite, augmentee de Ia fleche des poutres qui Ia supportent. \nOn distingucra le cas des dalles ou poutres en materiau non fissure (acier, aluminium, beton \nprecontraint, bois) de celui du beton anne ou le moment d'inertie est fortement diminuee \npar 1' ouverture des fissures. \nPour certaitms materiaux (beton, bois) susceptibles de fluer sous chargements de longue \nduree, \non devra tenir compte de Ia deformation differee de fluage. \nComment calculer Poutre ou dalle portant Daile portant \nIa fleche? dans une direction dans deux directions \nMetal, bois ou baton Formulas de ADM, voir Chapitre 1 Programmes « NAVIER » \nprecontrain! \net Formulaire chapitre 2 et « DALLRECT » \nBeton arme Programme « FLECHE2 >> \nVoir ci-apres",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 809,
+    "line_start": 29082,
+    "line_end": 29098,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_634",
+  "text": "Remarque \n.  t'stance a ]a flexion est superieure de quelques pour cent (4 a 10 %) suivant le type de \nLa res 1' d · 1 · d · \npro \nfil\ne si J'on prend en compte a  aptatton p astique es secttons. \n6.3. Exemple de calcul (suivant les Regles CM 66) \nD \n' terminons Jes elements du planchet de ]a figure 28 destine a supporter une charge de \ne \n2 \n~~t';;:~: ·une P?rt.ee ?e caillebottis ~e 1,60 m, valeur fixee pard~ besoins ~e l:utilisateur \npour pouvoir beneficter de \n1,40 m hbre pour passages de condmtes, canaltsat.Ions, esca-\nliers,... \n2 \n· \nLa masse d'un tel caillebottis est de 35 kg/m (0,35 kNim\n2\n). \nLes coefficients ponderateurs retenus sont de 1,5 pour les charges d'exploitation et 413 pour \nJes charges permanentes. \n6.3.1. Poutrelles \nPortee : L = 2,80 m \ncharge \nponderee = 1,60 m x (1,5 x 10 kNim\n2\n) \n+ 413 x (1,6 m x 0,35 kNim\n2 \n+ poids propre) \ncharge non \nponderee = 1,6 x 10 + 1,6 x 0,35 + poids propre = 16,56 kNim\n2 \n+ pp",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 634,
+    "line_start": 22538,
+    "line_end": 22572,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

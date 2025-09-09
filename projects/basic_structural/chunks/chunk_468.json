@@ -1,0 +1,17 @@
+{
+  "id": "chunk_468",
+  "text": "1870 LPRINT'No a b h S\" \n1880 LPRINT\" m m m m2\" \n1890 FOR 11•1 TON \n1900 IF IMPR<3 TilEN PRINT USING\"## #lUlU 1111.111111 IIIUIU illl.llllltii\";Il;A(Il);B(Il);C(Il);(A(ll)+B(Il))j \n2'C(Il) \n1910 IF IMPR>1 TiiEN LPRINT USING\"III 1111.11111 ltlt.ltllll ltll.llllll lll.lllllll\";ll;A(Il);B(I1);C(I1);(A(l1)+B(I1))/ \n2'C(I1) \n1920NEXTI1 \n!930 IF IMPR<3 TIIEN PRINT \n1940 IF IMPR> 1 TilEN LPRINT \n1950 IF NT•O TilEN 2170 \n1960 IF IMPR>2 TIIEN 2000 \n1970 PRINT' Aciers ou Vldes :\":PRINT \n1980 PRINT\"No Type Nbre Coe!f Dist a b c Aire\" \n!990 PRINT\" (OU I) en metres m2\" \n2000 IF IMPR<2 TIIEN 2040 \n20 I 0 LPRINT' Aciers ou Vides :\":LPRINT \n2020 LPRINT'No Type Nbre Coe!f Dis! a b c Aire\" \n2030 LPRINT' (ou r) en metres m2\" \n2040 FOR 11•1 TO NT \n2050 GOSUB 2380 ' Conversion \n2060 IF IMPR>2 TIIEN 2110 \n2070 IF TYP•1 TIIEN PRINT US!NG\"IIII Trapeze Ill 11111.11 1111.11111111 1111.11111111 1111.11111111 1111.11111111 \n1111.111111111111\";11;NB;COEF:D1;A;B;C;(A+B)/2'C",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 468,
+    "line_start": 16541,
+    "line_end": 16564,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

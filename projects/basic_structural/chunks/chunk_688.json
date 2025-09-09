@@ -1,0 +1,17 @@
+{
+  "id": "chunk_688",
+  "text": "1\n) pour la partie triangulaire \n22 -t Vb2b b2aJ 0..V.Z \nZ22 = (2 dl + d2) I 3 \nM22 = F22 Z22 \nF2 = F21 + F22 \nM\n2\n=M\n21 \n+M22 \nLes deux equations a verifier sont : \nM = 7,68 kNm/m = M1 + M2 \net F\n1 \n+ F2 =As Osla \n. tabl ur par exemple, les valeurs don-\nOn trouve, par approximations successtves, avec un e \nnees sur la figure 36. \nverification \nEbl = 0,482879 \nEsl = 1,207119 \nEbla = 0,591558 \nEsla = 1,012561 \nEb\n2\nb =-0,0058264 \nEb2a = 0,108679 \ncrbla = 6,7397 MPa \ncr \n1 \n= 202,512 MPa \ncr:~ =  -0,062467 MPa \ncrb2a = 1,16519 MPa \n693 \n\neb2b -0,058264 !I. \neb2a •  0,10809 !I. \nts1 -1,207119 !I. \nXI : dl ebla I (ebla + est.J = 0,0221265 m \nF1 -0,5 X1 crbla = 74,563 kNmfm \nZt = d1 -x1 I 3 = 0,0526245 m \nMt \n= F1 Zt = 3,9238 kNmfm \nF2t = 93,2153 kNim pour Ia partie constant \nZ21 = 0,1000 m e \nM21 = 9,32153 kNmfm \n140 80 \nAcierAs \n60 \n20 \nFig. 36-Deformations et contraintes \nF22 = 0,5 (crb2b-crb2.J (dz-d)-49 10 \nZ22 = 0,11333 m \n1 \n-  -' \n63 \nkNim pour Ia partie triangulaire \nM22 = -5,56536 \nF2 = 44,109 kNim \nM2 = 3,75617 kNmfm",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 688,
+    "line_start": 24356,
+    "line_end": 24416,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

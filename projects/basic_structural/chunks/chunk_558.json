@@ -1,0 +1,17 @@
+{
+  "id": "chunk_558",
+  "text": "4.3.2. Donnees \nEn application de l'exercice precedent, on considerera une dalle de 23 m deportee pour \npouvoir negliger }'influence des appuis \nd'extrernites. \nOn a ainsi: \n-des ressorts aux abscisses 10m 12,50 met 13m \n- qui ont un coefficient pour les charges verticales ega I a kp = 8 EI I L \n3\n, \nLet I etant respec-\ntivement \nIa portee et l'inertie de Ia poutre en Te, soit: \nkp = 48 X 30 000 X 0,01305110\n3 \n= 18,79. \nSi l'on prend en compte Ia resistance a Ia torsion de Ia poutre en Te, on determine son \nmoment d'inertie de torsion K = :E k\n2 \nxl y pour chacun des rectangles (de cote x et y avec \nx < y) Ia composant. Mais, compte tenu du fait que le resultat obtenu est legerement infe-\nrieur a Ia valeur exacte, on peut prendre h -0,75 h\n0 \nau lieu de h -h\n0 \npour longueur du \nrectangle d'ame. \nLa valeur du coefficient 1vz est fonction du rapport x I y. Elle est donnee dans le tableau \nresume «Torsion» en fin de ce chapitre. Pour des rectangles tres plats (x 1 y < 0,1), le \ncoefficient vaut \n113.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 558,
+    "line_start": 19771,
+    "line_end": 19800,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

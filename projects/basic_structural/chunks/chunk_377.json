@@ -1,0 +1,17 @@
+{
+  "id": "chunk_377",
+  "text": "Soit une dalle sur poutres paralleles, dont Ies charges pennanentes autres que le poids pro. \npre sont de \n0,9 kNim\n2\n, \nrecevant une charge d'exploitation q de 2,5 kNim\n2\n, \nconstituee d'un \nbeton de fc\n2\ns = 30 MPa et annee d'aciers passifs de limite elastique fe = 500 MPa. La \nprecontrainte est assuree par des mono-torons gaines graisses T15 S declasse 1860 TBR: \nsection= 150 mm\n2\n,!p,\n8 \n= 1860 MPa, relaxation a 1 000 heures = 2,5 %. \nRemarques \nI. La resistancefc\n28 \n= 30 MPa a ete choisie pour pennettre une mise en tension et un decof-\nfrage plus rapide. \n2. On a  toujours interet a prendre le toron de plus grande section (T 15 S), de plus grande \nresistance (classe 1860) et de tres basse relaxation (TBR). \n7.4.2. Epaisseur \nElle est de l'ordre de 1140° a 1150° de Ia portee. Retenons h = 0,32 m, d'ou Ia valeur des \ncharges pennanentes \ng = 0,32 x 25 kNim\n3 \n+ 0,9 = 8,9 kNim2. \n7.4.3. Effort de precontrainte P \nNous souhaitons limiter au maximum Ies defonnations de Ia dalle. Pour cela, nous equili-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 377,
+    "line_start": 13091,
+    "line_end": 13123,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

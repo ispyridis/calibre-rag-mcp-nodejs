@@ -1,0 +1,17 @@
+{
+  "id": "chunk_131",
+  "text": "RETURN \n406 \n11520 REM-----\n11530 REM Trace des Courbes d'lnteraction \n11540 PRINT:INPUT'Suite ';UU:CLS \n11550 NPTA-490 • Nombre de Points d'Ecran en Absclsse • 490 \n11560 NPTB•260 • Nombre de Points d'Ecran en Ordonnee -280 \n1\n1570 \nMG•20 ·Marge aux Bords \n1158\n0 \nXA• 100:XB•-100:YC•-IOO:YD·100 \n11590 \nNT9•KN2 \n1\n1600 \nFOR 11- 0 TO NT9 • Recherche des Maxi et Mini de M et N \n1161\n0 IF TN(II,1)>XB THEN XB• TN(II.1) \n11620 IF TN(II.1)<XA THEN XA•TN(Il.l) \n116\n30 IF TM(Il.1)>YC THEN YC•TM(Il.l) \n11640 IF TM(Il.1)<YD THEN YD•TM(II.1) \n11650 NEXT II \n11\n660 IH• XA/(XA-XB)'(NPTA-2'MG) \n11\n670 JH•YC/<YC-YD)'(NPTB-2'MG) \n11680 LINE(MG.JH+MGHNPTA-MG.JH+MG) 'Axe Ox \n11690 LINE(IH+MG.NPTB-MG)-(IH+MG.MG)' Axe Oy \n11700 JLX•(NPTA-2\"MG)/(XB-XA) \n11710 JLY•(NPTB-2'MG)/(YC-YD) \n11720 X • XB:GOSUB 12230 \n117 30 !LX •JLX\"XB/X3 \n11740 X•YC:GOSUB 12230 \n11750 ILY•JLY\"YC/X3 \n11760 X2•X1 ·Barrettes sur Oy \n11770 X-ABS(YD):GOSUB 12230 \n11780 \nXl•Xl'SGN(YD) \n11790 FOR IX•Xl TO X2 \n11800 Y• JH+MG-ILY'IX \n11810 LINE(!H+MG-5.YH!H+MG+5,Y)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 131,
+    "line_start": 4260,
+    "line_end": 4303,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

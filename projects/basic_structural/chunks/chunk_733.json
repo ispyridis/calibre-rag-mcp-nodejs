@@ -1,0 +1,17 @@
+{
+  "id": "chunk_733",
+  "text": "0\n-\nvh) \nLa racine v\n11 \nde cette equation du 2e degre donne Ia hauteur du beton com prime et Ia section \nde beton a prendre en compte : Ac = b vh \nLes equations {4) et (5) ci-dessus, donnant F, et M, restent valables en remplayant \n(vh -0,5 h\n0\n) \npar 0,5 h\n0\n• \n9.7. Deformations en phase d'exploitation \nOn calcule les fleches sous les differentes charges : \n-\nfleche initiate en phase de construction due aux poids morts existant avant Ia realisation \nde Ia liaison acier-beton, \n-fleche instantanee due a Ia charge d'exploitation q en considerant Ia structure complete, \n-  fleche \ndifferee due ala charge (ou fraction de charge) d'exploitation de longue duree q. \nCette demiere doit tenir compte du phenomene de fluage du beton comprime. A defaut de \ncalculs plus precis, on peut utiliser un module d'Young egal au tiers du module d'Young \ninstantane, soit \nEc I 3. \nLe calcul est effectue en section homogeneisee en assimilant Ia section de beton a une \nsection",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 733,
+    "line_start": 25634,
+    "line_end": 25661,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_759",
+  "text": "M\nEn a~d2tttso~lant les effets des cas a) et b), le moment resistant de Ia section vaut. \nRd -Jy Ya + Y P 12 ' \nsi S designe le moment statique de 1 rt' d   1 · , \ngravite (valeur donnee dans le catalo~~: d':s ;o~~i~~~:::~q:~d~~~~ de son centre de \n·Moment resistant avec Ia poutre et Ia dalle (Fig.5\n1\n) \nGa \n• fy/ya \nFig. 51 -Flexion composee avec dal/e, axe neutre dans Ia dal/e \nSi nous supposons que I' · \nI' effort de traction de Ia poaxetr neuttr~ esl t, dans Ia dalle, Ia poutre est entierement tendue et \nu e es ega a: \nF = Aa/yl 'Ya \n722 \nl \nL'effort de compression de Ia partie de dalle comprimee equilibre !'effort de traction de la \npoutre et !'effort de \nprecontrainte, il vaut: \nP + F = beff y (0,85 lck I Yc) \navec \np \n= effort de precontrainte \nbeff = largeur efficace de Ia dalle = Min [largeur reelle; L\n0 \n/4] \navec L\n0 \n= L pour travee isostatique \nL\n0 \n= 0,8 L pour travee de rive de poutre continue sans console \nL\n0 \n= 0,7 L pour travee intermediaire de poutre continue \ny = hauteur de dalle comprimee \nOn",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 759,
+    "line_start": 26571,
+    "line_end": 26608,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

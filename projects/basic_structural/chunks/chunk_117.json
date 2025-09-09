@@ -1,0 +1,17 @@
+{
+  "id": "chunk_117",
+  "text": "FORI=! TON7 \n8590 U3=U3+C(I) \n8600 Ul• Ul +(A(I)+B(I))\"C(I)/2 \n8610 U2-U2+ A(I)\"C(I)\"(U3-C(I) /2)+(8(1)-A(I) )\"C(I) /2.(U 3-C(I) /3) \n8620 U4= U4 + A(I)\"C(I)\"(U3-C(I)/2)112+ A(l)\"C(l)A3 /I 2 \n8630 U4• U4+(B(I)-A(I)).(U3-C(I)/3)112•C(I)/2+(B(I)-A(I))•C(I)II3/36 \n8640 NEXT! \n8650 Vl•U2/Ul \n8660 U4•U4-U1.Vl.Vl \n8670 \nV2•U3-Vl \n8680 V5•U3 \n8690 U5=SQR(U4/Ul) \n8700 U6-\nU4/Ul/Vl/V2 \n8710 SECB=Ul \n8720 \nINER•U4 \n8730 HT-Vl+V2 \n401 \n\n8740V1B-V1 \n8750 U2-U4/V1 \n8760 U3-U4/V2 \n8770RETURN \n8780 \nREM:------· \n8790 \nREM Ecriture des Caracterlstiques Mecx:miques \n8800 IF TOUR>O THEN 8990 \n8810 \nIF IMPR>2 THEN 8900 \n8820 \nPRINT \n8830 PRJNT'Caracterlstiques Mecx:miques • \n8840 PRINT''\n-----· \n8850PRINT \n8860 \nPRINT' Section Beton Seul\" \n8870 PRINT USING\"S-IIU.UUU m2 1/vl-U.IIU#U m3 vl-U.#### m Giration -##.UU m\";Ul;U2;Vl;U5 \n8880 PRINT USING\"l-IIU.#U#H# m4 I/v2-##.###### m3 v2-##.#U# m Rendement-II#.UU\";U4;U3;V2;U6 \n8890PRINT \n8900 \nIF !MPR<2 THEN 8990 \n8910 \n!.PRINT \n8920 LPRJNT'Carac terlstiques Mecx:miques • \n8930 !.PRINT'· \n·-\n8940LPRINT",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 117,
+    "line_start": 3850,
+    "line_end": 3900,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

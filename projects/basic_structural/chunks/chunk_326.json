@@ -1,0 +1,17 @@
+{
+  "id": "chunk_326",
+  "text": "o.oo .0.44 0.00 132.64 132.64 \n0.40 .0.37 335.73 33.31 90.87 \n0.80 \n.0.24 99.48-3.38 50.41 \n1.20 \n.0.12 20.74-6.01 31.58 \n1.60 0.00 0.01 0.00 22.91 \nReaction \nd'Appui -0.01 kN/m \n509 \n\n6\n• \nCALCUL DES DALLES A LA RUPTURE_ \nMETHODES DES LIGNES DE RUPTURE \nCette methode suppose une rupture le Ion de li d . , \nplans qui tournent au tour de ces lignes co~dider~esc rottesdseparant un ce~in nombre de \nomme es rotules plastlques. \n6.1. Conditions d'appuis \nExemple: dalle sur trois appuis articules. (Fig.\n32\n) \nUgende: \nIWIWIW \nxxxxx \nappui Iibre \nappui \narticule \nappui encastre \nFig.32 -Exemple de dafle\" \n6:2·, Re~herche des mecanismes de rupture \ncmemabquement admissibles \nLes elements,  apres rupture rest t   I , . \nrotati~n de I' element originai : en p  ans et se dedwsent par rotation autour d'un axe de \n-\n~es hgnes de rup.ture sont appelees !ignes d'articulation (Fig 33) \n-\nes ~xes de rotation sont des axes d'appuis . , \n-  les hgnes d'articulation passent \npa 1 .' d'' . \n(eventuellement",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 326,
+    "line_start": 11384,
+    "line_end": 11424,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

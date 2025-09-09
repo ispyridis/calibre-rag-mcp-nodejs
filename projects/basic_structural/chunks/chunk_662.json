@@ -1,0 +1,17 @@
+{
+  "id": "chunk_662",
+  "text": "2250 !.PRINT: !.PRINT USING'Llmile Elastique de l'Acier •1111111 MPa';SE \n2260 LPRINT:LPRINT' ' \n2270 IF CODE•! THEN !.PRINT USING1 Contr. Maximum I 11111.11 I 111111.11% l';CONM'SE/lOO;CONM \n2280 IF CODE· I THEN !.PRINT USING'! Cisai. Maximum I 11111.11 I ititll.#% l';TONM\"TAUM/!OO;TONM; \n2290 If CODE•I THEN !.PRINT USING' (sur ititll% de Ia Hauteur du Protile)\";COFHT' 100 \n2300 IF CODE•2 THEN !.PRINT USING'! CMSd/MRd)max I I itit#.ll% l';CONM \n2310 IF CODE•2 THEN !.PRINT USING'! (VSd/VRd)max I I #itit.it% l';TONM \n2320 !.PRINT USING'! Fleche Maximum I 1/111111111 I 11111.1% l';FIJ/FONM\"IOO;FONM \n2330 !.PRINT' • \n2340 LPRINT:LPRINT \n2350 LPRINT'DONNEES et CHARGES (Le polds propre est pris automatiquement)\":LPRINT' ------· \n2360 !.PRINT 'Nom Profile Long. Alre Inerlie 1/v Pds Pr. Q a (kN KN/m et m) Coeff.' \n2370 LPRINT' m cm2 cm4   cm3 kN/m pl p2 al a2' \n2380 PTOT•O:TNOMB· O \n2390 FOR 1• 1 TO NP \n2400 11•NOPF(I) \n2410 TNOMB•TNOMB+NOMB(I) \n2420 PPC• ZZS(I1)'9.81'7.85 \n2430 PTOT•PTOT+PPC\"L(I)\"NOMB(I)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 662,
+    "line_start": 23447,
+    "line_end": 23465,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

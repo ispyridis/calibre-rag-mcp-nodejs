@@ -1,0 +1,17 @@
+{
+  "id": "chunk_323",
+  "text": "(poteau) \net I' on suppose une repartition des contraintes triangulaire sur le sol (Fig.30) \np 2 \np = -\n2 \n= 5,093 MN/m , a= 0,25, r = I,60 m, h = 0,5 m, \n1ta \n-3P 4 ,na3 \nq = -\n2 \n=  -0,373 MN/m \n2 \n4,720 \n1tr \nOn a ainsi un moment nul (bord libre) et \nun effort tranchant nul au bord. \nOn est bien sur un appui circulaire exte-\nrieur avec une reaction nulle. \nDeterminer \nle moment maximum et I' ef-\nfort tranchant. \nPour I'application du programme \n« DALLCIRC », Ia charge vaut \n(Fig.3I): \n0 \na ·0,3147 r \nFig.31-Valeurs des charges en kNjm\n2 \np+q= \net \n4720 kN/m\n2 \n4778,3 kN/m\n2 \n-  314,7 kN/m\n2 \nOkNfm\n2 \nau centre, \nau rayon \nau rayon \nau rayon \na -='b,25 m, \na+= 0,25 m, \nr = l,60m. \n5.2.1. Mode d'emploi « DALLCIRC » \nLigne 1 k \nk = l pour une dalle circulaire articuiee sur son pourtour \n= 2 pour une dalle circulaire encastree sur son pourtour \n507 \n\nLigne 2 \nLigne 3 \nLigne 4 \nLigne \n5 \nLigne6 \nLigne 7 \nLigne 8 \nLigne 9 \nLigne \n10 \nLigne 11 \n1 \n1.6 \n0.5 \n12000 \n0 \n4 \n2 \n0 \n0.25 \n4720 \n4778.3 \n0.25 \n1.6 \n-314.7 \n0 \n0 \n508 \nr \nr = rayon de Ia dalle circulaire (m)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 323,
+    "line_start": 11200,
+    "line_end": 11281,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

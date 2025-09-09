@@ -1,0 +1,17 @@
+{
+  "id": "chunk_249",
+  "text": "11280 DATA FIN \n459 \n\n10. LONGRINES \nLes longrines sont des poutres, en general en beton arrne, qui sont coulees sur le sol et qui \nrelient des fondations superficielles \nou des semelles sur pieux (Fig. 8 ci-dessus). \nLeur role est de transmettre les efforts de traction ou de compression pouvant exister entre \nles fondations. Accessoirement, elles pellVent jouer le \nrole de poutre pour reprendre des \ncharges verticales \nou des moments. \n10.1. Longrines de liaison \nPour eviter ou limiter les deplacements horizontaux des fondations, on peut a voir interet a \nles Iier par les longrines qui travaillent en tirant ou en buton. \nElles sont absolument necessaires en construction parasismique ou elles jouent Ie role de \nchainage dans les deux directions (Fig. 35). \nVue en plan \nCoupe verticale \nFig.35-Longrines de liaison en zone sismique. \nPour les constructions en zone non-sismique, on peut se contenter de bloquer Ies fondations \ndans \nun seul sens pour une direction donnee (Fig. 36). \nRemarque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 249,
+    "line_start": 8132,
+    "line_end": 8155,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

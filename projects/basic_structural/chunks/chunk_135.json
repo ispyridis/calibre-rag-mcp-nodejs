@@ -1,0 +1,17 @@
+{
+  "id": "chunk_135",
+  "text": "Ill \n0 \nI 0600 \n2 0900 2 0900 \nFig.B-Ensemble de pieux avec efforts horizontaux. \nNous utiliserons le programme« PIEUHOR »pour determiner Ia deformee en tete pour un \neffort unite de 0,1 MN. Nous en deduirons alors !'effort en tete necessaire pour obtenir une \ndeformee unite de 10 mrn. \nLes efforts dans les longrines \nsont obtenus par difference entre les efforts apportes par les \npoteaux et les efforts \nresistants des pieux pour un meme deplacement de !'ensemble. Pour \ncela, nous avons neglige le  raccourcissement ou l'allongement elastique des longrines sous \nI' effort axial qu'elles supportent. \nLes efforts apportes par les poteaux en tete de pieux sont donnes dans le tableau suivant : \nNumero d'axe \nNombre de pieux \nn \nDiametre (m) \nCondition en \ntete \nEffort He (MN) en pied de poteau \nDeplacement o (mm) en tete de pieu \npour un effort \nunite H = 0,1 MN \nProgramme \n« PIEUHOR » \nEffort en tete (MN) pour un deplace-\nment unite de 10 mm \n.. n I o \nsoit en% \neten MN: Hp \n1 \n1 \n0,6 \narticule \n0,030 \n5,906 \n0,1963 \n7,75%",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 135,
+    "line_start": 4415,
+    "line_end": 4454,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

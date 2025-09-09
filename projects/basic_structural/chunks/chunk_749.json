@@ -1,0 +1,17 @@
+{
+  "id": "chunk_749",
+  "text": "350 \n300 \nFig.45 -Ferrail/age et connecteurs \n9.9. Poutres continues \nLes sollicitations peuvent etre calculees par les methodes habituelles de Ia resistance des \nmateriaux en supposant un comportement elastique, methode des trois moments par exem-\nple. \nOn remarquera cependant que, pres des appuis, les moments sont generalement negatifs et \nque l'inertie y est plus faible qu'en travee du fait de Ia non-prise en compte du b6ton tendu, \nmeme si 1 'on retient Ia presence des aciers de beton arme situes en chapeaux. \nII en resulte que les moment sur appuis sont en realite plus faibles que ceux calcules par ces \nmethodes et les moments \nen travee par voie de consequence, plus eleves. \nOn se trouve dans le meme contexte que pour les poutres continues de b6ton arme ou I' on \npeut redistribuer les moments, particulierement en utilisant les formules de Caquot, en \nminorant \nou non les mome nts sur appuis dus aux charges permanentes.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 749,
+    "line_start": 26311,
+    "line_end": 26327,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_45",
+  "text": "7.1. Liaison semelle-poteau \nLa liaison entre poteau et semelle est assuree par un des dispositifs suivants. \n7.1.1. Poteau biton (Fig. 3) \nDes aciers en attente correspondant en nombres, Poteau \ndiametres et dispositions, aux armatures du baton \npoteau sont disposes pour assurer le recouvre-\nment avec ces armatures. Leur longueur sera de \n0,6 Ld au dessus de Ia semelle lorsqu'il n'y a pas \nde moment apporte par le poteau. En cas de \nmoment, Ia longueur sera prise egale a Ld et les \nattentes seront descendues dans Ia semelle pour \nassurer Ia transmission des efforts de traction \neventuels dans le \nou les pieux. \nLd est Ia longueur de recouvrement des \naciers. \nAttentes \nFig. 3 -Liaison semelle -poteau beton \n7.1.2. Poteau mitallique \nLa liaison du poteau et de Ia semelle est realisee au moyen d'une pia tine qui repartit Ia charge \nsur le \nbeton: platine epaisse (Fig.4-a) ou platine avec goussets (Fig.4-b) pour les poteaux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 45,
+    "line_start": 1374,
+    "line_end": 1396,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

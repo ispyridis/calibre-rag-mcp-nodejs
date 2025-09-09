@@ -1,0 +1,17 @@
+{
+  "id": "chunk_415",
+  "text": "0,4 en bande centrale : 22,53 kNm sur 3,850 m, soit 5,85 kNm/m \nValeurs symetriques pour le reste. \nTravee 1: \n-panneau de rive: Mtotal = 34,43 kNm/m X 5,20 m = 179,04 kNm a repartir en \n0,3 en bande de rive: 53,71 kNm sur 1,45 m, soit 37,04 kNm/m \n0,4 en bande centrale: 7 1,6 1 kNm sur 2,50 m, soit 28,65 kNm/m \n0,3 en demi-bande d'appui :   53,71 kNm \n-panneau intermediaire: Mtotal = 34,43 kMm/m X 5,50 m = 189,36 kNm a repartir en \n0,3 en demi-bande d'appui: 56,81 kNm, soit au total sur appui \n53,71 \n+ 56,81 = 110,52 kNm sur 2,615 m, soit 42,26 kNm/m \n0,4 en bande centrale: 75,75 kNm sur 2,770 m, soit 27,35 kNm/m \nValeurs symetriques pour le reste. \nAppui 1: \n-panneau de rive: M\n1 \n=  -40,46 kNm/m X 5,20 m =-210,34 kNm a repartir en \n0,38 en bande de rive: 79,95 kNm sur 1,025 m, soit 78,00kNm/m \n0,24 \nen bande centrale : 50,49 kNm sur 3,350 m, soit 15,07 kNm/m \n0,38 en demi-bande d'appui: 79,95 kNm \n-  panneau intermedi\naire: M\n1\notal =-40,46 kNm/m x 5,50 m = -222,53 kNm·a repartir en",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 415,
+    "line_start": 14541,
+    "line_end": 14565,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

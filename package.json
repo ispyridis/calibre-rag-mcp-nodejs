@@ -1,0 +1,42 @@
+{
+  "name": "calibre-rag-mcp-nodejs",
+  "version": "1.0.0",
+  "description": "Enhanced Calibre MCP server with RAG capabilities for project-based vector search and contextual conversations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js",
+    "install-deps": "npm install"
+  },
+  "keywords": [
+    "mcp",
+    "calibre",
+    "ebook",
+    "search",
+    "rag",
+    "vector",
+    "faiss",
+    "embeddings",
+    "windows"
+  ],
+  "author": "Claude AI",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.6.0",
+    "faiss-node": "^0.5.1",
+    "mammoth": "^1.6.0",
+    "natural": "^6.0.4",
+    "node-nlp": "^5.0.0-alpha.5",
+    "node-tesseract-ocr": "^2.2.1",
+    "pdf-parse": "^1.1.1",
+    "pdf-poppler": "^0.2.1",
+    "pdf2pic": "^3.2.0",
+    "sharp": "^0.34.3"
+  },
+  "bin": {
+    "calibre-rag-mcp": "./server.js"
+  }
+}

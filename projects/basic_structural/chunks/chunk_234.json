@@ -1,0 +1,17 @@
+{
+  "id": "chunk_234",
+  "text": "77 60 RETURN . \n7770 REM 2 Pieux-----· \n7780 \nLPRINT USING'\\ \\ ';NOM$(KN);:LPRINT USING'U U.U U.U ilit.U'; IP;A;H;D1(KN.1); \n7790 LPRINT USING' ill.## ##II.## ' ;DIC;ASUPX'F4; \n7800 LPR!NT USING'*II*.#f 111.#1 # .ill ##.#I Ill. I#'; AHOR'F4;ATST'F4;TAU;SIGPOT;SIGPIEU(l); \n7810 LPRINT USING' ##I% l##deg. ##.f#II';PCBC;ANGBIE'180/PI;PM(l) \n7820 LPRINT USING' #.## ##.1111 U.f #' ;B;D1(KN.2);E1-D1C; \n7830 \nLPRINT USING' ###.1111 ' ;AINFX'F4; \n453 \n\n7840 IF TAUTO(KN)<.01 TIIEN LPRINT USING' #llii%':TAU\"100/TAUD1; ELSE LPRINT' •; \n7850 IF TAUTO(KN)>.Ol TIIEN LPRlNT USING' II.##\";TAUTO(KN)/100\"TAUD1· ELSE LPRINT' '· \n7860 LPRINT USING' ilii.U ###% #iiii.II##';S!GP1EU(2);PCBP:PM(2) . \n7870 IF TAUTO(KN)>.01 TIIEN LPRINT TAB(55);:LPR1NT USING\" ###%';TAUTO(KN) \n7880 \nAINFX(KN)•AINFX:AINFY(KN)•ATST\" A/2 \n7890 ASUPX(KN)•ASUPX:ASUPY(KN)• ATST\" A / 2:AHOR(KN)•AHOR \n7900RETURN \n7910 \nREM 3 et 4 Pieux---· \n7920 LPRINT USING\"\\ \\\";NOM$(KN);:LPR1NT USING\"## illl.ilil 1111.11# ##.#II\" ;!P;A;H;Dl(KN.1);",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 234,
+    "line_start": 7643,
+    "line_end": 7665,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

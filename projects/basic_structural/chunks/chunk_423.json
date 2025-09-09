@@ -1,0 +1,17 @@
+{
+  "id": "chunk_423",
+  "text": "~ -\nPortees entres axes de chaque travee i (m). Ecrire Na !ignes de ce type. \nc A \n= ~ si les charges permanentes des travees sont identiques, \n= \n0 dans le cas contraire. Aller alors en lige 35. \n34° Ligne \n(siCg=l) \ng \nCharge permanente identique pour toutes les travees (kN/m\n2\n). Aller en \n35° Ligne \n(siC =0) \n(N\n0 \nfois) \n36° \nLigne \n37° Ligne \n(siCq=l) \nligne 36. \nK1 • \nCharge permanente de chaque travee i (kNfm\n2\n). Ecrire Na lignes de ce type. \nc \n= ql si les charges variables des travees sont identiques \n= \n0 dans le cas contra ire. Aller alors en lige 38. \nq ' \nCharge variable identique pour toutes les travees (kN/m\n2\n). Aller en ligne 39. \n563 \n\n38° Ligne \n(si \nCg=O) \nCNa tois) \n39° Ligne \n40° Ligne \n41° ligne \n(siCa= 2) \n42° Ligne \n(siCa= 2) \n43° Ligne \n(si Pir = \n2) \n(siCa= 2) \n44° Ligne \n(siCa= 2) \n45° Ligne \n(siCa= 2) \n46° Ligne \n(si Pir = 1) \n(siCa= 2) \n47° Ligne \nq; \nCharge variable de chaque travee i (k:N/m\n2\n). Ecrire Na !ignes de ce type. \nfc28 \nResistance caracteristique du beton (MPa) \nCa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 423,
+    "line_start": 14781,
+    "line_end": 14845,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

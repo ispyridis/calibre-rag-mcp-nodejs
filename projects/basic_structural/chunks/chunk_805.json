@@ -1,0 +1,17 @@
+{
+  "id": "chunk_805",
+  "text": "b = 0,135 m et h = 1,10 m (on veri fie bien que le rapport hI b ne de passe \npas 8). \nLa fleche vaut : \nf = 5 p L \n4 \nI (384 E I) avec : \nL=20m \nE = 12 000 MPa \nI= b Jz\n3\n112 = 0,135 X 1,1\n3\n112 = 0,01497 m\n4 \nsoit sous charges permanentes :f\n8 \n= 5 X 3,9 X 20\n4\n/ \n(384 X 12 000 X 0,01497) \n= 45,2 mm = Ll442° < Ll300° OK \net sous charges totales :f\n8\n+q = (3,9 + 2,64) 13,9 X 45,2 mm \n= 75,8 mm = Ll264° < 11150° \n10.5.2. Calcul suivant l'Eurocode 5 \nPour du lamele colle de Ia categorie GL32, on a une contrainte caracteristtique_t; = 32 MPa \nen flexion et 3 MPa en cisaillement longitudinal. \nFlexion \nen ELU \nClasse de duree de charge (neige) : moyen terme \nClasse \nde service: 2 (en Bretagne) \nContrainte de calcul \nen flexion :fd = k\n0100\n/, I Ym avec: \nkmod = 0,80 \nYm = 1,5 \nfd = 0,8 X 32/1,5 = 17,07 MPa \nContrainte de flexion : \no = M I (Ifv) \nLe module d'inertie necessaire doit \netre superieur a: \nIfv 2!: MELU f o = 0,4707117,07 = 0,02757 m\n3 \n= b h\n2\nf6 d'ou h = 1,10 m pour b = 0,135 m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 805,
+    "line_start": 28972,
+    "line_end": 29020,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

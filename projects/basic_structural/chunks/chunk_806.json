@@ -1,0 +1,17 @@
+{
+  "id": "chunk_806",
+  "text": "Ifv 2!: MELU f o = 0,4707117,07 = 0,02757 m\n3 \n= b h\n2\nf6 d'ou h = 1,10 m pour b = 0,135 m \nOn trouve les memes valeurs qu'avec les Regles CB 71. \n743 \n\nEffort tranchant ELU \nE~o~ tranchant: V = (1,35 g + 1,5 q) L I 2  = (1,35 x 3,9 + 1,5 x 2,64) 201 2  = 92,25 kN \nC1satllement: \n'td = 1,5 X 92,25 I (0,135 x 1,1) = 932 kN \nso it : 0,93 MPa < fv,d = k.noo.fr I Ym = 0,8 x 3 I 1,5 =  1,6 MPa OK \nFleche ELS \nLafleche vautf= [5 p L\n4 \nI (384 E I)] (1 + kder) avec: \nL=20m \nE = 12 000 MPa (pour du GL32) \nI= b h\n3 \nI 12 = 0,135 x 1,1\n3 \nI 12 = 0,01497 m\n4 \nkdef = 0,8 sous charges de poids propre seules (classe de service 2 et combinaison perma-\nnente) \nkder = 0,25 sous combinaison moyen terme (poids propre + neige) \nsoit sous charges permanentes :/g =  1,8 X 5 X 3,9 X 20\n4\n1 (384 x 12 000 x 0,01497) \n= 81,4 mm = Ll 246° < Ll 200° OK \net sous charges totales :/g+q = 1,25 X 5 X (3,9 + 2,64) X 20\n4 \nI (384 x 12 000 x 0,01497) \n= 94,81 mm = Ll 211° > 1 I 300°",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 806,
+    "line_start": 29016,
+    "line_end": 29051,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

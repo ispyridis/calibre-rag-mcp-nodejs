@@ -1,0 +1,17 @@
+{
+  "id": "chunk_259",
+  "text": "JVltBJCI ' \n0 \n• \nc D \n\"\" = 14 4 kNmfm maximum en travee 1 1 \nIVltCIDI ' \n0 \n• \nD  E' \nM \n= 32 6 kNmfm maXImum en travee 1    1 \ntDIE'I ' \n11.2. verification des sections les plus sollicitees \nenELU \n11.2.1. En phase de construction en flexion simple \nLe moment maximum vau u , , · t M = 1 35 x 111 1 = 150 kNmfm (poussees des terres = charges \nde longue \nduree et limitees). \nSoit un moment reduit 11 = Mu I (b Jl Obu) = 0,15 I (1 X 0,62 X 14,17) = 0,0294 \nB \nd I · 0 5 d (1 + JI-2n) = 0 51 m avec d = h-0,07-0,01 = 0,52 m ras e ev1er z =    , ,... • \nd'ou Ia section d'acier necessaire: \n2 \nAs= Mu 1 (z Os) = 0,15 X 10\n4 \nI (0,51 X 500 I 1,15) = 6,76 em fm \n11.2.2. En phase definitive en flexion composee \nNmin = N\n8 \n= 1,26 MNim \nN = 1 35 N + 1 5 Nq = 2,421 MNjm \nmax ' g • \nMoment maximum = 66,1 MNmfm \nLe moment par rapport aux aciers tendus vaut : m/ \nM\n1 \n= M + Nmax (d-h f 2) = 0,0661 + 2,421 (0,52-0,30) = 0,599 MN m \nMoment \nreduit = 0,117 < 0,39 OK . t \n· ·  · · 1 • 'd te car elle correspond a un momen \nLa section d'acier",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 259,
+    "line_start": 8375,
+    "line_end": 8415,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

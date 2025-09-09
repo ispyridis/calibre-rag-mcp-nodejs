@@ -1,0 +1,17 @@
+{
+  "id": "chunk_632",
+  "text": "Ponderations des actions : \n-  pour \nles charges permanentes \n-pour les charges d'exploitation \nSollicitations ponderees \nCalcul \ndes sections en flexion \nEfforts tranchants \nCM66 \n4/3 \n1,5 \nMetV \nelastique \ncr = M I (ltv) \ncisaillement \n1 =VI (e\n1 \nh) \ne1 = epaisseur de l'ame \nh = hauteur totale \nVerifications cr < \n• CJ\n9 \n't < 0, 7 cr\n9 \nEurocode 3 \n1,35 \n1,5 \nplastique \nMAd ~ 2 S fy / Ya \n_s -Moment statique de Ia partie \ns1tuee au-dessus du centre de gravite \nde \nIa section droite (*) \nVRd • Av fy I ( J3 y\n8\n) \nAv • _s~cti~n d'effort tranchant (**) \nfy • hm1te elastique \nYa •  1,10 (***) \n( ) Ce moment statique figure sur les catalogues de rodui \ngEls, rl est llgal a S • h2 tw /8 + 0,5 (b -t ) (h -t) t P . ts srderurglques [1 OJ. Pour une sectron en H ou I sans con-\nb, Ia largeur totale de !'aile w f I avec. \nh, I~ ha_uteur totale de Ia ~utre, \n~I· ',~far~seur de I' aile (flange), (a dans les notations fran.;aises) \nle m~~e~tar~s.eut r dte I'Ame (web), (e dans les notations fran.;aises) \nasrs an est donne par : \nv v v v",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 632,
+    "line_start": 22476,
+    "line_end": 22523,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

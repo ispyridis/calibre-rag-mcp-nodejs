@@ -1,0 +1,17 @@
+{
+  "id": "chunk_330",
+  "text": "1\n, \n~. ~ •••• \nOn ecnra enswte: \np = j{m, A.lt ~ •... ) \ndp \ndA. = 0 \nI \ndp \ndA. = 0 ...... etc. \n2 \nd'ou les valeurs de 1..\n1\n, \n~ •••• et ainsi seront corumes les lignes de rupture et Ia charge maxi-\nmum a appliquer pour atteindre cette rupture. \n6.3.2. Ou bien, on ecrira m = j(p, IL\n11 \nIL\n2 \n••• ),puis \ndm dm \ndt.., = 0 dA.\n2 \n= 0 etc. \nd'ou les valeurs de 1..\n1\n, \n~ •••• et le moment de rupture maximum. \n6.4. Exemples \n6.4.1. Exemple 1. Daile rectangulaire portant \ndans une direction (Fig.36) \nSoit mR le moment resistant par unite de lon-\ngueur. \nOn a  : moment resistant total = MR = mR b \nLe moment resistant MR effectue un travail \nresistant \nLe moment flechissant effectue un travail \nbL \nTA=Jfp(x)o(x)dx dy \n00 \nLa rotation ro vaut : \no o oL \nro = ro, + ro2 = X + L-A. = A. (L-A.) \nT = M oL --pL Ob pA.(L-A.)b \nR Rf..(L-f..) -TA-2 ~MR = 2 \nFig.36 \nLa valeur minimum de MR est donnee pour A. = L /2 et mR minimum vaut mR = p L\n2\n/ \n8, \nformule bien connue. \n512 \nB\"iste-t-il d'autres modes de rupture ? .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 330,
+    "line_start": 11520,
+    "line_end": 11573,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

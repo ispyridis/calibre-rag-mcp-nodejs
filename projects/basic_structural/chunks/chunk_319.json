@@ -1,0 +1,17 @@
+{
+  "id": "chunk_319",
+  "text": "4.6.5. Planchers-dalles (flat-slabs, art.3. 7) \nLe calcul peut etre effectue selon trois methodes : \n-Ia methode des portiques equivalents (dalles, poteaux), methode identique a celle du \nBAEL, \n-  Ia methode \ndes elements finis, \n-  Ia methode forfaitaire \nci-apres qui dispense de calculer tous les cas de chargements. \nChaque \npaMeau est divise en deux bandes centrales (0,5 L) et en deux bandes d'appui \n(0,25 L) dans chaque direction. \nLa portee de calcul Lest Ia portee entre axes des poteaux diminuee des deux-tiers de Ia \nlargeur d'appui: L = Laxe-2 a /3 (a= largeur du poteau). \nLe moment total, bande centrale + plus bandes d'appui, est doMe dans le tableau 8. \nTableau 8 \nCoefficients des moments et efforts tranchants des planchers-dalles selon BSI \nAppui exterieur \nPres Premier \nMilieu \nAppui \nmilieu \nappui \ntravee \nPoteau \nVoile \n1re travee \ninterieur interieure \ninterieur \nMoment \n-0,04 F L -0,02 F L \n0,083 F L \n-0,063 F L \n0,071 F L \n-0,055 F L \nEff. \ntranchant 0,45 F 0,4 F \n-\n0,6 F \n~ \n-\n0,5 F \nTotal des",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 319,
+    "line_start": 10986,
+    "line_end": 11028,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

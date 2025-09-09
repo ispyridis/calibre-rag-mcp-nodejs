@@ -1,0 +1,17 @@
+{
+  "id": "chunk_78",
+  "text": "et n = nombre de torons, \n(si \nSortie= 1,2ou3)? =type de torons = 13 pour du T13 de 93 mm\n2\n, \n(et si BAP=1) = 14 pour du T14 de 100 mm\n2\n, \n= 15 pour du Tl5 de 139 mm\n2\n, \n= 16 pour du T16 de 150 mm\n2\n, \n383 \n\n'!.1' = contrainte (MPa) de l'acier du cable apres pertes, \nJc1\n8 \n= diametre (mm) de Ia gaine du cable. \nRetour ligne 25 ou FIN = 0 0 0 0 0 \nDonnees a l'ecran de« FLEXCOMP \nUoulez-Uous Entrer les Donnees \n1  = \nsur le Clavier \nFLEHCOMP \n2 = en DATA en Fin de Programme \n=? \n1 \nUoulez-Uous les Resullats \n1 =sur I 'Ecran seul, \n2 =sur I 'Ecran et sur I \"lmprimante, \n3 = sur I · lmprimante seule. \n? 3 \nCalcul en ELS =   1 , en ELU = 2 :? 1 \nVerification d'une Section en Beton Precontraint: Oui=1, Non=O? 0 \nConlrainte Admissible du Beton (MPa> =? 6.81 \nContrainte Admissible de I 'Acier BA (MPa> =? 195 \nForme de Ia Section : \n=? \n1 \n1  = Circulaire, \n2 = Rectangulaire, \n3 = Quelconque \nEst-ce un Pieu : Oui•1 , Non=O =? 1 \nDiamelre (m)=? 0 . 6 \nEnrobage a I 'Axe des Aciers <em>=? a \nFLEHCOMP \nType de Sorlie : \n1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 78,
+    "line_start": 2476,
+    "line_end": 2525,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_273",
+  "text": "Poisson ega! a 0,25. \nEn beton arme (Regles BAEL 91), on prendra un coefficie~t de ~oisson egal a .0,20 pour le \ncalcul \ndes deformations et un coefficient nul pour Ia venficat10n des contramtes ou des \nresistances. \nEn effet, en supposant Ia section non fissuree avec v = 0,20, un calcul en ELS conduit a des \nmoments transversaux par rapport aux moments longitudinaux, plus importants \nqu' en ELU \n(voir tableau en 3.1 ci-apres) et done a un ferraillage transversal plus important en ELS \nqu'en ELU. Cet exces d'acier est done inutile pour Ia resistance de Ia dalle. . \nOr comme l'etat-limite de service qui nous interesse est celui des deformations et non celm \ndes resistances, on prendra v = 0,20 pour Ia verification des deformations et v = 0 pour le \nverification des contraintes \nen ELS. \n2.2.1. Daile soumise d une charge uniforme \ntransversalement \nLe calcul s'effectue comme pour une poutre avec un coefficient de Poisson nul pour les \nmoments. \nPour",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 273,
+    "line_start": 8729,
+    "line_end": 8747,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

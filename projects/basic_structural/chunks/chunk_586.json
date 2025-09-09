@@ -1,0 +1,17 @@
+{
+  "id": "chunk_586",
+  "text": "0 \nJ2 crbu) = 0,1061 (0,20 X 0,57\n2 \nx 14,17) = 0,115 < 0,37, \ndone cru = 435 MPa. \nBras de levier z = 0,5 d (1 + J1-2J..L) = 0,535 m \nsection \nd'acier sur appui As= Mua I (z cru) = 0,1061 (0,535 X 435) 10\n4 \n= 4,55 cm\n2 \nsoit 4 \nHA12 en deux lits en chapeaux (4,52 cm\n2 \na 0,7 %pres) \nOn verifie bien que !'hypothese sur Ia hauteur utile est bonne. \nPour les aciers inferieurs, calculons le moment maximum en travee. \nMoment sur appui = Mua =-<Pmax + PmuJ L\n2\n117 avec: \nPmax = 1,35 X 2/3 g + 1,5 q = 16,28 kNim \nPmin =  1,35 X 213 g = 5,03 kNim \nMua = -  69,4 kNm \nabscisse relative du point de moment maximum (voir le \nProjet de Beton Anne, [6], \npage 111): \nX\n0 \n= 0,5 + (M2-M\n1\n)181 Mo = 0,5 + (-69,4)/81130 = 0,4333 L \nMmax = (1 -X\n0\n) \n(4 Mo X\n0 \n+ Mt) + X\n0 \nM2 = 97,6 kNm = 0,0976 MNm (soit 0,75 M\n0\n). \nPar simplification, pour eviter un calcul de section en Te, et en allant dans le sens de Ia \nsecurite, nous ne prendrons en compte que Ia nervure seule en travee, on obtient un moment \nreduit: \nJ..L = Mmax / (b\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 586,
+    "line_start": 20779,
+    "line_end": 20824,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

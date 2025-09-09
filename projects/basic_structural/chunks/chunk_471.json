@@ -1,0 +1,17 @@
+{
+  "id": "chunk_471",
+  "text": "2270 Z(J1)•B4'D2 \n2280 Y(Jl)•B4 \n2290 NEXT J1 \n2300 GOSUB 3040 ' Simpson \n2310 M• M+AR'UK \n2320 FOR JI•O TO NC:Z(J1)•Y(J1):NEXT Jl \n586 \n2330 GOSUB 3040 \n2340 S•S+ AR\"UK \n2350RETURN \n2360 REM-----------\n2370 REM Conversion Vides et Aciers \n2380 TYP•Al(O,Il) \n2390 NB•A!(!,Il) \n2400 COEF•Al(2,11) '--1 pour un vide \n2410 D1•Al{3,11) \n2420 A•Al(4,11) \n2430 B•Al{5,11) \n2440 C•AI(6,11) \n2450R•A \n2460RETURN \n2470REM-----------\n2480 REM S , m , I des Vides et Aciers \n2490 IF NT• O TilEN 2540 \n2500 FOR 11•1 TO NT \n2510 GOSUB 2380 'Conversion \n2520 GOSUB 2560 ' S . m . I \n2530 .NEXT 11 \n2540RETURN \n2550' \n2560 G• 4/3'R/Pl \n2570 UK•NB'COEF \n2580 ON TYP GOSUB 2610,2660,2660.2750 \n2590RETURN \n2600' \n2610 D·Dl \n2620 IF Dl +R>H TilEN H•DI +R \n2630 GOSUB 2950 \n2640RETURN \n2650' \n2660 IF TYP• 2 TilEN G • -G \n2670 IF TYP• 2 AND Dl>H TilEN H·Dl \n2680 IF TYP•3 AND Dl +R>H THEN H•Dl +R \n2690 Ul•UK'PI'RA2/ 2 \n27005•5+UI \n2710 M•M+Ul'(DI +G) \n2720 l•I+Ul'RA2/4+U1\"Dl'(Dl +2'G) \n2730 RETURN \n2740' \n2750 U1•UK'PI'RA2 \n2760 IF D1 +R>H THEN H•D1 +R",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 471,
+    "line_start": 16591,
+    "line_end": 16641,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

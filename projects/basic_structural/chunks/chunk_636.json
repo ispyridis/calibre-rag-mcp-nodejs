@@ -1,0 +1,17 @@
+{
+  "id": "chunk_636",
+  "text": ") \nI (108,6 x 10-\n6\n) \n= 225,2 MPa < cre = 235 OK \nLa verification de fleche donne, sous sollicitations non ponderees : \n!= 5 p L \n4\n1 (384 E I)= 5 x (16,56 + o,155) x 2,8\n4\n1 (384 x 210000 x 869 x w-\n8\n) \n= 7,33 mm soit II 382° de la portee < I 1 200° OK \nL'effort tranchant sur appui vaut: \nP = (24,75 + 0,206) x  1,4 m = 34,93 kN une fois ponderee et \nP ' = (16,56 \n+ 0,155) x  1,4 = 23, 40 kN non ponderee. \nRemarque \nAvec l'Eurocode 3, on trouverait: \ncharge \nponderee des poutrelles: 1,60 x (1,5 x 10) + 1,35 x (1,6 x 0,35 + poids propre). \nEn negligeant, en premiere approximation, le poids propre de la poutrelle, on trouve \nP = 24,76 kNim d'ou le moment maximum M = p L\n2 \n18 = 24,76 X 2,8\n2 \nI 8 = 24,26 kNm. \n673 \n\nLe moment statique necessaire vaut . \nS T 0,5 'Ya MRd I /y = 0,5 X 1,10 X 0,02426 I 235 X 106 =56 8 3 \nva eur que \nI' on peut satisfaire avec un IPE 160 p ' em \nMRd = 2 S .[y I 'Ya = 2 X 61,9 X 235 I 1' 1 = 26 45 ·~~run IPE 160, le moment resistant vaut : \nLe poids propre de \nIa poutrelle est e a1 a . ;O",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 636,
+    "line_start": 22609,
+    "line_end": 22645,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

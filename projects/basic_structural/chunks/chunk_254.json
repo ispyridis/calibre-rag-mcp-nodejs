@@ -1,0 +1,17 @@
+{
+  "id": "chunk_254",
+  "text": "Leurs longueurs sont fonction du \nperimetre de Ia fouille. Leurs epaisseurs varient de 0,50 m \na  1,50 m (voire plus si necessaire). \nLe mode de realisation par panneaux altemes de longueur  limitee (2,50 m a 3 m) fait que \nles efforts horizontaux \nappliques sur un panneau peuvent etre repartis sur les panneaux \nvoisins (reprise de 1 'effort tranchant par clavage ), mais il en est pas de me me pour Ia flexion \n-il est difficile de disposer de grandes quantites d'armatures liant un panneau avec ses \nvoisins -  ni pour les efforts verticaux pour \nIa meme raison. \nSi l'on veut repartir une charge concentree importante en tete, il convient de realiser un \nsommier-c'est-a-dire une poutre en tete-qui interessera les panneaux voisins et que l'on \npeut calculer comme une semelle rectangulaire superficielle. \nLa paroi peut etre circulaire et dans ce cas elle est autostable (record 105 m de diametre \npour 12 m de profondeur). En general, Ia paroi est plane. \nElle est",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 254,
+    "line_start": 8211,
+    "line_end": 8226,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

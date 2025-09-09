@@ -1,0 +1,17 @@
+{
+  "id": "chunk_121",
+  "text": "9560 \nPRINT \n9570 IF !MPR<3 THEN PRINT' N   M    x eo \"; \n9580 IF IMPR> 1 THEN LPRJNT' N   M    x eo \"; \n9590 SS$•\" s\":SC$• \" b\" \n9600 IF ELU> 1 THEN SIP$•\" Epsilon\" ELSE SIP$-\" Sigma\" \n9610 \nIF IMPR>2 THEN 9680 \n9620 \nIF IZ• l  OR IZ-8 THEN !.PRINT SIP$;SS$;SIP$;SS$ \n9630 IF IZ-2 OR IZ•3 THEN !.PRINT SIP$;SC$;SIP$;SS$ \n9640 IF IZ• 4 OR IZ-5 THEN !.PRINT SIP$;SC$;SIP$;SC$ \n9650 IF IZ• 6 OR JZ-7 THEN !.PRINT SIP$;SS$;SIP$;SC$ \n9660 LPRJNT' MN MNm m   m \"; \n9670 !.PRINT' Haul Bas\" \n9680 IF !MPR<2 THEN 9690 \n9690 \nU3-E9/ H5 \n9700RETURN \n9710REM \n9720 \nIF ELU<l.l THEN 9770 \n9730 \nUl-E1\"1000:U2•E2\"1000 \n9740 \nIF IZ-1 THEN Ul•(E1 +(E2-El)\"D(l)/ D(N6))\"1000:U2- E2'1000 \n9750 \nIF IZ- 8 THEN U2•(E2+(El-E2)\"(HT-D(N6))/ (HT-D(l)))\"l000:Ul-E1\"1000 \n9760 \nGOTO 9850 \n9770 \nIF IZ- 1 THEN U1-E9\"(El+(E2-E1)\"D(1)/ D(N6)):U2-E9\"E2 \n9780 IF IZ-8 THEN U1- E9\"El:U2•E9\"(E2+(E1-E2)\"(HT-D(N6))/(HT-D(l))) \n9790 \nIF JZ•2 OR IZ-3 THEN U1•U3\"El:U2-E9\"E2 \n9800 IF IZ•4 OR IZ-5 THEN Ul-U3\"El:U2•U3\"E2 \n9810 \nIF IZ-6 OR IZ-7 THEN Ul- E9\"El:U2-U3\"E2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 121,
+    "line_start": 3992,
+    "line_end": 4029,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

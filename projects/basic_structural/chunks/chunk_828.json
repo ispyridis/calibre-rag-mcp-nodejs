@@ -1,0 +1,17 @@
+{
+  "id": "chunk_828",
+  "text": "!'equation (5) peut etre neglige du fait que l'amortissement ~ est de quelques %. On \ntrouve ainsi : \ng \nl,3aqlp \nJ (///) 2-1 \n(7) \nDone, si !'on se fixe une acceleration supportable Yo• on peut tirer de (7) Ia frequence propre \nminimum/\n0 \nque doit avoir Ia structure : \nf o ~~ J,.-1 -+ -, ,-=-3 a_g_q_/ -( 'Y-cf'-) (8) \nValeurs de Yo \nNature d'occupation Acceleration limite acceptable \ndes locaux sujets aux vibrations \nYo en fraction de g \nBureaux et residential \n0,4%80,7% \nRestauration et gymnase \n1,5% a 2,5% \nActivites rythmiques seulement \n4%87% \n(aerobics, supporters en stade) \nDes exercices de saut (gyrnnastique rythmee, aerobics) produisent des forces qui ne sont \npas sinusoldales. \nOn peut les reduire a !'action des deux ou trois premieres harmoniques. \nDans \nce cas, !'equation (8) devient: \n/\n0\n\"C.ifJ 1 +2agql(yoP) (9) \nou I' on a porte le coefficient 1,3 a Ia valeur 2 et ou i represente le numero de l'harmonique.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 828,
+    "line_start": 29809,
+    "line_end": 29839,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

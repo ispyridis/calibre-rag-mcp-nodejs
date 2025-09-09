@@ -1,0 +1,17 @@
+{
+  "id": "chunk_451",
+  "text": "0 \nd'ou \nP, = (1,02 P\n0\n-\n0,9 X 0,2) P\n0 \n= 0,84 P\n0 \nPz = (0,98 P\n0\n-\n1,1 x 0,2) P\n0 \n= 0,76 P\n0 \nRemarque \nLa fourchette de precontrainte sera peut-etre supprimee dans Ia nouvelle version du CPT-\nPlancher. \nLa valeur trouvee P\n0 \n= 0,554 MN est alors remplacee par \n(0,80 I 0,76) x 0,554 = 0,583 MN car c'est la valeur minimum qui a ete determinante. \nNous retiendrons : \nP \n0 \n= 0,583 MN \nsoit une section d'acier AP = P\n0 \nI CJpo = 0,583 I 1577 X 10\n6 \n= 370 mm\n2 \nque nous obtiendrons avec 4 T13 = 372 mm\n2 \nLe CPT-Pianchers impose un minimum de quatre armatures pour une largeur de 1,20 m . \n9.4.4. Verification d l'ELU \nLa verification preconisee par Ie CPT-Planchers-Dalles alveolees est con forme au BPEL 91 \navec une condition complementaire (Art. \n106.24) concernant Ies zones d'extrernites. \nMethode simplifiee \nL' Annexe Ill du CPT expose Ia methode simplifiee suivante. \nOn assirnile Ia geometrie de Ia dalle alveolee a une poutre en double Te (ou I) dont Ia hauteur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 451,
+    "line_start": 15934,
+    "line_end": 15976,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

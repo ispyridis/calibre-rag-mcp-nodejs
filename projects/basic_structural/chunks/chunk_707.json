@@ -1,0 +1,17 @@
+{
+  "id": "chunk_707",
+  "text": "51 \n-Fs2) \ne;Aal = 0,5 [Aa-(Asl + Ad/yk 'Ya I ({y 'Ys)J \npour une poutre de section symetrique, d 'epaisseur d ' arne t..., d' epaisseur d' aile ft. de largeur \nd ' aile \nbet d'aire totale Aa, l'aire d'une aile est donnee (conges compris) par: \nA1= 0,5 (Aa-h tw) \nd • oil Ia hauteur de Ia partie ten due y : \nY = (Aal -At) I tw \nOn calculera le moment resistant de Ia section mixte par rapport a Ia ligne de contact poutre-\ndalle. \non decompose !'effort de traction Fa\n1 \nen deux parties: \n_!'effort repr~s par l:a~e: Fa\n11 \n= tw y fj I 'Ya~ si~u~ a la.distance 0,5 y \n_]'effort repns par I atle: Fa\n12 \n= A\n1\n/y 1 'Ya• sttue a Ia distance 0,5 t\n1 \nLe moment resistant vaut alors : \nMRd = Fsl dt + Fs2 ~ + 0 ,5 Fa h-Ctw T + ~Aj)/y I 'Ya \nAcier minimum de chapeau sur appuis \nL'EC4, art. 5.3.1 (5) preconise de disposer, sur une longueur egale au quart de Ia travee de \npart et d'autre de l'appui, d'un minimum de 0,4 % de la section de beton si Ia poutre est \netayee et 0,2 % si Ia poutre n 'est pas etayee.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 707,
+    "line_start": 24978,
+    "line_end": 25006,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

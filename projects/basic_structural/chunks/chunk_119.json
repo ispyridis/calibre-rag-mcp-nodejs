@@ -1,0 +1,17 @@
+{
+  "id": "chunk_119",
+  "text": "9190 \nIF IMPR>2 THEN 9220 \nv2-U.#U# \nm \n9200 PRINT USING\"S•IIU.#UIIilll m2 I/vl-U.#IIII/11111 m3 vl-111.11111111 mGiration -1111.11111111 m\";Ul;U2;Vl;U5 \n9210 PRINT USING\"I•IIIIt.llllllllltll m4 I/V2•1111.UIIIIIIII m3 v2• U.IIIIIIII m Rendement-IIII.II#II#';U4;U3;V2;U6 \n9220 \nIF IMPR<2 THEN 9250 \n9230 \n!.PRINT USING\"S•UII.f.flllll/111 m2 \nm\";U1;U2;V1;U5 \n9240 \n!.PRINT USING\"I•II/111.111111111111 \nRendement• II#.IIIIIIII\";U4;U3;V2;U6 \n9250 SECH-Ul :INERH•U4:VIBH-V1 \n9260 \nU!•(SECH-SECB>/ H5/SECB\"100 \n9270 IF TOUR> I THEN 9290 \n402 \nl fvl•llll.llllllllll# m3 v1•1111.H#IIII m Giration •1111.11111111 \nm4 I/v2-llll.#llllllllll m3 v2•11#.1111## m \n9280 IF IMPR> 1 THEN LPRINT:LPRINT USING\" Pourcentage d'Acier BA sur Section Totale \n•11.111111 %\";U1:LPRINT \n9290 IF ABS(V1BH-HT+V1BH)<.00001 THEN SYM•1 \n9300 IF SYM>O AND IMPR<3 THEN PRINT' Section Symetrlque\" \n9310 IF SYM>O AND IMPR> 1 THEN !.PRINT \"  Section Symetrlque' \n9320RETURN \n933\n0REM-----------------------\n9340 REM Resultats \n9350 IF TOUR>O THEN 9400 \n9360",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 119,
+    "line_start": 3935,
+    "line_end": 3966,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

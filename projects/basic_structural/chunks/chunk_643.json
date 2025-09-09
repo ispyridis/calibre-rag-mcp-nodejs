@@ -1,0 +1,17 @@
+{
+  "id": "chunk_643",
+  "text": "gauche \nou droite. (Ex: Pl05D, Ia charge correspond a Ia reaction de l'appui \ndroit \nde Ia poutre Pl05 deja decrite) \na= abscisse (m) de Ia charge a partir de l'appui gauche \nCoef = coefficient ponderateur de Ia charge Q (par exemple 1.333 pour une \ncharge permanente suivant \nCM 66 ou 1.35 suivant EC3, ou 1,5 pour une \ncharge d'exploitation). \nOn mettra Ia valeur conventionnelle 0 (zero) pour une \nreaction d'appui, le programme calcule le coefficient moyen. \nPit P2, ab ~' Coef \nPt =valeur non ponderee (kN/m) a gauche de Ia charge trapezoi\"da1e partielle \na l'abscisse al \nP2 =valeur a droite de Ia charge trapezoldale partielle a l'abscisse a\n1 \n+ a\n2 \na1 = abscisse {m) du debut de Ia charge \na\n2 \n= longueur {m) de Ia charge \nCoef = coefficient ponderateur des charges p\n1 \net p\n2 \n(par exemple 1.333 pour \nune charge permanente suivant \nCM 66 _ou 1.35 suivant EC3, ou 1.5 pour une \ncharge d'exploitation). \nRetour \na Ia 6° ligne pour description de Ia poutre suivante. \n676 \no marques ·  • d   3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 643,
+    "line_start": 22824,
+    "line_end": 22857,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

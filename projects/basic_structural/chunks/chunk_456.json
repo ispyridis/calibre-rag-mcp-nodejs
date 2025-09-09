@@ -1,0 +1,17 @@
+{
+  "id": "chunk_456",
+  "text": "580 \n9.5.1. Mode d'emploi \nTitre \nTitre(= FIN pour terminer le passage) \nN,N. \nN  = Nombre de trapezes superposes constituant Ia section \nNv = Nombre de complements de section, vides ou aciers decrits sous forme \nde \ntrapezes, cercles ou demi-cercles \na, b, h \na= largeur de Ia base superieure du trapeze (m) \nb = largeur de Ia base inferieure du trapeze (m) \nh = hauteur du trapeze (m) \nType, \nNbre, Coef, d, a (ou r), b, h \n0 \n1Jpe = 1 pour une section trapezoidale \n= 2 pour une section en demi-cercle superieur \n= 3 pour une section en derni-cercle inferieur \n= 4 pour une section circulaire pleine \nNbre = nombre de sections de \nmemes caracteristiques \nCoef = Coefficient \nd'equivalence a appliquer :  -  1 pour un vide, 15 pour \ndes aciers \nde beton arme, 5 (ou 15) pour des aciers de precontrainte, \n1 pour du \nbeton ajoute aux trapezes de Ia ligne 3 \nd =distance de l'origine des ordonnees, prise a Ia partie superieure du \npremier trapeze decrit en ligne 3, \n-a Ia base superieure du trapeze decrit ou",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 456,
+    "line_start": 16147,
+    "line_end": 16177,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

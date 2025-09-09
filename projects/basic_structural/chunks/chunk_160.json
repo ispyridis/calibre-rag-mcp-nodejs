@@ -1,0 +1,17 @@
+{
+  "id": "chunk_160",
+  "text": "<Jbp = 2 P/ (1t D\n2 \nsin\n2 \n9) = 6/ (1t 0,36 sin\n2 \n52,5°) = 8,43 MPa < 0,8 x 25/1,5 = 13,33 MPa OK \n·Verification du cisaillement : \n'tu = 0,5 P / (B d)= 1,5/ (0,9 X 1,10) = 1,52 MPa < 0,20fc\n2\ns/ 'Yb = 3,33 MPa OK \nRemarque \n11 n'a pas ete tenu compte du poids propre de Ia semelle dans cet exemple. \n418 \n9.3.2. Poteau avec moment en pied \nNous reprendrons le schema de fonctionnement de bielles et tirant du cas sans moment \nauquel nous superposerons le cas de moment applique en pied de poteau se traduisant par \nun couple M de deux forces F et -F espacees de Ia longueur E (Fig.17) : M = F P e = F E. \nz \n~ e ~ \n~ ~ \nFig. 17-Seme//e sur deux pleux avec moment-Methode des blelles. \nLes pieux sont soumis, l'un a une traction -Fp = -FE I e et !'autre a une compression \nF =FE/ e. \nLeinclinaison des bielles est donnee par tg 9 = 2 z I (e -E) et tg p = E I z. \nOn constate que !'effort de tirant, du a Ia fois a Ia charge verticale et au moment, est obtenu \nen rempla~ant !'effort P du cas sans moment par P +2M I e.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 160,
+    "line_start": 5173,
+    "line_end": 5199,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

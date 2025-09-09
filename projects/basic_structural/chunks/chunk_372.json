@@ -1,0 +1,17 @@
+{
+  "id": "chunk_372",
+  "text": "• \nBan des \n• \nFlg.i9-Planchers-dal/es-Bandes generales \nAvec les sollicitations N' u = (d, I d) Nu et M' u = <X Mu \nNu et Mu representent les sollicitations de Ia bande generale. . . \nLes armatures de precontrainte seules prises en compte sont celles sttuees dans Ia largeur da. \n7.3.8. Verification de l'efforl tranchant en ELU \nOn sera dispense d'armatures d'effort tranchant: \n-si Ia contrainte de cisaillement 't,\n00\n,u = 1,5 V,\n00\n,u I h ~ 0,09 f.c2s/ Yb \n-si Ia piece est betonnee en une seule phase dans toute son epa1sseur. \n535 \n\nVred,u est !'effort tranchant qui tient compte de Ia composante verticale eventuelle de Ia \nprecontrainte au droit de l'appui et de Ia transmission directe des charges aux appuis. Cecj \nest surtout valable pour les dalles \nsur appuis filants. \nPour les planchers-dalles (ou pour les charges localisees dans tousles cas), on verifi.era Ia \ncondition \nde non-poinyonnement sur un contour ami-hauteur deduit du contour de Ia charge \nou du poteau avec un decalage egal a h /2 .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 372,
+    "line_start": 12992,
+    "line_end": 13016,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

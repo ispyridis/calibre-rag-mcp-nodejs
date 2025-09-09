@@ -1,0 +1,17 @@
+{
+  "id": "chunk_599",
+  "text": "roeme largeur b = 0,25 m, une charge repartie uniforme p = I 0 kNim\n2\n. \nLa charge a reprendre \npar nreud vaut P = p Lx Ly /9 = 60 kN. \npour des poutres rectangulaires, I = b h\n3 \nI 12 avec hy = 0,50 m \nOn trouve d'apres !'equation (1) : \nR =pI (1 + 0,421875 I hx\n3\n> \nR = 0,01 P pour hx = 0,162 met R = 0,99 P pour hx = 3,47 m . \nOn peut considerer que l' on a  : \n_ un plancher nervure avec des nervures paralleles a Ox pour hx < 0,162 met \n_ un plancher nervure avec des nervures paralleles a Oy pour hx > 3,47 m. \nPour des hauteurs intermediaires, on est en presence d'un plancher a poutres croisees. \nRemarque \nLe ferraillage des nervures est effectue comme celui d'une poutre continue de trois travees \ndeportee Lx I 3 avec des aciers ce chapeaux sur appuis pour reprendre les moments negatifs, \naloes \nque le ferraillage des poutres de longueur Ly est celui d'une poutre sur appuis simples \ndeportee Ly avec deux charges concentrees P aux tiers et aux deux-tiers de Ia portee. \n5.3. Daile rectangulaire",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 599,
+    "line_start": 21090,
+    "line_end": 21113,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

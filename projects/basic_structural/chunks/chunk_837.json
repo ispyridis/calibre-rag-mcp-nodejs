@@ -1,0 +1,17 @@
+{
+  "id": "chunk_837",
+  "text": "tV fo \nFig.61 -Fleche sous charge tombant d'une hauteur h \n757 \n\nOn constate que si la charge est laissee tomber d'une hauteur nulle, on trouve bien une \nfleche double de la fleche sous charge statique. \nEXEMPLE: Soit une travee de poutre isostatique de 8 m deportee, constituee d'un profile \nIPE \n500, d'inertie I= 42 800 em\\ sous une charge de I  kN tombant de 10 em a mi-travee. \nOn calcule E I= 210 000 x 42 800 w-s = 89,88 MN.m\n2 \nfleche isostatique/\n0 \n= P L\n3 \nI (48 E I) = 8\n3 \nI (48 x 89,88) = 0,1187 mm \nh /!\n0 \n= 100 I 0,1187 = 842,6 \n/I fo = 1 + J  1 + 2hlf\n0 \n= 42,06 \nLa fleche et Ia contrainte sont multipliees par 42,06 ! ! ! \nf=4,99mm \nMmax = 42,06 P Ll 4 = 41,56 X 1 X 8 I 4  = 84,12 kNm \nContrainte \ncr = M v 1 I= 84,12 x 0,25 w-\n3 \nI (42 800 w-\n8\n) \n= 49,1 MPa sous Ia seule action \nde Ia charge dynamique de 1 kN. \nEn realite, beaucoup de materiaux constituant !'objet qui tombe sont deformables: mar-\nchandises, sauts de personne (souplesse des articulations), vehicules (pneus, ressorts), I' ef-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 837,
+    "line_start": 30107,
+    "line_end": 30143,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

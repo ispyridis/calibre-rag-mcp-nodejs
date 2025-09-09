@@ -1,0 +1,17 @@
+{
+  "id": "chunk_219",
+  "text": "4690 MOMT•O:EFFT-0 ' 2 Pieux \n4700 TAU•PPMAX/B/D:TAUP•TAU/TAUDI '2 Pieux \n4710 FORJ6•1 TONCH \n4720 U2•CBR(KN,I6)+WVB(KN,I6)\"H(KN) \n4730 U3•PABR(KN.J6)\"(El-DIC)/El \n4740 U4•PABR(KN.I6rD1C/E1 \n4750 IF U4>U3 THEN U3•U4 \n4760 IF U2>MOMT THEN MOMT·U2:EFFT•U3 \n4770 NEXTI6 \n4780 LARG•B(KN):MOMT•MOMT/2 \n4790 GOSUB 5280 ·Etude de Ia Torsion \n4800 ATORS(KN,1)•ATORS \n4810 GOTO 5070 \n4820 MOMT•O:ATORS•O:EFFT• O ' 3 Pieux \n4830 FOR 16•1 TO NCH \n4840 U2•CBR(KN,I6)+WVB(KN,I6rHCKN) \n4850 IF U2>MOMT TiiEN MOMT•U2:EFFT•PABR(KN,I6r(E3-DlC)/E3 \n4860 NEXTI6 \n4870 LARG•LARG(KN) \n4880 GOSUB 5280 ' Etude de Ia Torsion \n4890 ATORS(KN, !)•A TORS \n4900 GOTO 5070 \n4910 MOMT•O:ATORS•O:EFFT- 0 '4 Pieux \n4920 FOR 16•1 TO NCH \n4930 U2·CAR(KN.I6)+WV A(KN,I6rH(KN) \n4940 IF U2>MOMT THEN MOMT•U2:EFFT•PABR(KN,I6)/2 \n4950 NEXTI6 \n4960 LARG•A(KN):MOMT•MOMT/2 \n4970 GOSUB 5280 ' Elude de Ia Torsion \n4980 ATORS(KN,O)•ATORS \n4990 MOMT•O:ATORS•O:EFFT•O \n448 \nQOO FOR 16•1 TO NCH \n5 \n!O u\n2\n•CBR(KN,l6)+WVB(KN.l6rH(KN):EFFT• PABR(KN.l6)/2 \n~\n20",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 219,
+    "line_start": 7208,
+    "line_end": 7246,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

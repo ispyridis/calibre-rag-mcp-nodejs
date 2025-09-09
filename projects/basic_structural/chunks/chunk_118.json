@@ -1,0 +1,17 @@
+{
+  "id": "chunk_118",
+  "text": "!.PRINT \n8920 LPRJNT'Carac terlstiques Mecx:miques • \n8930 !.PRINT'· \n·-\n8940LPRINT \n8950 \n!.PRINT' Section Beton Seul\" \n8960 !.PRINT USING\"S-###.###U# m2 1/vl=##.#U### m3 vi-##.#### m Giration -##.#### \nm\";Ul;U2;Vl;U5 \n8970 !.PRINT USING\"I•UU##U# m4 I/V2-iiii.U#U# m3 \nRendement-u. #1111#\"; U4; U3; V2; U6 \n8980 \n!.PRINT \n8990RETURN \n9000REM\n---------------------\n9010 IF TOUR<! AND IMPR<3 THEN PRINT USING\" Section Homogene avec n•U\";H5 \n9020 \nIF TOUR< I AND IMPR> 1 THEN !.PRINT USING\" Section Homogene avec n-llf';H5 \n9030 V3-Vl\"Ul \n9040 V4- U4+U1\"VJA2 \n9050 \nFOR 1-  1 TO N6 \n9060 UO- H5\"E(l) \n9070 \nUl•Ul+UO \n9080 V4-V4+UO'D(l)A2 \n9090 V3• V3+UO'D(l) \n9100 \nNEXT I \n9110Vl-V3/Ul \n9120 V2•V5-Vl \n9130 U4•V4-Ul'Vl\"Vl \n9140 U2•U4/Vl \n9150 U3•U4/V2 \n9160 U5\n-SQR(U4/Ul) \n9170 U6-U4/Ul/Vl/V2 \n9180 IF TOUR>O THEN 9250 \n9190 \nIF IMPR>2 THEN 9220 \nv2-U.#U# \nm \n9200 PRINT USING\"S•IIU.#UIIilll m2 I/vl-U.#IIII/11111 m3 vl-111.11111111 mGiration -1111.11111111 m\";Ul;U2;Vl;U5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 118,
+    "line_start": 3896,
+    "line_end": 3939,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

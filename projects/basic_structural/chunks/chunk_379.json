@@ -1,0 +1,17 @@
+{
+  "id": "chunk_379",
+  "text": "7.4.4. Clibles \nPr nons a priori une contrainte finale apres pertes de 70 % de.{p,\n8\n: \ncrP = I 300 ~Pa. \nLaesection d'acier AP est donnee par AP =PI crP ~ 0,963 X 10\n6 \nI \\300 = 740 mm . \nNous choisirons 5 T15 Spar metre de largeur, sott AP = 750 mm . \n7.4.5. Calcul des pertes \n• Variation d'angle en travee de rive (Fig.62) =a, + 2 az avec a, = 2,5 dl Let {lz = dl 0,3 L \n5,20 \nL=13,00 \nU2=7,50 \nL=15,00 \n1,30 \n<D \n\"' \n--, <if \nIQ \n-0 03 \nFig.62-Travee de rive \n1,50 \nFig. 63 -Travee intermedlalre \n539 \n\n• Variation d'angle en travee intermediaire (Fig.63) = 4 a\n3 \navec <lJ = 4 oIL \n·Variation d'angle a mi-longueur, qui permettra de connaitre Ia valeur moyenne de Ia \nprecontrainte : \nlli = a\n1 \n+ 2 ~ + 4 a3 = 9,2 x 0,261 13 + 16 x 0,26 I 15 = 0,461 radian \n• Perte par frottement (Art.3.3.11 et annexe 3 du BPEL) : \nflat = 0,8/,, (fa+ <px) = 1488 X (0,05 X 0,461 rd: 0,001 X 28m)= 76 MPa \ncar \ncrpo =OJ .{piX= 0,8 X 1860 = 1488 MPa, contrainte sous verin lors de Ia mise en tension.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 379,
+    "line_start": 13153,
+    "line_end": 13190,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_704",
+  "text": "Aat = aire de la section compnmee e a pou e \nA = section totale de Ia poutre \na \nFa= Aa/y I Ya· \nL'egalite Fe + 2  Fal =Fa permet de detennirter Aal \nAal = 0,5 [Aa-'fa beffho 0,85 !clef ify 'fc)] \nLa valeur de A \n1 \npermet de calculer la hauteur y. . \na , • . d'~ t d'epaisseurd'adet.f>dehauteur \nPour une section symetrique d ' aire A a, d  epatsseur arne .,.. \ntotale h, on trouve \n5 \nA A   ) I t \ny = 0,5 h -(0, a -al w • \n, l fib , rieure de la poutre est donnee \net Ia position de Ia resultante 2 \nFa\n1 \npar rapport a  a re supe \npar. \n. y\n1 \n= (0,5 tw y2 + 0,25 Aa tf-0,25 h tw tf) / Aal \nLe moment resistant MRd vaut : F  ) (O \n5 \nh ) \nMRd=0,5Fc(h+h\n0\n)+(Fa-c • -y, \npuisque 2 Fat= Fa-Fe. \n699 \n\nAxe neutre dans Ia poutre (section symetrique) \nDonnees \nPoutre : section A haute t  t \n1 \nh . \nseur aile t\n1 \na• ur \n0 \na e 'acler (fyo Ya). epaisseur ame tw, epais-\nDaile : epaisseur ho, largeur effective b If beton (f. ) \nEft \n9 \n' ek• Ye \nort compression dalle : F  = b If h (O \n85 \nf. \nAxe neutre \nEffort intermediaire de calcSI . F \n9",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 704,
+    "line_start": 24851,
+    "line_end": 24903,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

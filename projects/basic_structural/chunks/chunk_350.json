@@ -1,0 +1,17 @@
+{
+  "id": "chunk_350",
+  "text": "points intersections de droites, \n• . . \n-  les \nzeros en fin de ligne peuve~t etrelol ~ts(PAS)NPA (PAS = 4 nombre de pas conseille). \n-\nIa duree des calculs est proporttonne e a ' \n525 \n\n6.5.4. Donnees sur l'ecran \n4DRLLRUPT \nVoulez-Vous Ecrire les Donnees . \n1  = \nsur le Clavier · \n=? ~ = en DATA en Fin' de Programme \nVoulez-Vous \n1-sur \n2-sur \n3-sur \nq~e les Resultats Apparaissent: \nI Ecran seulement \nI'Ecran et sur 1 ·lmprimante \nI· lmprlmante seulement: ' \n=? 3 \n1ere \nLigne: 7 valeurs separees par un blanc: \n1: Nombre de Parametres \n2: Nombre de Points Fixe~ \n3: Nombre de Points Parametres \n4: Nombre de Points lntersectlo~s de Droites \n5: Nombre de Triangles \n6: Nombre de Fissures ' \n7: Rapport des Section~ d'Acler Ay/Ax. \n=? 3 4 2  3 \n6 3 0.6 \nVal ldez-Vous les Donnees: Oui=1 ' Non=O? 1 \n4DALLRUPT \n2eme \nLigne: Description des p ·   t \n1: Numero du Point \n01\nn s Fixes: 4 Lignes de 3 valeurs \n2: Abscisse, ' \n3: Ordonnee. \nI , \nX< I >, V < 1 >=? 1 0 0 \nI' X< I >, V< 1 >=? 2 0 5 \nI, X< I>, V<l >=? 3 a 5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 350,
+    "line_start": 12378,
+    "line_end": 12424,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

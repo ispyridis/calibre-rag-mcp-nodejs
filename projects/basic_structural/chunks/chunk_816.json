@@ -1,0 +1,17 @@
+{
+  "id": "chunk_816",
+  "text": "L, b, h, d , b\n0\n, \nh\n0 \nL = portee (m) entre nus de Ia poutre ou dalle de hauteur totale h (m), de \nhauteur utile \nd (m) et de hauteur de table eventuelle ho (m), largeur totale \nb (m) et largeur de l'ame eventuelle b\n0 \n(m). \n(Les valeurs nulles en fin de ligne peuvent etre omises, de meme si des \nvaleurs sont identiques \na celles de la Iigne precedente, elles peuvent etre rem-\nplacees par un *,voir exemple ci-dessous). \nHR \nHR = taux d'hurnidite relative en% (on peut prendre forfaitairement 55 pour \nle quart sud-est de \nIa France et 70 pour le reste de Ia France). \nAGE= age du beton enjours lors du premier chargement (au desetaiement \npar exemple). \nfc28,fe \nfc\n28 \net,h = resistance caracteristique du beton et limite elastique de l'acier en \nMPa. \nNC = nombre total de charges trapezoi'dales partielles (ou uniformes) des \ndifferents cas de charges (poids propre, charge d'exploitation, ... ). \nNo, Abs, \nLon, Chg, Chd \nNo = numero du cas de charge auquel appartient Ia charge decrite",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 816,
+    "line_start": 29297,
+    "line_end": 29327,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

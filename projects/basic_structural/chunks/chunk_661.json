@@ -1,0 +1,17 @@
+{
+  "id": "chunk_661",
+  "text": "21\noo LPRINT TAB(48);USING\"itllil% 111111% itiiii%';VT/VT'.D'IOO;MMAX/MRD\"100;ABS(FMAX/FMAD\"IOO) \n2110 NOPf(l)•NORE \n2120 HPREC•ZZH(NORE) \n2130 IF CODE•2 THEN 2170 \n2140 IF SIG/SE\"!OO>CONM THEN CONM•SIG/SE\"IOO \n2150 \nIF TAU/TAUM\"IOO>TONM THEN TONM·TAU/TAUM'!OO \n2160 GOTO \n2190 \n2170 \nIf MMAX/ MRD\"!OO>CONM THEN CONM•MMAX/MRD\"!OO \n2180 IF VT/VRD\"!OO>TONM THEN TONM•VT/VRD\"IOO \n2190 IF ABS(FMAX/FMAD\"IOO)>FONM THEN FONM•ABS(FMAX/FMAD\"IOO) \n2200RETURN \n22IOREM:--------------\n2220 REM Repetition des Donnees et Charges \n2230 LPRINT \"Calculs suivant '; \n2240 IF CODE• I THEN !.PRINT 'les CM 66' ELSE LPRINT'I'Eurooode 3\" \n2250 !.PRINT: !.PRINT USING'Llmile Elastique de l'Acier •1111111 MPa';SE \n2260 LPRINT:LPRINT' ' \n2270 IF CODE•! THEN !.PRINT USING1 Contr. Maximum I 11111.11 I 111111.11% l';CONM'SE/lOO;CONM \n2280 IF CODE· I THEN !.PRINT USING'! Cisai. Maximum I 11111.11 I ititll.#% l';TONM\"TAUM/!OO;TONM; \n2290 If CODE•I THEN !.PRINT USING' (sur ititll% de Ia Hauteur du Protile)\";COFHT' 100",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 661,
+    "line_start": 23428,
+    "line_end": 23451,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

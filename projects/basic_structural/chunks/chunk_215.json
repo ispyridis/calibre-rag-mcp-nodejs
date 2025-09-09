@@ -1,0 +1,17 @@
+{
+  "id": "chunk_215",
+  "text": "WVBCKN.Il) • H1) I El \n3700 U(3)•PABR(KN,II)\"DIC/E3+(CAR(KN.ii)+WVA(KN.Il)\"HI)IE3 \n3710 GOTO 3760 \n3720 U(l) • PABR(KN.Il) I NP-(CAR(KN,Il) + WVA(KN,Il) \"HI) I ElI 2 + (CBR(KN,Il) + WVB(KN,Il)\" \nHI) I E2 I 2 \n3730 U(2)-PABR(KN,Il) I NP + (CAR(KN,Il) + WVA(KN.Il) \"HI) I El I 2 + (CBR(KN.il) + WVB<KN.Il)\" \nHI) I E2 I 2 \n3740 U(3) •  PABR(KN,Il) I NP + (CAR(KN,Il) + WVA(KN,Il) • H1) I E1 I 2-(CBR(KN,Il) + WVB(KN,Il)\" HI) \nI E2 I 2 \n3750 U(4) • PABR(KN.Il) I NP-(CAR<KN.Il) + WV A(KN,Il) • H1) I E1 I 2-(CBR(KN.Il) + WVB(KN,Il) \"HI) \nI E2 I 2 . \n3760 FOR 15•1 TO NP \n3770 IF WELU(KN,Il)> 1.2 AND U(l5)>PM(l5) THEN PM(l5)• U(l5) 'Maxi ELU \n3780 IF WELU(KN,l1)>1.2 AND U(l5)<PMI(l5) THEN PMI(I5)•U(15) 'Mini ELU \n3790 IF WELU(KN.Il)<l.2 AND U(I5)>PMAS(l5) THEN PMAS(l5)•U(I5) 'Maxi ELS \n3800 IF WELU(KN.Il)<l.2 AND U(l5)<PMIS(15) TIIEN PM1S(I5)•U(l5) ·Mini ELS \n446 \n38\n10 \nNEXTI5 \n38\n20 \nNEXTil \n38\n30 FOR \n15•1 TO NP \n840 \npMB(I5)•PM(I5) \n3 \n8\n50 IF PM(I5)>PPMAX THEN PPMAX•PM(I5) \n3 \n60 IF pMJ(l5)<PPMIN THEN PPMIN•PMI(I5) \n38\n870",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 215,
+    "line_start": 7064,
+    "line_end": 7098,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

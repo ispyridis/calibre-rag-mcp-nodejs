@@ -1,0 +1,17 @@
+{
+  "id": "chunk_91",
+  "text": "1930 U1-F5 \n1940 IF COM!l(ICM)-0 OR COMB(ICM)- 3 TiffiN DSPL-.1\"FPRG:DSAL-U1 \n1950 IF COMB(1CM)- 2 TIIEN DSPL-100:DSAL-.35\"F7 \n1960 IF COMB(ICM)- 1 TiffiN DSPL-FPEG:DSAL- F7 \n1970 IFCOMB(ICM)-1 TiffiN SATG-0 ELSE SATG--100 \n1980 GOSUB 1650 ' Somme des Pj et P\"eoj \n1990 \nD2- SAD\"H5/E9 \n2000 DIA--DSAL/E9 \n2010 DIB- SATG/ E9\"H5 \n2020 SGI- PJ/ SECH+(MGP+PEJrCVIBH-DP(NP))/ lNERH \n2030 DIC--<DSPL-EQU\"SGI)/ E10 \n2040 \nD2A-DIA \n2050 D2B-DIB \n2060 SGI- PJ/SECH+(MGP+PEJ)\"(V1BH-DP(1))/1NERH \n2070 D2C--(DSPL-EQU\"SGI)/E10 \n2080 GOSUB 5950 CALCUL DE MMAX ET MM1N \n2090RETURN \n2100REM \n2110 REM \nCalcul de E2 potu E 1 donne en Classe 3 potu Mmax en BP \n2120 E2-D1A \n2130 U1- DP(NP)+ENP \n2140 U2- CDIB-E1riXN6)/\nU1 +E1 \n2150 \nIF U2>E2 THEN E2- U2 \n2160 U2-(D1C-E1rD(N6)/ DP(NP)+E1 \n2170 IF U2>E2 TilEN E2- U2 \n2180 IF E1- 0 AND E2-0 THEN E1-.00001 \n2190RETURN \n2200 REM Calcul de E 1 potu E2 donne en Classe 3 potu Mmin \n2210E1-D2A \n2220 U1-DP(l)-ENP \n2230 U2-CD2B-E2r<HT-D(1))/ (HT-U1)+E2 \n2240 \nIF U2>E1 THEN E1- U2 \n2250 U2-CD2C-E2rCHT-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 91,
+    "line_start": 2922,
+    "line_end": 2960,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

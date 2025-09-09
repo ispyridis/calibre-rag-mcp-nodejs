@@ -1,0 +1,17 @@
+{
+  "id": "chunk_763",
+  "text": "+1,5q \n1,35 g\n2 \n+1,5 q \n1,00 p \n1,35g2 +1,5q \n1,35 g\n2 \n+1,5 q \nc \n1,35g1 \n1,00 p \n1,35 g\n2 \n1,35 g\n2 \n+1,5 q \nd \n1,35g1 \n1,00 p \n1,35g2+1,5q \n1,35 g\n2 \ne \n1,35g1 \n1,00 p \n1,35 g2 \n1,35 g\n2 \n+1,5 q \n• Calcul des moments de pnkontrainte \n5 \n1,35g2 \n+1,5q \n1,35g2 \n1,35 \ng\n2 \n+1,5 q \n1,35 g2 +1,5 q \n1,35g2 \nOn distinguera Ies moments isostati d , . \nmoments hyperstatiques qui \nsont 1\" , q~es e  precontramtes qui valent: Mo = p e et les \ntr \n, meatres entre appuis nuls .   d . o \na vee centrale et dont Ie maxim . • sur apputs e nve, constant en \nLes \nm \num sur apputs Mhypm\"\" est calcule ci-apres' \noment dus · I , · · \na   a precontramte sont done representes par des segments de dr \"t \not e. \n724 \nI \nI \nI \nj \nCalcul du moment hyperstatique de precontrainte \nL'equation des trois moments donne (voir chapitre 1, formule 23): \n4 MaL+ MeL=-6 E  I [0>\n8\n-\nwd] \nw = rotation a gauche de I 'appui B dft au moment isostatique Mo = P e\n0 \ndans Ia travee AB \nw~ =rotation a droite de l'appui B dft au moment isostatique Mo = P e\n0 \ndans Ia travee BC.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 763,
+    "line_start": 26729,
+    "line_end": 26798,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

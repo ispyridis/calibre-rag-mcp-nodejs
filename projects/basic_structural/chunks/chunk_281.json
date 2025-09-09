@@ -1,0 +1,17 @@
+{
+  "id": "chunk_281",
+  "text": "(*\") \n0,086 \n0,65 \n0,074 \n0,476 \n0,369 \n0,080 \n0,530 \n0,70 \n0,068 \n0,436 \n0,074 0,585 \n0,75 \n0,062 \n0,509 0,068 0,643 \n0,80 \n0,056 \n0,595 0,063 0,710 \n0,85 \n0,051 \n0,685 0,058 0,778 \n0,90 \n0,046 \n0,778 \n0,053 0,846 \n0,95 \n0,041 \n0,887 \n0,048 0,923 \n1,00 \n0,037 \n1,000 \n0,044 1,000 \n(•) II est rappel& que le coefficient de Poisson v  du \n. .     . \nbaton est prls egal a 0 20 pour le calcul des del t \n~ur Ia venflcallon des contraintes ou des resistances y compris lorsqu'ell~s sont calculee a rf ~rm~~~ns et ~ •  0 \n(   ) Les. valeurs de 11y lnferieures a 0,25 _correspondent a L t• .. \n0 \n557 \n_ s pa \n1r es o~mat1~ns. \nen application de l'al1icle A.8.2.42 du BAEL (\" R~le du quaJ. ): <! ' ne sont pas a prendre en cons1derat1on, \nPour une charge repartie uniforme p(x, y) = p, sur un rectangle (a\n2 \nb~ (Fig 9) on a  . \np(x, y) = p pour a\n1 \n~ x ~ a\n1 \n+ a\n2 \net b\n1 \n~ y ~ b\n1 \n+ b\n2 \n' • . \np(x, y) = 0 dans les autres cas. \ny ~ \nbt---------. \n0 j.. a1 .. j a2 ,.. a \nX \nFig. 9 -Daile rectangulaire slmplement appuyee \navec",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 281,
+    "line_start": 9025,
+    "line_end": 9090,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

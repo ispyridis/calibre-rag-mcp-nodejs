@@ -1,0 +1,17 @@
+{
+  "id": "chunk_82",
+  "text": "'Coefficient d'Equivalence AcierjBeton \n' Coeff. Equivalence en Surterujion BP \n' En ELS et Pieu : CADM -0 ,3 fc cdg 1 0 ,6 fc maxi-0.5 \n' Nornbre de Courbes pour les Abaques \n' Nornbre (Pair) de Pas pour Sirnpoon (20) \n' Nornbre d e Pas de Calcul de Chaque Pivot ( 12) \n'\nH1·1-Acier BAa Paller, H1•2• Acier BA Ecroul \n'Module d'Young de l'Acier BA en MPa \n1\n90 £10•190000! 'Module d'Young de l'Acier BP en MPa \n1\n90 pRN-.01 ' Precision sur 1a Recherche de !'Effort Normal en MN <-0.01) \n2\noo pRA•.001 'Precision sur Ia Recherche de Ia Contrainte de l'Acier en MPa (• 0.001) \n2\n10 \nNCHM-15 'Nornbre Maximum de Couples (N,M) appliques \n2\n20 NTRM-20 'Nornbre Maximum de Trapezes \n2\n30 NAM•20 'Nornbre Maximum d'Aciers BA \n2\n40 NAP•20 'Nornbre Maximum d'Aciers BP \n250 GAMB•l.5 'Gamma Beton \n260 GAMS·l.l5 'Gamma Acier BA \n270 GAMP-1. 15 'Gamma Acier BP \n2\n80 N15•8'N9+3 'Nornbre de Points de Chaque Courbe d'lnteraction \n290 \nVERIF$•\"0K\":NVERIF$•'NON VERIFIE\" \n300 \nDIM U(l3),UMY(l3).TN(Nl5,6),TM(Nl5,6),TW(l5,6)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 82,
+    "line_start": 2690,
+    "line_end": 2722,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

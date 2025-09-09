@@ -1,0 +1,17 @@
+{
+  "id": "chunk_77",
+  "text": "~~~ ~ . \n(si Sortie=4) et pour les aciers des sections rectangulaire ou quelconque de Ia sortie aba-\nques \n(si Forme=2 ou 3)n\n0 \n= 1 pour un seullit d'acier situe a une distance de Ia fibre inferieure de \nIa section egale a l'enrobage decrit ci-dessus, \nn\n0 \n= 2 pour deux lits d'aciers, l'un en haut, !'autre en bas, tous les deux \navec l'enrobage ci-dessus, ces aciers sont symetriques. \n23° Ligne. \n(si Forme= 1) et \n(si \nSortie= 1, 2 \nou 3) \nn, phi \npour une section circulaire : \nn = nombre (pair) de barres, \nphi = diametre \n(mm) des aciers. \n24° Ligne. d, n, phi \n(si Forme=2 ou 3)et d = distance (m) de !'axe de l'acier a Ia fibre superieure du beton, \n(si Sortie=1,2 ou 3) n = nombre de barres du lit, \nphi = diametre (mm) des aciers du lit, \nRetour ligne \n24 ou FIN = 0 0 0 \n2~\n0 \nLigne. dP, nP, T, <Jp, 0\n8 \n• • , \n. , \n(st Forme=2 ou 3) dP = distance (m) de l'axe du cable a Ia fibre supeneure du beton, \net n = nombre de torons, \n(si \nSortie= 1,2ou3)? =type de torons = 13 pour du T13 de 93 mm\n2\n,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 77,
+    "line_start": 2442,
+    "line_end": 2480,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

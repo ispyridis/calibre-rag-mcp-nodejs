@@ -1,0 +1,17 @@
+{
+  "id": "chunk_727",
+  "text": "etre disposes dans Ia dalle pour reprendre ce cisaillement. \nPour le BAEL 91, la section par unite de longueur est donnee par As I s = 't h\n0 \n'Ys I fe. Leur \nsection varie selon l'effort tranchant. \nPour 1 'Eurocode 2, Ia section est constante et egale a A, Is = ('tm -  2,5 'tR.J ho 'Ys I fe. \n'tRd est un cisaillement de reference qui vaut 0,035 .fc~r.21\n3 \nMPa. Le terme 2,5 'tRd represente \nle cisaillement repris par le beton. \nCes aciers ne \nse cumulent pas avec les aciers de flexion de Ia dalle. \nPour des connecteurs ductiles, on peut multiplier !'effort FRd par le rapport: \nN Fsd Msd-Mpt, a \nk-----\n-Nf-FRd -Mpi,Rd-Mpl,a. \n9.6. Effets du retrait \nLes effets du retrait du beton peuvent etre negliges dans Ia verification en ELU pour les \nplanchers mixtes \nde batiment, sauf cas particuliers (Eurocode 4, art. 4.1.1). \nEn effet, Ia plastification du beton intervient de Ia meme fayon et avec la meme resistance",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 727,
+    "line_start": 25446,
+    "line_end": 25466,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

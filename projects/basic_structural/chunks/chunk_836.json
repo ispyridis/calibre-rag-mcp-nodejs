@@ -1,0 +1,17 @@
+{
+  "id": "chunk_836",
+  "text": "par fo I <p, on obtient : \nfo \nw.=<P(h+f> \nSoit P' Ia charge statique provoquant la meme defonneef On peut ecrire :f= <p P', d'ou \nP' = fl <p. L'energie interne emmagasinee dans Ia poutre sous !'action de la charge statique \nP' vaut W; = 0,5 P' f (puisque Ia reaction de Ia poutre croit lineairement de 0 a P lorsque Ia \ncharge est appliquee a vitesse faible depuis Ia cote Zo jusqu'a Ia cote 0 (de A\n0 \na At sur Ia \nfig. \n60) \nL'egalite des travaux interne et externe donne W; = w., soit: \n' /2 fo \no,5Pf = o,s<P <P (h +f) \nsoit une equation du 2e degre enf:/\n2\n-\n2fof-2/\n0 \nh = 0, dont Ia racine positive vaut: \nf = fo + JJ:+ 2foh \nLa courbe de Ia figure 61 represente le facteur amplificateur de fleche et done de contrainte \nsous !'action d'une charge tombant d'une hauteur h. \nfa/ f \n8 \n6 \nv \nv \n4 \n2 \n0 \n0 \n2 \n1---\n~ \n1---\n.--\nI--\nI--\n.--\n~ \n4 6 8 10 12 14 16 18 20 \ntV fo \nFig.61 -Fleche sous charge tombant d'une hauteur h \n757 \n\nOn constate que si la charge est laissee tomber d'une hauteur nulle, on trouve bien une",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 836,
+    "line_start": 30065,
+    "line_end": 30111,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

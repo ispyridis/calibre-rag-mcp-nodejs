@@ -1,0 +1,17 @@
+{
+  "id": "chunk_627",
+  "text": "3120 ~ Calcul en Xl de v. c. R. F pour une Charge Q en X2 \n3130 lF X1>X2 THEN 3210 \n3140 \n3150 \ns-L-X2 \n3160 V•Q'B/ L \nC V'Xl \n3170 • Q'8'(311'X1'X 1 + X2'X2-211'X2'L)/6* /L/XI \n3180 R•Q'X\n1\n'B'(X\n1\n'Xl +X2'X2-2ii'X2'L)/611/L/XI \n3190 \nf• \n32\noo GOTO 3250 \n3210 \nV•.Q'X2/L \nO C•Q'X2'(111-X1/ L) \n32\n2 \n'X\n2\n.(\n6\nii'L'X \n1\n.\n311\n·x 1 ·x 1-X2'X2-211'L 'L)/611/L/Xl \n;~~~ ~=~·X\n2\n'(L-X\n1\n)\"(X2'X2+Xl'Xl-211'L'Xl)/611/L/XI \n3\n250 GOSUB 2940 \n3260 \nV•V+(C2..Cl)/L \n3270 C•C+C1 +(C2..Cl)'Xl/L L \n3280 R•R+(C1'(611'L'Xl-3'Xl'Xl-211'L'L)+C2'(311'Xl'Xl-L'L))/6/XI/ \n3290RETURN \n3300 REM------.-----\n3310 REM Reactions d'Appu! Va. Ca. Ra \n33\n20 XKl• XK(3):XK2• XK(4):L=l.X \n3330 FOR 1•1 TO NY ' No de Ugne \n3340 XJ•XI(NX+D \n3350 \nFOR \n31\n•\n1 \nTO NX ·No de Colonne de Charges \n3360 J3•(1-l)'NX+J1 \n3370 Q•B(J3) \n3380 X2•LG(Jl):J2•2'NX+I \n3390 Xl•O:GOSUB 3590 \n3400 \nJ2·J2+NY \n3410 Xl•LX:GOSUB 3590 \n3420NEXT J1 \n3430 NEXT! \n3440 XK1•XK(l):XK2•XK(2):L•LY \n3450 FOR 1•1 TO NX 'No de Colonne \n3460 Xl•Xl(l) \n3470 FOR J1-1 TO NY ·No de Ligne de Charges \n3480 J3•(J1-1)'NX+l",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 627,
+    "line_start": 22280,
+    "line_end": 22348,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

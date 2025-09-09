@@ -1,0 +1,17 @@
+{
+  "id": "chunk_295",
+  "text": "Al:::6cisse x  -4.000 m. Ordonnee y-0.000 m \nFleche -\n0.00 rrun \nRotation x-0.00 rd/1000 \nRotation y • -0.00 rd/ 1000 \nMoment x  -0.00 KNmjm \nMoment y •-42.20 KNmjm \nMoment de Torsion -0.00 KNm;m \nEffort Tranchant x  --0.00 KN/ m \nEffort Tranchant \ny-67.8! KNj m \nReaCtion d'appui x  --0.00 KN/ m \nReaction \nd'appui y-67.81 KN/m \nCharge Totale -640.00 kN \nM/(0. 75h)A2· 1.200 MPa \n~!esuitats Peuvent Dlfferer de quelques% de Ia Valeur Exacte pour des Raisons de Convergence des \n488 \n4.3. Autre cas de chargement \net de conditions \naux limites \npour des charges reparties uniformes ou triangulaires, dn pourra avoir recours aux tableaux \ndu « Formula ire de l'Ingenieur >> [ 49] valables pour un coefficient de Poisson nul. \npour \nun coefficient de Poisson non nul, on ajoutera v fois le moment de Ia direction perpen-\ndiculaire. \n4.4. Methode BAEL \nElle s'applique aux dalles rectangulaires en continuite-c'est-a-dire totalement ou partiei-\nJement encastrees",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 295,
+    "line_start": 9814,
+    "line_end": 9842,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

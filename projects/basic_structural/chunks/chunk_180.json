@@ -1,0 +1,17 @@
+{
+  "id": "chunk_180",
+  "text": "-la continuite de la transmission de )'effort de traction eventuel en pied de poteau, \n-Ia torsion pour les semelles sur 2, 3 ou 4 pieux. \n9.6.1. Semelle sur un pieu \nL'effort de traction exerce en pied de poteau doit se transmettre au pieu par recouvrement \ndes attentes \nde pieu et de poteau, soit la longueur de scellement droit augmentee de la \ndistance entre les aciers (Fig.30) : \nLt = L2 + Ld \navec Lz = D 1 2-0,07 -(a 1 2 -0,04) =distance maximum entre aciers de poteau et de \nsemelle pour \nun moment Mx ; remplacer a par b pour un moment My \nLd = longueur de scellement droit des aciers \nh = hauteur totale de la semelle \nFig.30 -Semelle sur un pieu, \ncontinuite du ferrail/age en cas de traction dans le poteau \nSi Ia longueur L\n1 \nest superieure a h -0,06 m, il convient alors de retourner les attentes de \npoteau et de pieu par des crochets en equerre. \nRemarque \nll deconseille de transmettre des moments en tete de semelle sur un pieu. \n· 9.6.2. Semelle sur deux pieux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 180,
+    "line_start": 6011,
+    "line_end": 6032,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_555",
+  "text": "= 4,50 m, I = 0,01305 m\n4 \n(moment d'inertie de Ia section en Te, voir programme \n« JNERTORS » ci-apres). \nEn admettant une diffusion a 45° horizontalement de la charge, soit une largeur de dalle 13 \nde 1,50 m transversalement, on a une inertie de table: \ni = 1,5 x 0,15\n3\n/12 = 0,000422 m\n4 \ni 0,12MN \nr,-------,11:£:: \nL= 10m \n•   0,12MN \n1\n0,15 \n0,50 \nFig. 16 -Repartition d'une charge concentree sur 3 nervures \nOn calcule J..l = L\n3 \ni I (I A.\n3\n) \n= 10\n3 \nX 0,000422/ (0,01305 X 4,5\n3\n) = 0,35487 \net \np = (42 + 81 J..l) /39 = (42 + 81 x 0,35487) /39 = 1,8139 \n-81J..LP \nd'ou R\n2 \n= \n8 81 81 \n= 0,23742P = 28,5 kN \n7 -p-J..LP \net Rt = P-p R\n2 \n= 120-1,8139 X 28,5 = 68,3 kN \nSi l'on avait pris, pour la diffusion de la charge, une largeur de dalle 13 transversale diffe-\nrente de 1,50 m, on aura it trouve : \nLargeur de table ~ R\n2 \nen kN \nR\n1 \nen kN \n0 0 120 \n1/2 entre axe •  0,75 m \n28,8 78,4 \nentre axe \n= 1,50 m \n28,5 68,3 \n2 entre axes \n•  3,0 m \n25,1 56,1 \nportae de Ia nervure • 1 0 m \n14,8 31,4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 555,
+    "line_start": 19665,
+    "line_end": 19723,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

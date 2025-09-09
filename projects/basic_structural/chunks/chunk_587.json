@@ -1,0 +1,17 @@
+{
+  "id": "chunk_587",
+  "text": "Par simplification, pour eviter un calcul de section en Te, et en allant dans le sens de Ia \nsecurite, nous ne prendrons en compte que Ia nervure seule en travee, on obtient un moment \nreduit: \nJ..L = Mmax / (b\n0 \nJ2 (Jbu) = 0,09761 (0,2 X 0,57\n2 \nX 14,17) = 0,106 < 0,37 \ndone cru = 435 MPa \nbras de levier z = 0,5 d (1 + J  1 -2J.l) = 0,538 m \nsection d'acier \nen traveeAs = Mmaxl (z cru) = 4,17 cm\n2 \n> 3,36 en phase de construction, nous \ndisposerons de 4 HA12 soit 4,52 \ncm\n2 \nen aciers inferieurs. \nEffort tranchant en phase d'exploitation \nVu =  1,25 (1,35 g + 1,5 q) Ll2 = 87,4 kN = 0,0874MN \nLe coefficient 1 ,25 correspond a Ia continuite sur appuis pour deux travees. \nCisaillement \n'tu = V u I (b\n0 \nd)= 0,08741 (0,20 X 0,57) =\" 0,766 MPa < 0,2fc\n2\nsfyb = 3,33 MPa \nSi \nl'on dispose d'indentations d'au moins 5 mm de profondeur (BAEL 91, § A.5.1.23), on \npeut, pour des nervures prefabriquees avec reprise de betonnage, ne pas disposer d~ cadres \ndans Ia partie centrale de Ia travee sur une longueur egale a :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 587,
+    "line_start": 20820,
+    "line_end": 20850,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

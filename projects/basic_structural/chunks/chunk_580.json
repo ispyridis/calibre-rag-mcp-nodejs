@@ -1,0 +1,17 @@
+{
+  "id": "chunk_580",
+  "text": "= 1,27 cm\n2\n1m \nNous retiendrons (Fig.19) 3 HA6 par dallette, soit 0,283 x 310,4 = 2,12 em 21m> 1,27 OK \n(avec deux barres par dallette, on aurait un espacement superieur a  0,33 m, valeur non \nadmise, BAEL 91 \n§ A.8.2.42). \n649 \n\n160 \n160 \n400 \nFig. 1 9 -Coupe sur predalle et ferraillage \nLa verification en ELS ne porte que sur Ia contrainte de compression du beton, car Ia fissu-\nration est peu prejudiciable. \nLe moment \nELS vaut M = (0,98 + 0,98) X 1,25\n2\n18 + 1,2514 = 0,695 kNmfm \nLe moment reduit \n~ = M I (b Jl) = 0,695 10-\n3 \nI (0,02\n2\n) \n= 1,74 < 3, done Ia contrainte de \ncompression \ndu beton est inferieure a 15 MPa, done a fortiori a 0,6fc\n28 \n= 18 MPa OK \n4.4.4. Daile en phase de service \nFlexion en ELU \nLa travee Ia plus sollicitee est Ia travee de rive. Appliquons Ia methode de Caquot avec : \ng = 0,08 x 24,5 = 1,96 kNim\n2 \nq = 5 kNim\n2 \n• \nPmax = 1,35 g + 1,5 q = 10,15 kNim\n2 \nPmin = 1,35 g = 2,646 kNim\n2 \nportee entre nus L = 1,25 m, \nhauteur totale \nh = 0,08 m, \nhauteur utile \nd = 0,06 m.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 580,
+    "line_start": 20559,
+    "line_end": 20605,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

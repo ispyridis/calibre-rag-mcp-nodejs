@@ -1,0 +1,17 @@
+{
+  "id": "chunk_583",
+  "text": "Vu = 1,10 X 10,15 X 1,25 I 2 = 6,98 kN K \n'tu = v\" I (b d)= 348 kPa < 0,35 MPa (BAEL § A.5.3.3) 0 . \nOn n'aura pas a disposer d'armatures de couture entre Ia predalle et le beton coute sur place \na condition qu'il y ait des indentations en partie superieure des predalles. \nFlexion en ELS \nComme la fissuration est peu prejudiciable, nous n'aurons pas a verifier la contrainte des \naciers. \n· \nSinon \nen fissuration prejudiciable, nous aurions a calculer la contrainte de traction en ELS \nde Ia ;redalle seule (d = 0,02 m) so~s ~e poids des 8 em ~e beton, a laquelle on .a~oute~ait Ia \ncontrainte due aux charges d'explOitaUon de la dalle enttere (d = 0,06 m). On venfieratt que \nla contrainte totale \nne depasse pas 202 MPa. \n4.4.5. Nervure \nFlexion en ELU en phase de construction \nCharges permanentes \ng = (0,08 m x 1,50 m + 0,20 m X 0,54 m) X 24,5 kNim\n3 \n= 5,59 kNim \nCharges d'exploitation de chantier q = 1,5 m X 1 kNim\n2 \n= 1,5 kNim \nPortee entre nus L = 7,44 m \nHauteur totale \nh = 0,54 m \nHauteur utile",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 583,
+    "line_start": 20667,
+    "line_end": 20693,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

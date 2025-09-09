@@ -1,0 +1,17 @@
+{
+  "id": "chunk_691",
+  "text": "~u;elles soient appliquees avant ou apres le coulage du beton de deuxieme phase. \nDans notre exemple, on a : \nVu = [1,35 (gl + 82) + 1,5 q2] Ll 2 = 1,35 (1,88 + 1,96) + 1,5 X 2,5] 4 I 2 = 17,87 kN \nd'ou 'tu = Vu I b d\n2 \n= 17,87 I 0,14 = 127,6 kPa = 0,128 MPa < 0,35 MPa. \nEn procedant ainsi, on va dans le sens de Ia securite, car on neglige Ia part d'effort repris \npar le \nbe ton de Ia predalle. En effet, on le voit par Ia difference entre 0,128 MPa et 0,1 MPa. \n8.5. Nervure prefabriquee et table de compression CSP \nLe raisonnement fait ci-dessus pour les predalles s'applique de Ia meme maniere, sauf que \nJa quantite relative de beton CSP est plus irnportante que celle de la nervure, car les largeurs \nsont differentes avec b \n> b\n0\n• \n9. PLANCHER MIXTE-POUTRE EN ACIER \nET \nBETON COULE SUR PLACE \nOn appelle planchet mixte une dalle en beton reposant sur des poutres en acier dont elle est \nsolidaire (Fig.37). \nCe type de structure \nn'est traite dans aucun reglement fran~ais de calcul, mais dans I'Euro-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 691,
+    "line_start": 24452,
+    "line_end": 24474,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

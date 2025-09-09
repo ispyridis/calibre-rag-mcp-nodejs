@@ -1,0 +1,17 @@
+{
+  "id": "chunk_752",
+  "text": "des travees. \nOn a  ainsi une poutre continue de trois travees de portees L I 3 soumise a I' action des \ncharges de poids propre de \nIa poutre et de la dalle. Puis, une fois le beton durci, on peut \nproceder \na 1 'enlevement des etais. On introduit ainsi un dechargement de forces concentrees \nnegatives (rections d'appuis des eta is), ce qui equivaut a un chargement positif (vers le bas). \nL'avantage de deux charges au tiers et deux-tiers de \nIa portee est de donner un moment \ntrapezoidal tres voisin d'une parabole (courbe qui correspond a un chargement uniforme) \n(Fig. 46). \nOn peut ainsi differer une partie de I' action des charges permanentes sur Ia section mixte \nqui est plus resistante que \nIa section de Ia poutre seule. \n718 \nMa \nU3 \nU3 \nU3 \nFlg.46 -Poutre avec etals -Moments dus aux charges permanentes \net aux reactions d'etals en/eves \nLes etais soot en general ?toques, mais non forces sous l'action du poids propre de la poutre \nui agit done sur \nIa portee L.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 752,
+    "line_start": 26348,
+    "line_end": 26371,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

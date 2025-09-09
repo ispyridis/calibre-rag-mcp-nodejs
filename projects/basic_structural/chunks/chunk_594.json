@@ -1,0 +1,17 @@
+{
+  "id": "chunk_594",
+  "text": "_ un plancher nervure avec des nervures paralleles a Ox pour hx < 0,162 m et \n_ un plancher nervure avec des nervures paralleles a Oy pour hx > 3,47 m. \nPour des hauteurs intermediaires, on est en presence d'un plancher a poutres croisees. \nRemarque \nLe ferraillage des nervures est effectue comme celui d'une poutre continue de trois travees \ndeportee Lx 13 avec des aciers ce chapeaux sur appuis pour reprendre les moments negatifs, \na tors que le ferraillage des poutres de longueur Ly est celui d'une poutre sur appuis simples \ndeportee Ly avec deux charges concentrees P aux tiers et aux deux-tiers de la portee. \n5.3. Daile rectangulaire \nOn peut considerer une dalle rectangulaire comme constituee de nombreuses poutres paral-\nleles dans Jes deux directions Ox et Oy. On est done ramener au calcul d'un plancher a \npoutres croisees. \nPour \ncommencer, prenons l'exemple d'une dalle carree de cote a, d'epaisseur h, que l'on",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 594,
+    "line_start": 20977,
+    "line_end": 20990,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

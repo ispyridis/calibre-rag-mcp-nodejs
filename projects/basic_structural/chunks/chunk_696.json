@@ -1,0 +1,17 @@
+{
+  "id": "chunk_696",
+  "text": "9.2. Phase de construction-Deformation \n. ffectue dans le domaine elastique. \nLe calcul \nde Ia deformation est. e 'tai Ia fleche est donnee par: \nPour une poutre sur deux appms sans e    ' . \nf = 5 p L \n4 \nf (384 Ea IJ \navec: \nP = gl + g2 \n0 \n0077 \nA kN/m pour Aa en cm\n2\n) \ngl = po~ds propre dde lla pdoaulltree(~;4•5 h bl kN/m pour ho et bl en m) \ng\n2 \n= potds propre e  a • \n0 \n~:: i~r~=~~~~~~~:~~~~alle reprise par Ia poutre (entre axes des poutres) \nL \n= portee de Ia poutre · . (-\n21\no 000 MPa) \nE =module d'Young de l'acJer de Ia poutre -\n1 a= moment d'inertie de la poutre seule \na \n9.3. Phase d'exploitation .. \nResistance \na l'ELU en flexiOn \n9.3.1. Moment positif \n, t dans Ja dalle ou bien dans Ia \nNous distinguerons les deux cas suivant que \n1 axe neutre es \nnervure. \n697 \n\nPour que I' ensemble travaille de fayon monolithique, ii faut s'assurer que les efforts sont \nbien transmis entre Ia poutre et le beton de la daJle. C'est le role des connecteurs. \nLes conditions a verifier sont : \n• en phase de construction :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 696,
+    "line_start": 24580,
+    "line_end": 24621,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

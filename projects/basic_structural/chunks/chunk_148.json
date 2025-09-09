@@ -1,0 +1,17 @@
+{
+  "id": "chunk_148",
+  "text": "a deux charges P /2 aux abscisses a /4 et -a /4 mais comme une charge \nrepartie (Fig.14). \nSoit une charge \nelementaire dP a l'abscisse X a partir du centre du poteau. \nPb d d \nOn a  : dP = -tg9 = tg9 = \na \n1 \ne/2+x \n2 \ne/2-x \nLes efforts elementaires dans les pieux, dFpl et dFp2 sont determines en fraction d~ dP au \nprorata des rapports IJ?}e et ~\n1\n/e respectivement : · \n~2 Pdx ll, Pdx \ndFP\n1\n=dPe= ea(e/2-x) dFP\n2\n=dPe= ea(el2+x) (2) \n414 \nL'effort elementaire de traction dans le tirant inferieur est donne par : \nPb( e 1(e ) Pdx (e\n2 \n2\n) \ndT = dFP,cotge, = ead 2 -x) 2 +x = ead 4 -x \nEn integrant sur toute la largeur du poteau, on trouve : \na/2 p ( 2 ) p ( 2  ) \nso it \nT = J ead : -x2 dx = 4= 1 -;e2 \n-a/2 \nPe ( a\n2\n) \nT = 4d \n1\n-\n3e\n2 \na/2 a/2 \nx dx \n(3) \nFig. 14-Semelle sur deux pleux. Methode des blelles suivant FREMY \nConsiderons maintenant que Ia bielle horizontale superieure a sa ligne moyenne a une dis-\ntan~ d de Ia face superieure de la semelle (Fig.l5). Appelons z la distance entre cette bielle",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 148,
+    "line_start": 4825,
+    "line_end": 4871,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

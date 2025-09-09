@@ -1,0 +1,17 @@
+{
+  "id": "chunk_865",
+  "text": "ques des sections), 580 \n-« DALLCIRC » (dalles circulaires), 507 \n-« DALLRECT » (dalle sur 4 cotes), 484 \n-« DALLRUPT » (dalles quelconques a Ia \nrupture), 522 \n-« FLECHE2 » (fleche de poutres), 748 \n-<< FLEXCOMP » (flexion composee de sec-\ntion quelconque), 381 \n-« INERTORS »(moments d'inerties de tor-\nsion et flexion), 646 \n-« NAVlER » (dalle rectangulaire sur 4 \ncotes), 478 \n-« PIEUHOR » (action horizontale sur les \ntetes de pieux), 372 \n-« PLADA » (planchers-dalles), 561 \n-« PLANCM » (planchers metalliques), 675 \n-« POUAPELAS » (poutres sur appuis ponc-\ntuels elastiques), 637 \n-« POUELAS » (poutre sur sol elastique), \n302 \n-« POUCROI » (poutres croisees), 659 \n-\n«RAYLEIGH» (action du vent et seisme), \n164 \n-« SEMDEV » (semelles rectangulaires en \nflexion deviee), 216 \n-« SEMPIEUX » (semelles sur 1, 2, 3 et 4 \npieux), \n43.'> \n-« SEMRECT » (semelles superficielles rec-\ntangulaires), 249 \n-« STODOLA)) (action du vent et seisme), \n144 \n-« TASSOL )) (calcul des tassements de \nsols), 203 \nPuits \n(shafts), 364",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 865,
+    "line_start": 32093,
+    "line_end": 32129,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_590",
+  "text": "Lorsque Ies espacements \ndes poutres paralleles sont faibles, moins de 1,50 m, ce type de \np1ancher est appele p1ancher-caisson. \nLe calcul est \nmene en supposant : , . \n-que les charges ne sont appliquees qu'aux nreuds-ainsi Ies charges reparttes sont con-\ncentrees au nreud le plus proche, . \n-que les inerties de torsion des poutres sont supposees negligeables et que Jes rotauons des \npoutres ne sont fonction que des seuls effets de Ia flexion. \n653 \n\nOn con~ide.re q'ue Ia c~arge P\n1 \nappliquee sur chaque nreud i se decompose en . \n= une reactiOn R; repnse par Ia poutre passant par le nreud i et parallele a 1 'ax~ Ox, \n~e ~barge P;-R; repnse par Ia poutre passant par le nreud i et parallele a !'axe Oy. \nOn ecn.t alo~ q~e Ia fleche du point i est Ia meme pour les deux poutres passant par ce nreud \nOn obtlent a1ns1 un systeme de n equations a n inconnues. · \n5.2. Plancher nervure ou plancher a poutres croisees ? \nConsiderons le plancher rectangulaire de Ia figure 21, constitue de:",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 590,
+    "line_start": 20892,
+    "line_end": 20911,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

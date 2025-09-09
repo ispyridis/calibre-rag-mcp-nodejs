@@ -1,0 +1,17 @@
+{
+  "id": "chunk_448",
+  "text": "les pertes \ndues au glissement de l'annature par rapport a son ancrage, les frottements \nparasites, les effets \ndu traitement thermique du beton et le racourcissement elastique du \nbeton; \n-20 % au total au bout d'un temps infini, en exploitation. \nAinsi: crP\n1 \n= 0,9 crpo = 1 419 MPa et CJP = 0,8 CJpo = 1 262 MPa. \n9.4.3. Section d'acier de precontrainte \nLes conditions determinantes de l'effort de precontrainte necessaire sont calculees: \n-a Ia de-tension des annatures, en extremites de dalle ou les moments de poids mort sont \nnuls, avec \ndes contrainte limites pour Ia traction et Ia compression du beton, \n-en exploitation, dans Ia section de moment exterieur maximum sous combinaisons rares, \nc'est-a-dire \na mi-travee. \nA Ia de-tension \nLe diagramrne des contraintes est represente sur Ia figure 82. \n574 \nD \n+ \n\\ =5~~ \np_. eo.C. \n(J/.-)A. \nFig.82-Diagramme des contraintes a Ia de-tension \nOn devra verifier les deux conditions : \np. P;eoi \n~ + (\n1\n/ \nv) \n1 \n;;:: cr,\n1 \n= -1,5/,i (en fibre superieure) \net \nP\n1 \nP\n1\ne\n01",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 448,
+    "line_start": 15766,
+    "line_end": 15808,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

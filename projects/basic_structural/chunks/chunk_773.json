@@ -1,0 +1,17 @@
+{
+  "id": "chunk_773",
+  "text": "6 \nX 23511,10 = 752 kNm, valeur superieure a celle du plus \ngrand moment negatif (680,1 kNm). OK \nLes moments sous charges permanentes et precontrainte seule sont tres inferieurs. \nLe moment resistant en travee est celui de 1' ensemble poutre-dalle. Recherchons 1' effort de \ntraction repris par la poutre \nF = Aa/y I Ya = 156 10-\n4 \nx 23511,10 = 3,333 MN \nL' effort de compression de la partie de dalle comprimee equilibre 1' effort de traction de Ia \npoutre et 1' effort de precontrainte, \nil vaut : \nP \n+ F  = beJJY (0,85 fck I Yc) soit 1,08 + 3,333 = 3,5 Y X 14,17 \navec P =effort de precontrainte = 1,08 MN \nbeff= Min [largeur reelle; 0,8 X portee 14] =Min [3,50; 0,8 X 14,514] = 2,90 m \nlck = 30 MPa d'ou 0,85 !ck I Yc = 17 MPa \ny =hauteur de dalle comprimee = 4,4131 (2,9 X 17) = 0,0895 m < 0,10 m = ho \nOn verifie bien que l'axe neutre est dans la dalle. \nLe bras de levier plastique, distance entre les deux resultantes, vaut : \nz = h 12 + h\n0 \n-0,5 y = 0,3 + 0,1 -0,089512 = 0,355 m \n729",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 773,
+    "line_start": 27542,
+    "line_end": 27566,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

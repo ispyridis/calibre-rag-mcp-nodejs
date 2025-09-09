@@ -1,0 +1,17 @@
+{
+  "id": "chunk_830",
+  "text": "Oc = racourcissement du poteau dito y compris le poids des nervures et poutres. \nRemedes. Plusieurs solutions pour remedier a ces phenomenes de quasi-resonance : \n-\nc~~ger de lieu pour trouver une structure plus rigide, \n-  ratdir le plancher par des \ncables, des plaques collees, ... \n-  mettre des cloisons de partition qui augmente l'amortissement, \n-  mettre des amortisseurs de frequence qui puissent correspondre aux diverses frequences \nexcitatrices possibles, \n-  enfin, le plus econornique, ne rien faire et supporter les vibrations. \n754 \nEXEMPLEJ: \nSoit un plancher nervure isostatique defini sur Ia figure 59, avec une portee de 6,20 m, une \nchape de \n5 em et un faux plafond. Ce plancher supporte une piste de danse. Les periodes \nde vibration appliquees sont entre 1,5 Hz et 3 Hz. \nLa charge appliquee est q = 2 kNim\n2 \navec \nun coefficient de charge dynamique \na = 0,4. L' acceleration maximum admise pour ne pas \nprovoquer de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 830,
+    "line_start": 29855,
+    "line_end": 29876,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

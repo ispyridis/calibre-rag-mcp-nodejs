@@ -1,0 +1,17 @@
+{
+  "id": "chunk_525",
+  "text": "«\nACI» \ndes quantites d'une poutre continue en Mton arme suivant le reglement \namericain ACI318-89 \nVerification des contraintes,  determination des aciers et metre estime \n«DIN» des quantites d'une poutre continue en baton arme suivant le reglement \nallemand DIN 1045 \n« FLECHE2 \n» \nVerification de Ia fleche de poutre ou dalle suivant l'historique de charge-\nment \n« DALLELAS » \nPoutre sur sol elastique soumise a des charges reparties trapezo\"idales \npartielles \nou concentrees \n« NAVIER •• \nDaile rectangulaire articulee sur 4 c6tes, soumise a des charges repar-\nties uniformes sur des \nrectangles partiels \nDaile rectangulaire articulee \nsur 2 c6tes opposes, chacun des 2  autres \n« DALLRECT » \npouvant etre encastre, libra ou articule. Chargement trapezo\"idal total \ndans deux directions, en particulier uniforme, trapezo\"idal ou triangulaire \n« DALLCIRC » \nDaile circulaire appuyee ou encastree sur sa peripherie, soumise a des \nchargements \ntrapezo\"idaux partiels de revolution \n<< DALLRUPT » \nDaile",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 525,
+    "line_start": 18248,
+    "line_end": 18277,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

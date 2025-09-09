@@ -1,0 +1,17 @@
+{
+  "id": "chunk_154",
+  "text": "a. Le segment horizontal de Ia bielle comprimee, de longueur a 1 2, est a remplacer par un \narc de parabole de longueur a, ce qui ne change pas Ia valeur de z, ni de o pour un meme \nangle 8, propriete remarquable de Ia parabole. \nEXEMPLE: Poteau : 0,50 X 0,50 m avec une charge ELUde 3 MN, entre axe de pieux de \n1,80m \na) BLEVOT: d = I,4 (e I 2-a I 4) = 1,085 m \nLe coefficient 1,4 correspond a un angle 8 = Arctg (I,4) = 54,5° et l'angle 8 correspond a \ntg 8 = d I (e I 2-a I 4). \nEffort de traction du tirant inferieur T  : \nPe( a) 3xi,8 ( 0,5) \nT = 4d I-2e = 4 x I,085 I-3,6 = I,07l MN \nValeur qu'il faut majorer de I5 %pour tenir compte d'une adaptation aux resultats d'essais \ncomme indique supra, soit I,232 \nMN. \nb) FREMY: Meme hauteur d = 1,085 m \nEffort dans Ie tirant : \nPe ( a\n2\nJ 3 x I,8 ( 0,25) \nT = 4d I  -3e2 = 4 x 1,085 I -9,72 \nI,2I2 MN \n416 \nc) Methode proposee: (Betonfc\n28 \n= 25 MPa, soit crb = 0,8fc\n28 \nI Yb = 13,33 MPa) \nz = I ,3 (e I 2 -a I 4) = I,OI m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 154,
+    "line_start": 5025,
+    "line_end": 5052,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

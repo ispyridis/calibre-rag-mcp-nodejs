@@ -1,0 +1,17 @@
+{
+  "id": "chunk_50",
+  "text": "en tete lorsque le pieu est seul dans Ia direction de I' effort : semelle sur un pieu ou \nde deux pieux alignes dans le sens perpendiculaire a I' effort ; \n370 \n- encastre en tete pour les semelles sur trois ou quatre pieux, ou encore pour les semelles \nsur deux pieux dont I' axe d'alignement est parallele a I' effort. \nLes deformations en tete sont fortement reduites pour les pieux a tete encastree, mais le \nmoment maximum \nest augmente de fayon irnportante. (Fig.7) \nOn pourra utiliser le programme « PIEUHOR », qui calcule le pieu coirune une poutre sur \nsol elastique avec plusieurs couches de terrain. On obtient pour chaque coupure les valeurs \ndu moment, de I' effort tranchant, de Ia rotation, de Ia fleche et de Ia contrainte exercee par \nle pieu sur le sol horizontalement. \nt~,.o\n1\n:1'4H \n0 \nu-·-\nArticule en tete \n(Mmax=83 kNm) \n0 \nEncastre en tete \n(Mmax-1 00 kNm) \nFig. 7-Deformations horlzontales pour un effort horizontal de 0, 1 MN en t~te. \n8.1. Exemple -Etude d'un pieu",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 50,
+    "line_start": 1477,
+    "line_end": 1500,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

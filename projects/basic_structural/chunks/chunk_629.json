@@ -1,0 +1,17 @@
+{
+  "id": "chunk_629",
+  "text": "3830NEXT I \n3840 GOTO 3750 \n3850 \nLG(l)-XE(l) \n3860 FOR 1- 2 TO NX \n3870 LG(I)-LG(I-l)+XE(I) \n3880NEXT I \n3890 LG(NX+ 1)-XE(NX+ I) \n3900 FOR I- NX+2 TO NX+NY \n3910 LG(I)- LG(l-l)+XE(I) \n3920NEXTI \n3930RETURN \n3940 \nREM Donnees sous Forme de DATA \n3950 REM Nbre de Poutres paralleles a Oy, a Ox. Type Regulier ou non \n3960 DATA 4,3,1 \n3970 \nREM Young. Portee suivant Ox, et Oy \n3980 DATA 30000.7.5.4.8 \n3990 REM Si Type I  : lx. Iy. Charge Repartie \n4000 REM Si Type 0 : de i a j, Ecartement, Inertie (FIN-O) \n4010 DATA 0.01305,0.001305.12 \n4020 REM 4 Appuis: 1-Encastre, 0- Articule, entre 0 et 1-Partiellement Encatre \n4030 DATA 1,0,1,0 \n4040 \nREM Charges concentrees : de i a J. P (FIN=O) \n4050DATAO \n4060DATA 11. 11,18 \n6. PLANCHERS METALLIQUES \n6.1. Generalites \nLes planchers metalliques sont generalement constitues d'un quadrillage de poutres sup-\nportant un hourdis de repartition \nforme de caillebotis en acier, en alliage Ieger ou en poly-\nester renforce, ou bien de dalles en \nbeton anne.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 629,
+    "line_start": 22392,
+    "line_end": 22426,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

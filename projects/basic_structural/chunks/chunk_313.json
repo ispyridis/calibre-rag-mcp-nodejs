@@ -1,0 +1,17 @@
+{
+  "id": "chunk_313",
+  "text": "sur les figures 25-c et 25-d. \nLes armatures \ns'en deduisent et les arrets de barres peuvent etre effectues en tenant compte \ndes differentes zones. \nRemarque \nPour une dalle carree articuJee sur ses quatre appuis, de longueur a, en adoptant des lignes \nde discontinuite \na 45°, le chargement en triangle donne un moment~ (Fig.26): \nM = \np a (a I 6) (a I 4) = p a\n2 \nI 24 \nLe moment maximum vautp a\n2 \n18 pour Ia bande centrale (de tres faible largeur, il est vrai). \nPour un choix de lignes de discontinuite en escalier, le moment maximum a mi-travee est \ndone \n500 \nFig. 26 -Daile carree \n· t 2 1 8 et p a2 1 24 mais plutot proche de Ia pemiere valeur. On se rappelle \ncompns en re \nP a ' · · 1 ' \n2 \n1 24 et Ia \nI \n·thode des lignes de rupture donne un moment maxunum ega a p a \nque a  me . \n1 \n, 2 1 27 \nmethode elastique, pour \nv = 0, un moment ega a p a . \n4.6. Methode BSI \nLes regles de Ia British Standard Institution -BS 8 ~ 10 ~ donnent une methode de calcul \ndes dalles rectangulaires portant dans une ou deux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 313,
+    "line_start": 10716,
+    "line_end": 10749,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

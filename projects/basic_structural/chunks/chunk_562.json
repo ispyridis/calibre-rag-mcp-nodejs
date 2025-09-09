@@ -1,0 +1,17 @@
+{
+  "id": "chunk_562",
+  "text": "La rigidite a Ia torsion de Ia poutre en Te est diminuee par Ia presence de fissures de flexion. \nDans les zones les plus sollicitees en flexion, on peut admettre que Ia table est entierement \n640 \ncomprimee et, dans les cas de faibles sollicitations, il y a moins de risques de fissuration de \nflexion. \nOn peut retenir un moment d'inertie de torsion reduit a Ia seule table, soit: \nK = 0,312 x 0,15\n3 \nx 1,50 = 0,001580m\n4 \nau lieu de0,004717 m\n4\n• \nLe coefficient de ressort a Ia torsion vaut alors k\n2 \n= K  E I (1,15 L) = 4,22 MNmfrd au lieu \nde 12,3. \nEn utilisant le \nprogramme« POUAPELAS )), on obtient alors les reactions d'appui suivan-\ntes: \n-  nervures 1 et 3 : \n-  nervure \n2: \n0,02978 MN (au lieu de 0,03132) \n0,06136 \nMN (au lieu de 0,05798) \nDe meme·, avec une rigidite de torsion nulle, on obtiendrait : \n- nervures 1 \net 3 : 0,02834 MN \n-  nervure 2  : \n0,06453 MN \nValeurs proches de celles obtenues \npar le calcul manuel simplifie ci-dessus. \n4.3.5. Listing de « POUAPELAS »",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 562,
+    "line_start": 19947,
+    "line_end": 19980,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

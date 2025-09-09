@@ -1,0 +1,17 @@
+{
+  "id": "chunk_307",
+  "text": "4.5.4. Methode du portique equivalent \nII existe une autre methode dite « equivalent frame method ». \nLa structure est consideree comme un portique equivalent et calculee comme telle. \nCette methode est comparable \na celle proposee pour les planchers-dalles par le BAEL. \n496 \n4.5.5. Methode des bandes (strip method) [51] \nvalle articulee sur quatre appuis \na> \nc> \nif+ \nif+ \n~y \ncharge \nPlf' \n'lp \nLv \n• \n~ \n~ \n2 \n•q py/2 \nrt \nMvmalC \n~)(~ ,.!...,. \n-p \nchargep P\"•l--------.!.\"\"A \nlx \"-\n~ , \nMx \n~tpllt8 \n,.L Ly .t \nX \nb) \nd) \n~y \n~ \n~ \ncharge \nPP \n\"lp \n~ \nLl \n.._ \n~ \nMr \nC' \nI q py~/2 \n~)(~ ~ \n-p \nchargep 1'-JI----------.!.-\"l!! \nMxmu \nLx .lt... \n2 \nc.r::CI =====:r:l :::;-....-:t: px./2 \n~iPLrts \nc Lr • py2/2 \n\"1( 1 1 \nn \ne) \nF/g.\n2\n2 _Methodes des bandes \n1 \n· dans Ia direction « x » ou Ia \nLa methode consiste \na transporter les c~~rges vers ;s apputs, \n1 \nde Ia figure 22-a et 22-b et \ndirection« y >>,en fonction de leur post~ton - .zone o~ zone es 1 et 2 une droite inclinee \nsuivant que I' on choisit comme ligne s~~aratt_ve entre es zon '",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 307,
+    "line_start": 10453,
+    "line_end": 10523,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

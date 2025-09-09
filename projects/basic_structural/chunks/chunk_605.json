@@ -1,0 +1,17 @@
+{
+  "id": "chunk_605",
+  "text": "Flg.25-Rotation de flexion sous /'action de deux charges 0,5 P \n657 \n\nPa\n2 \n= 36EI \nLe moment d'inertie de flexion I vaut I= b h\n3 \n1 12; \n• Ia rotation de flexion de Ia meme nervure sous un moment de torsion T aux 1 1 3 et 2 1 3 \nde Ia portee, qui est due au moments de torsion des 2  nervures perpendiculaires, aux 1 1 3 \nde leur portee. Dans Je tiers central de Ia portee, Ie moment de flexion est constant (Fig.26), \nIa rotation~ est egale, a Ia constante E I pres, a l'aire hachuree de Ia figure 26: \n1 a Ta \nro2 = T EI 6 = 6EI \n?f \nc \nc \n.(\\ \n,., \nA \n~ \nA \nFig.26-Rotation de flexion sous /'action de deux couples T \n• Ia rotation de torsion sous Ies deux couples T aux 113 et 213 de Ia portee (Fig.27) qui est \negalea: \naT 0,5aT aT \nro3 = 3GJ + 3GJ = 2GJ \nT \nT \n7 \n7 \na/3 a/3 \na/3 \n.. -\n.... \n.. \nFig.27-Rotation de torsion sous /'action de deux couples T \nLe moment d'inertie de torsion est ega! a J = ~ b h\n3\n, \nle coefficient k\n2 \nest fonction du rapport \nb I h (voir en 4-3-2 ci-dessus). \nLe module d'elasticite transversale: \nE \nG = \n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 605,
+    "line_start": 21320,
+    "line_end": 21368,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_593",
+  "text": "(1) \n~ sera alors d~s Ia configuration poutres nervurees reposant sur des poutres principales. \nmoment maximum dans les nervures \ndeportees Lx vaut M = R Lx 13. \n654 \nEXEMPLE : Prenons des portees Lx = 9 m et L   = 6  m et pour simplifier des poutres de \nrnerne Jargeur b = 0,25 m, une charge repartie uniforme p = 10 kNim\n2\n• \nLa charge a reprendre \npar nreud vaut P = p Lx Ly 19 = 60 kN. \npour des poutres rectangulaires, I= b h\n3\n112 avec hy = 0,50 m \non trouve d'apres !'equation (1) : \nR = p 1 (1 + 0,4218751 hx\n3\n) \nR = 0,01 P pour hx = 0,162 met R = 0,99 P pour hx = 3,47 m. \nOn peut considerer que I' on a  : \n_ un plancher nervure avec des nervures paralleles a Ox pour hx < 0,162 m et \n_ un plancher nervure avec des nervures paralleles a Oy pour hx > 3,47 m. \nPour des hauteurs intermediaires, on est en presence d'un plancher a poutres croisees. \nRemarque \nLe ferraillage des nervures est effectue comme celui d'une poutre continue de trois travees",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 593,
+    "line_start": 20957,
+    "line_end": 20981,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

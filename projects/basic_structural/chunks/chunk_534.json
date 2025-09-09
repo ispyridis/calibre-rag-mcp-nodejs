@@ -1,0 +1,17 @@
+{
+  "id": "chunk_534",
+  "text": "fe = limite elastique des aciers en MPa \n3.3.3. Dispositions du CPT-Planchers-Titre I \nCe Cahler des Prescriptions Techniques conceme les « planchers nervures a poutrelles pre-\nfabriquees associees a du beton couJe en reuvre ou associes a d'autres constitutuants prefa-\nbriques par du beton coule en reuvre » [1]. \nCe document de 167 pages ne peut etre resume ici. II s'appuie principalement sur les regles \nde calcul du beton en vigueur a l'epoque de sa redaction, a sa voir les regles CCBA 68. \nII traite : \n-  de Ia conception et du calcul des planchers, \n-\nIa fabrication et du controle des poutrelles, \n-  des \nelements compris entre poutrelles Oes entrevous), \n-  du transport, de \nIa mise en reuvre et de Ia pose, \n-  de \nIa finition et des ouvrages complementaires. \n3.4. Exemple de calcul (Fig.6) \nLes poutrelles precontraintes ont les dimensions indiquees sur les figures 7 et 8. Le centre \nde gravite \ndes aciers 3 05 est a (2 X 25 + 60) /3 = 36,7 mrn du bas de Ia poutrelle. \nFig. 6 -Plancher fini \n620 \n70",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 534,
+    "line_start": 18475,
+    "line_end": 18498,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

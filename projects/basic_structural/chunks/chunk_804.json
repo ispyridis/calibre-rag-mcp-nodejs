@@ -1,0 +1,17 @@
+{
+  "id": "chunk_804",
+  "text": "2 \nPour un espacement de 6 m, on trouve une charge permanente hors poids propre au metre \nJineaire de 0,64 x  6 = 3,84 kNim, que nous arrondissons a 3,9 kNim pour tenir compte du \npoids propre de \nIa poutre. \nLa charge de neige en region 2  (voir chapitre 3, art. 3) a moins de 200 metres d'altitude, \npour une pente inferieure \na 15°, vaut : S = J.L S\n0 \n= 0,8 X 0,55 = 0,44 kNim\n2\n. \nAinsi: \ng = 3,9kNim \nq = 6 x 0,44 = 2,64 kNim \nM\n8 \n= g L\n2\n18 = 3,9 X 20\n2\n18 = 195 kNm \nMq = 2,64 x 400 I 8 = 132 kNm \nMELS = M + Mq = 327 kNm \nMELU = d5 M\n8 \n+ 1,5 Mq = 470,7 kNm \n10.5.1. Calcul suivant les CB 71 \nRetenons un bois lamelle colle de categorie II, Ia plus courante. La contrainte admissible \n(suivant bureaux de controle) est de \n12 MPa en flexion. \nLe module d'inertie necessaire doit etre superieur a: \nIfv 2!: MELS 1 o = 0,327112 = 0,02725 m\n3 \n= b h\n2\n16 d'ou h = 1,10 m pour b = 0,135 m \nNo us retiendrons \nb = 0,135 m et h = 1,10 m (on veri fie bien que le rapport hI b ne de passe \npas 8). \nLa fleche vaut : \nf = 5 p L \n4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 804,
+    "line_start": 28934,
+    "line_end": 28976,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

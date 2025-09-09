@@ -1,0 +1,17 @@
+{
+  "id": "chunk_751",
+  "text": "Les moments d'inertie en travee augmentent de valeur apres le durcissement du beton de Ia \ndalle; c'est done pour les charges appliquees apres ce stade que Ia redistribution des \nmoments peut etre effectuee. \nUne diminution des moments sur appuis est interessante car le moment resistant y est plus \nfaible. \nOn peut ainsi mieux proportionner Ia resistance du plancher aux sollicitations agissantes. \nNaturellement, \non doit verifier l'equilibre des moments par !'equation de fermeture. \n9.10. Pose des poutres avec etais \nUn des avantages des planchers mixtes est de permettre une pose des poutres sans etais. \nCependant, on peut etre amene, pour des grandes portees ou si l'on veut roouire Ia fleche \ninitiate, a mettre des etais, que l'on place generalement par paires au tiers et au deux-tiers \ndes travees. \nOn a  ainsi une poutre continue de trois travees de portees L I 3 soumise a I' action des \ncharges de poids propre de \nIa poutre et de la dalle. Puis, une fois le beton durci, on peut \nproceder",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 751,
+    "line_start": 26336,
+    "line_end": 26352,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

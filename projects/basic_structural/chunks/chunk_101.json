@@ -1,0 +1,17 @@
+{
+  "id": "chunk_101",
+  "text": "4290 REM Calcul des Tableaux N, M. x \n4300 K!•1:KN2--I \n4310 GOSUB 9410 · Ecritures Communes \n4320 JZ•I 'Sections Entierement Tendues Pivot !A \n4330 IF JMPR<3 AND SORTI=2 THEN PRINT:PRINT'Section Entierement Tendue Pivot lA\" \n4340 IF IMPR> I AND SORTI•2 THEN LPRINT:LPRINT'Section Entierement Tendue Pivot lA\" \n4350 IF SORTI- 2 THEN GOSUB 9560 ' Ecriture Tableaux \n4360 E2•DI:AD2•0:ADI=DI \n4370 GOSUB 4890 \n4380 \nJZ=2 'Sections Partiellement Tendues Pivot IB \n4390 IF JMPR<3 AND SORTI=2 THEN PRINT:PRINT'Section Partiellement Tendue Pivot IB' \n4400 IF IMPR> I AND SORTI- 2 THEN LPRINT:LPRINT'Section Partiellement Tendue Pivot I B' \n4410 IF SORTI=2 THEN GOSUB 9560' Ecriture Tableaux \n4420 E2•Dl:ADI=O:AD2=D2:NO=I \n4430 \nIF ELU<l.l AND IPJEU>O AND AD2>D7 THEN AD2=D7 \n4440 GOSUB 4960 \n4450 JZ=3 · Sections Partiellement Tendues Pivot 2 \n4460 IF IMPR<3 AND SORTI=2 THEN PRINT:PRINT'Section Partiellement Tendue Pivot 2\" \n4470 IF IMPR> I AND SORTI•2 THEN LPRINT:LPRINISection Partiellement Tendue Pivot 2\"",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 101,
+    "line_start": 3273,
+    "line_end": 3293,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

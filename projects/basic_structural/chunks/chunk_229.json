@@ -1,0 +1,17 @@
+{
+  "id": "chunk_229",
+  "text": "6810REM---------------------\n6820 REM Lecture des Donnees Generales \n6830 PRINT\"Voulez-Vous Lire les Donnees:' \n6840 PRINT' 1 • sur l'Ecran • \n6850 PRINT' \n2 • sous Fo~e de DATA en Fin de Progrcmune • \n6860 INPUT' • \n' ;IECR ' \n6870 \nIF IECR• 2 THEN READ FE.FC.FISS:GOTO 6910 \n6880 INPUT 'Limite Elastique des Acier (MPa) te• '·FE \n6890 \nINPUT'R~istance Caracteristique du Beton de Semelle(MPa) tc28• ' ;FC \n6900 INPUT'FJSSuration peu Pre)ud.•O. Prejud.= 1  Tres Prej - 2 . '·FISS \n6910 FT•.06'FC+.6 . . .• \n6920 SU· FE/GS \n6930 SBB• .8'FC/GB \n6940 SB•.85'FC/GB \n6950 Ul•SQR(l.6'FT) \n6960SLS·FE \n6970 TAUD1•.2' FC/ GB \n6980 \nIF FlSS•1 THEN SLS•110'Ul:TAUDI•. 15'FC/GB \n6990 \nIF FISS• 2 THEN SLS• 90'U1:TAUD1•. 15'FC/GB \n7000 TAUD2•.045'FC/GB • Poinoonnement \n7010 \nLD•FE/\n5\n-\n4\n/FT ' Longueur de Scellement Droit \n7020RETURN \n• Cisaillement \n7\n030 \nREM Lecture du Titre General \n7040 IF IECR- 2 THEN READ TITRE$ ELSE \n7050 RETURN PRINT:INPUT'Titre de !'Etude •';TITRE$ \n7~0REM-----------------\n7070 REM Ecriture des Donnees Generales",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 229,
+    "line_start": 7508,
+    "line_end": 7548,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

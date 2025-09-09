@@ -1,0 +1,17 @@
+{
+  "id": "chunk_343",
+  "text": "avec IJ. = 0,6. \nA~~~~~~B \n,~I \nc 0 \nFig.48 -Daile rectangulaire appuyee \nsur deux cotes adjacents et un poteau \nRecherche des parametres \nLes !ignes de rotation passent par les points de rencontre (pOles) des !ignes d'appui. \nTrois !ignes d'appui : \nAB, AC et toute ligne passant par D. \nE \n--..:.:.--:.:-~ \n---.,.....,....\"\"\"' I \n.,....\"' I \nI \n____ -J!'--__.•~ \n~ \n>.i \nFig.49 -Lignes de rupture \nDone trois poles A, E et F par ou passent Ies !ignes de rupture : AG, EG et FG (Fig.49). \nRemarques \n1. II existe d'autres mecanismes de rupture que celui de Ia figure 49, tel celui de Ia figure \n50 avec six lignes de rupture au lieu de 3. Les trois lignes de rupture nouvelles sont paral-\nleles aux lignes d'appui. \nEn \ngeneral ce mecanisme est mains defavorable que le precedent car le linea ire de fissures \nest bien superieur. \n2. Un autre mecanisme est obtenu pour un point G en dehors de la dalle (Fig.51). Ce meca-\nnisme merite d'etre etudie, car a priori, rien ne permet de determiner le mecanisme le plus",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 343,
+    "line_start": 12124,
+    "line_end": 12152,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

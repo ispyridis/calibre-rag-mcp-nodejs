@@ -1,0 +1,17 @@
+{
+  "id": "chunk_296",
+  "text": "un coefficient de Poisson non nul, on ajoutera v fois le moment de Ia direction perpen-\ndiculaire. \n4.4. Methode BAEL \nElle s'applique aux dalles rectangulaires en continuite-c'est-a-dire totalement ou partiei-\nJement encastrees \n-soumises a un chargement quelconque, en respectant Ia regie de ferme-\nture des moments \na 1,25 M\n0 \ndans les deux directions : \nM, \n+ (Mw + M,) I 2 ~ 1,25 M\n0 \navec M,le moment maximum en travee a prendre au choix entre 0,75 M\n0 \net 0,85 M\n0 \nMw et M, respectivement les moments sur appuis gauche et droit, au moins egaux a \n0,4M\n0 \nM\n0 \nle moment maximum calcule en supposant Ia dalle simplement appuyee sur son \ncontour. \nCette \nregie permet de simplifier considerablement les calculs en evitant, pour les dalles \nappartenant \na un maillage de rectangles, un calcul bi-dimensionnel fastidieux de rectangles \ncharges et decharges (chargements en damier). \nEn effet, Ia securite a Ia rupture de Ia dalle est assuree par une redistribution des \nmoments entre moments sur appuis et moments",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 296,
+    "line_start": 9838,
+    "line_end": 9868,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

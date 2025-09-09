@@ -1,0 +1,17 @@
+{
+  "id": "chunk_867",
+  "text": "-\nen flexion deviee, 212 \n-filantes \nsous poteaux (isolated footings), \n306 \n-filantes sous voiles ou murs (continuous \nfootings), 224 \n-  filantes avec flexion (with flexure), 236 \n-\nnervurees (ribbed footings), 288 \n-  non \narmees (plain concrete footings), 248 \n-\npoinyonnement (punching), 225, 233, 283, \n287 \n-  rectangulaires, 231 \n-sur pieux (generalites), 366, 410 \n-sur un pieu, 411 \n-\nsur deux pieux, 413 \n-  sur trois pieux, \n422 \n-  sur quatre pieux, 427 \n-  semelles rectangulaires avec flexion, 238 \nSol (capacite du sol), 355 \nStodola, 125 \nSpinella, 1 \nSurface de chargement (area of loading), 170 \nTableaux de calcul (design tables) \n-charges d'exploitation (live loads), 101 \n-   dalles rectangulaires articulees sur les 4 \nootes (two-way s labs), 478 \n-  dimensionnement \ndes poteaux, 183 \n-  dimensionnement des poutres, 179 \n-  epaisseur \ndes dalles, 176 \n-  flexion simple \net composee, 45 \n-  moments \ndes poutres continues, 92 \n-  poids specifiques, 98 \n-  semelles superficielles, \n342 \n-  semelles sur pieux, 466",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 867,
+    "line_start": 32170,
+    "line_end": 32214,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

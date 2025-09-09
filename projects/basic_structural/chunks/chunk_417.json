@@ -1,0 +1,17 @@
+{
+  "id": "chunk_417",
+  "text": "Valeurs symetriques pour le reste. \nLes aciers sont \ncalcules a I 'ELU a partir des moments ci-dessus. Les sections en cm\n2\n/m sont \nindiquees sur Ia \nfigure 76. \n559 \n\n{1,71) 3,80 \n1so \n• \n1,43 \n---.. ·----\n5ect:,\"on en cm\"/m \nFig. 76 -Aciers en cm'lm \nExemple: ~ = 37,04 kNm/m, enrobage 20 mm a I'axe des aciers (interieur de bati \ndone fissura.tiOn peu prejudiciable et enrobage au nu ~ 10 mm + 0/2) ment, \n(o~ prendraJt 25 mm dans l'autre direction pour Jes aciers de 2° lit situes au-dess ) . \nJ.L-M I (dl (Jbu) = 37,04 X w-\n3\n1 (0,23\n2 \nX 14,17) = 0,0494 < 0,37 us \nz = 0,5 d(1 + J  1-2J.L) = 0,2242 m \nAs= M I (z (Jsu) = 37,04 X w·\n3\n1 (0,2242 X 500 /1,15) X 104 = 3,80 cm2 \n8/loo \n----·f-----\nAciars inre.-i~ur.s \n(~, iCQrte,.....~nt) \nFig. 77-Aciers inferieurs en .diametre et espacement-HA ou TS \n~·~~~~:~~~~non-fr~gilit~esta verifier.suivant l'articleE.4.6duBAELqui fait reference a: \nI\n, \nrt' \n1 \n·  · pour es ac1ers sur appms: 0,1 %de 0 23m= 2 3 cm2/m \n-a 1c e A  8 2 41 po 1 · . . ' '",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 417,
+    "line_start": 14584,
+    "line_end": 14623,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_607",
+  "text": "'comparaison des \nDaile pleine Plancher-calsson \nmoments d'inertie de \ntorsion d'un plancher-\nepaisseur \ndalle: 0,30 m epaisseur table: 0,08 m \ncaisson et d'une \ndalle \nlargeur dalle : 0,80 m \nlargeur table : \n0,80 m \nde \nmeme epaisseur \nepaisseur nervure : \n0,08 m \ntotale. \nhauteur nervure sous \ndalle : 0,22 m \ntable nervure \nDimensions \nx. Y \n0,80 X 0,30 0,80 X 0,08 \nh 0,75h\n0 \n• \n0,24 \n0,24x 0,08 \nRapporty I x \n0,375 0,100 0 ,3634 \nCoefficient k\n2 \n(*) 0,255 0,312 \n0,257 \nMoment \nd'inertie \nde \n0,005 508 0,000128 0,000 029 \ntorsion -k\n2 \nx y3 \nValeur relative \n1 \n1/43 \n1 /190 \n1 1/35==0 \n. . \n. \n(*) Le coeff1etent k\n2 \nest donne en ftn de chap1tre Resume • Tors1on . \nOn remarque que le moment d'inertie de torsion du plancher-caisson est negligeable devant \ncelui de Ia dalle pleine. . \n. fl' hi ts d' lancher-caisson a partir \nEn conclusion, ne jama1s calculer les moments ec ssan un P \ndes methodes de calcul des dalles pleines. \n5.4. Programme « POUCROI » \n5.4.1. Mode d'emploi",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 607,
+    "line_start": 21443,
+    "line_end": 21499,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

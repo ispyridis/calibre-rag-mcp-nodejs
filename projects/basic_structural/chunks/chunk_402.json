@@ -1,0 +1,17 @@
+{
+  "id": "chunk_402",
+  "text": "-  la dalle est d'epaisseur constante, \n-  tous les poteaux \ninterieurs sont identiques, \n-. les poteaux de rive ont une section au moins egale a la moitie de celle des poteaux inte -\nneurs, \n-la partie de chapit~au eve~tuel ~etenue_ est celle qui est situee dans un cone a 45° a partir \nde \nsa base la plus pettte, la dimenston honzontale maximum d'un chapiteau ne doit depasser \n40 % de la portee de la dalle dans la meme direction \n-  le rapport des portees \nLx et Ly dans deux directio~ perpendiculaires, doit etre compris \nentre \n0,5 et 2, \n-  le \nrapt:<>rt des cotes a et_b des poteaux, doit etre compris entre 0,5 et 2, \n-  un cote \nde poteau ne d01t depasser 20 % de la portee dans la meme direction. \nL./2 .~ Lx ~ 2 Ly; b/2 ~a~ 2 b; a~ L'x/5; b ~ L'y/5 \nchaptteaux eventuels: b'/2 ~a'~ 2 b' \navec L'x = le plus petit des 4 Lx; des panneaux adjacents au poteau \net \nL'y = le plus petit des 4 Ly\n1 \ndes panneaux adjacents au poteau \n8.2.2. Charges de calcul",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 402,
+    "line_start": 14057,
+    "line_end": 14081,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

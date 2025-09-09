@@ -1,0 +1,17 @@
+{
+  "id": "chunk_302",
+  "text": "1 \n~ 1  : 85 % du moment de Ia bande centrale est a reprendre par Ia poutre, \nsi \n<lt Lu\"L\n1 \n< 1 : interpoler lineairement de 85 %a 0% \n492 \nMoments dans les bandes intermediaires (middle strips) \nElies doivent reprendre Ia diffe rence non reprise par les bandes de poteaux. \nLa modification des moments de calcul, par redistribution, est possible de± 10% en res-\npectant !'equation de fermeture vue plus haut. \nMoments dans les poteaux et les voiles \nUn appui interieur reprendra un moment : \nM \n= 0,07 [(pg + 0,5 Pq) ~ Ln\n2\n-\np'g L'2 Ln\n2\nl \navec : Pg = charge permanente au m\n2 \nPq =charge d'exploitation au m\n2 \n~ = largeur totale du panneau (entre axes des files de poteaux) \nLn = portee entre nus \np'g• L'\n2 \net L'n s'appliquent ala plus petite des deux travees \nMethode simplifiee \npour calculer l'enveloppe des cas de charges \n(provisions for effects of pattern loadings) \n-Conditions : \ncharges variables \nPa = -:-_____;::::..._ ____ < 2 \ncharges permanentes -",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 302,
+    "line_start": 10088,
+    "line_end": 10123,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

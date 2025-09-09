@@ -1,0 +1,17 @@
+{
+  "id": "chunk_781",
+  "text": "8\n1 \n= poids pro pre de Ia poutre seule \n8\n2 \n= poids propre de Ia dalle \nq =charge d'exploitation de service \np = reaction de l' etai lors de sa pose \nR =reaction de l'etai Iors de sa depose \nE \n=module d'Young de l'acier de poutre = 210 000 MPa \n1 a= moment d'inertie de la poutre seule \nt =  moment d'inertie de }'ensemble du plancher (poutre + dalle) rendu homogene par \n~ d d . \nrapport \na l'acier pour les charges e courte urp,e \n1 = moment d'inertie de l'ensemble du plancher (poutre + dalle) rendu homogene par \nr~~port a l'acier pour les charges de longue duree \nvh\n1 \n= distance entre le centre de gravite et Ia fibre superieure de Ia dalle de Ia section rendue \nhomogene \npour des chrges de longue duree \nF =effort de traction du beton sous I' action du retrait (voir equation 4) \nr \n9.13.4. Calcul des combinaisons \nOn etudiera sept combinaisons de cas de charges correspondant a sept eta pes de I' execution \ndes travaux \nou de !'exploitation avec, pour chaque cas, un coefficient multiplicateur donne",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 781,
+    "line_start": 27837,
+    "line_end": 27865,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

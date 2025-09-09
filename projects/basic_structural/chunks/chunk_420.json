@@ -1,0 +1,17 @@
+{
+  "id": "chunk_420",
+  "text": "I pour un poteau de rive gauche inferieur encastre en pied \n= \n0.5 pour un poteau de rive gauche inferieur semi-articule en pied \n10° Ligne BP \n(si CodP = 0) Epaisseur du poteau de rive droite perpendiculairement au plan du portiqu \n(m) e \n11° Ligne \n(si CodP = 0) \n12° Ligne \n(si \nCodP = 0) \n13° Ligne \n(si \nCodP = 0) \n14° Ligne \n15° Ligne \n16° Ligne \n17° Ligne \n18° Ligne \n562 \nHP \nLargeur du poteau de rive droite dans le plan du portique (m) \nKn \n= 0 pour un poteau de rive droite superieur articule en pied \n= \nI pour un poteau de rive droite superieur encastre en pied \n= \n0.5 pour un poteau de rive droite superieur semi-articule en pied \nKs \n= 0 pour un poteau de rive droite inferieur articule en pied \n=  1 pour \nun poteau de rive droite inferieur encastre en pied \n= \n0.5 pour un poteau de rive droite inferieur semi-articule en pied \nBP \nEpaisseur des poteaux centraux perpendiculairement au plan du portique (m) \nHP \nLargeur des poteaux centraux dans le plan du portique (m) \nK\"",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 420,
+    "line_start": 14678,
+    "line_end": 14716,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

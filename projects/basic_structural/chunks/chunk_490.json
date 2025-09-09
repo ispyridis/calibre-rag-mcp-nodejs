@@ -1,0 +1,17 @@
+{
+  "id": "chunk_490",
+  "text": "124 \n11.3.2. Triangle equilateral \nPour une dalle en triangle equilateral : \n-\nIa methode elastique donne [ 49] : \nmoment poux des aciers perpendiculaires a un cote: m = 0,01538 p  a\n2 \nmoment pour des aciers paralleles a un cote: m = 0,01758 p a\n2 \n-Ia methode des !ignes de rupture donne [6] : m = P 131,2 = 0,0139 p a\n2 \navec P = charge totale = p a\n2 \nJj I 4 = 0,433 p a\n2 \n-  Ia methode proposee. On decompose le triangle en trois triangles isoceles identiques de \ngrand cote ega! a a et de hauteur 0,5 L = (113) a Jj 12 =a Jj 16; Ia portee vaut done \nIe double de Ia hauteur : L = a Jj I 3  et Ie moment pour des aciers perpendiculaires a Ia \nligne d'appui : \nm = p L\n2\n124 = p (a Jj 13)\n2\n124 = p a\n2\n172 = 0,0139 p a\n2 \n(valeur identique a celle de Ia methode des lignes de rupture). \nComme \non l'a vu ci-dessus, il convient de disposer d'un quadrillage d'aciers perpendicu-\nlaires de \nmeme section unitaire dans les deux directions. \n11.3.3. Triangle isocele rectangle",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 490,
+    "line_start": 17346,
+    "line_end": 17378,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

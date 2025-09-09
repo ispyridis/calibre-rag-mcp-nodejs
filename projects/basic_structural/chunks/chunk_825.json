@@ -1,0 +1,17 @@
+{
+  "id": "chunk_825",
+  "text": "] \n2 \n(\n1\n) \nEn derivant deux fois par rapport au temps t, on obtient )'acceleration du mouvement du \nsysteme. \nQ (21tf\n0\n) \n2\nsin (21tft-q>) \ny\" (t) = 'Y = -;: -;========== \nk J [1-(fi fo) \n2\n) \n2 \n+ [213f/f\n0\n] \n2 \n(2) \nLa periode propre de vibration d'une masse M sur ressort de raideur k est donnee par: \nT = 21tJ M i k \net Ia frequence propre par : \nfo =   ( ll21t) JkiM = ( ll21t) J g l o \n(3) \nou g represente 1 'acceleration de Ia pesanteur et o Ia deformee so us Ie poids de Ia masse M. \nSoit a le coefficient de charge dynrunique, c'est-a-dire Ia fraction en mouvement de Ia \ncharge \nappliquee. \nTirons k de I' eq~ation (3) et portons-le dans I' equation (2), rempla~ons Ia charge concentree \nQ par sa fra~tlon en mouvement a Q et Ia masse M de ]'element porteur par P 1 g \n(g =acceleration de Ia pesanteur, done P = M g), on obtient !'acceleration relative du mou-\nvement \nde I' element etudie : \n'Y a (QIP) sin (21tft) \n= \nJ [ Cf/f> 2 -1] 2 + [213f/J] 2 \ng \nOn peut prendre les valeurs suivantes pour a [15] :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 825,
+    "line_start": 29659,
+    "line_end": 29699,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

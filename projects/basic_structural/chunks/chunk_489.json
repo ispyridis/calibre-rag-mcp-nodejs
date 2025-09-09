@@ -1,0 +1,17 @@
+{
+  "id": "chunk_489",
+  "text": "et JH\n3 \nsont egales. II s'ensuit que Ies portees de \ncalcul des moments correspondant aux trois panneaux, \nde lignes d'appuis AB, BC et CA \nsont egales a 2 JHI et que les trois moments, dans )es trois directions, sont egaux : \nm = p (2 JH\n1\n)\n2\n124 \nc \nA \n8 \nFlg.91-Daile triangulaire \n598 \nSi I' on dispose des sections d' aciers unitaires (section par unite de largeur) Asx et Asy egales, \ncorrespondant aux moments unitaires \nmx et m>' on a  : \nmx =my et \nm = mx cos\n2 \n9 +my sin\n2 \n9 = mx (cos\n2 \n9 + sin\n2 \n9) = mx quel que soit !'angle 9. \nDone, un quadrillage d'aciers perpendiculaires, de meme section unitaire, est suffisant pour \nreprendre les moments \ns'exer~ant dans toutes Ies directions du triangle. \nPour un panneau triangulaire ABJ, \nde Iargeur d'appui A.= AB, de charge uniforme p ayant \nune longueur d'application \nL 12 = JH\n1\n, \nIe moment par unite de largeur vaut: \nm = {0,5 p A.) (LI2) (LI6) I A.= p L\n2\n124 \n11.3.2. Triangle equilateral \nPour une dalle en triangle equilateral : \n-\nIa methode elastique donne [ 49] :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 489,
+    "line_start": 17305,
+    "line_end": 17350,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

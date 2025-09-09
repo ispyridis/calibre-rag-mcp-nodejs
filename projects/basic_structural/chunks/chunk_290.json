@@ -1,0 +1,17 @@
+{
+  "id": "chunk_290",
+  "text": "6\nab si m est impair. \n=0 \n4.2. Exemple numerique (Programme \n« DALLRECT ») \nDaile appuyee sur 3 appuis et encastree sur le 4e, sous charge hydrostatique. \nDaile \nde 8  m par 4  m, encastree en pied sur un des cotes de 8 m et articulee sur les trois \nautres \ncotes, de 0,25 m d'epaisseur. \nCharge \nlineaire variant de 40 kNfm\n2 \nen pied a 0 kNfm\n2 \nau sommet (Fig.13). \nModule d'Young = \n11 000 MPa, coefficient de Poisson nul. \nLe programme « DALLRECT » donne un moment d'encastrement maximum de \n42,2kNrnfm. \nLes tables GREKOW [49] donnent, tableau 19, schema 2, pour Lx/ Ly = 0,5: \nM =-0,0653 q L/ =-0,0653 X 40 X 16 = 41,8 kNrnfm (valeurs egales a 1 %pres). \n484 \n1° Ligne \n3° Ligne \n5o Ligne \n7o Ligne \ngo Ligne \narticule \n-------, \nencastre \ni 11111111111111111111111111111111111111111111111111111111111111 \nI· s.o ... \n1 \n, .. \n40 \n..., \nFig.13-Daile rectangulaire sous pression hydrostatique \n4.2.1. Mode d'emploi « DALLRECT » \na \na = longueur suivant Ox \nb \nb \n= longueur suivant Oy \nPo",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 290,
+    "line_start": 9604,
+    "line_end": 9648,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

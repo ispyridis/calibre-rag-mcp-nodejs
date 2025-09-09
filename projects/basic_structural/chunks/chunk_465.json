@@ -1,0 +1,17 @@
+{
+  "id": "chunk_465",
+  "text": "950 !.PRINT USING\"Inertie I •111111.111111111111111111 m4';IG \n960 !.PRINT USING'Module Ijv •111111.111111111111111111 m3';N \n970 !.PRINT USING\"Module 1/v'•llllll.llllllllllllllllll m3';NP \n980 !.PRINT USING\"Hauteur v ·111111.111111111111111111 m';V \n990 !.PRINT USING'Hauteur v'•llllll.llllllll#llllllll m\";VP \n1000 !.PRINT USING'Bras Lev. z •111111.114111111111111111 m ';Z \n1010 \n!.PRINT: !.PRINT \n1020 RETURN \n1030 REM-----\n1 040 REM Lecture Donnees \n1050 IF IOON• l THEN 1090 \n1060 \nREAD TIT$ \n1070 IF TIT$•\" OR TIT$•\"FIN' THEN STOP \n1080 READ N,NT:GOTO 1140 \n1090 \nINPurrttre • ';TIT$ \n1100 If TIT$•\" OR TIT$•\"FFN\" THEN STOP \n1110 INPUlNbre Trapezes, Nbre Vides et Aciers • ';CL$ \n1120 \nGOSUB 430 \n1130 N•U(O):NT• U(l) \n1140 \nIf N•O AND NT•O THEN STOP \n1150 IF N•O THEN 1220 \n1160 \nFOR 18•1 TON \n1170 IF JOON-2 THEN READ A(I8),B{I8).C(I8):GOTO 1210 \n1180 INPUla.b.h•\";CL$ \n1190 \nGOSUB 430 \n1200 A(I8)•U(O):B(I8)•U( 1):C(I8)•U(2) \n1210 \nNEXTI8 \n1220 If NT•O THEN 1320 \n584 \n1230 FOR 18•1 TO NT \n1240 IF !DON•l THEN 1280 \n1250",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 465,
+    "line_start": 16406,
+    "line_end": 16445,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

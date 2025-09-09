@@ -1,0 +1,17 @@
+{
+  "id": "chunk_231",
+  "text": "7260 LPRINT' \n7270 LPRINT \n7280RETURN \nm \nm m \n7290REM---\n7300 -\nREM Titre de Semelle sur 2 Pieux \n452 \nDiam. Aciers Int. ~ciers Sup. Ac.Hor. SigPot SigPieu Etf.Pieu' \ncm2 cm2 cm2    cm2 cm2 MPa MPa MN' \n10 \nLPRJNT'SEMELLES SUR DEUX PIEUX' . \n73 LPRJNT'·····---·--------------· \n7;;~LPRJNT:LPRINT'Nom Nb A/B H Dl/D2dl/d2 AsupjAinfAinterAt;s TauSigPoSigPieSigBieAng1e \n7 • \nEft.PteUX NT' m m m m cm2     cm2  cm2/ m MPa   MPa Mpa % mini MN' \n7340 LPRI \n7350 LPRINT \n7360RETURN \n7370~-------------3--.------\n380 REM Titre de Semelle sur Pieux \n~\n390 \nLPRJNT'SEMELLES SUR TROIS PIEUX' • \nLPRJNT'••·-·······=···-·=····  · · \n~:~ LPRJNT:LPRINT'Nom Nb A/B H Diam. Ecx:trt. Quadsup Ainter At;s Tau SigPo SigPie SigBie Angle \nEff. pjeux' \n742\no LPRINT' m m m m Quadinf Cerces cm2/ m MPa  MPa Mpa % Bielle MN' \n74\n30 LPRINT TAB(36);'cm2/ m cm2';TAB(58);'%' ;TAB(8l);'Mini' \n7440 RETURN \n7450 ~ ------------· \n7460 \nREM Titre de Semelle sur 4 Pieux \n7470 LPR!NT'SEMELLES SUR QUATRE PIEUX' \n7480 LPRINT'·····-···-------····--···· \n7",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 231,
+    "line_start": 7570,
+    "line_end": 7608,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

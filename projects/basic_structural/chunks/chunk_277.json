@@ -1,0 +1,17 @@
+{
+  "id": "chunk_277",
+  "text": "Jlemarque , 1 . .  . \n. ur une dalle situee a I'interieur d'un batiment, l'enrobage reg ementarre mtru-\nBten qu~ pod \n10 \n·1 est prudent de retenir dans les calculs Ia valeur de 15 mm compte \nurn sott e mm, t \nfll des conditions d'execution. \ntenu \n--------=,------\"\"\"7\\ \n5,00 \n\" \n\" \n,\" \n,/ \n/ \n\" \n// \n5 ,00 \nFig. 7 _ Daile de deux travees portant dans une seule direction. \nOn calcule une telle dalle comme une poutre de 1 m de largeur. kNrn/ \nLe moment sur appui vaut \nMu =-Pu L\n2 \nI 8.,-12 X 25/8.,-37,5 m \nLe moment reduit vaut : \nJ..l\"' Mu/ (bd2 crbu)., 37,5 X 10-\n3\n/ \n(1 X 0,18\n2 \nX 14,17) = 0,0817 < 0,39 \nLebrasdelevierz = O,Sd(1+J 1-2J,.L) = 0,1723 m, \nIa section d'acier necessaire: \n2 \nAs = Mu 1 (z crsJ = 0,0375 X 10\n4\n/ \n(0,1723 X 500 /1,15) = 4,98 em /m \nsoit HAlO, s = 150 mm , \net 4,98/4 = 1,25 cm2/m transversalement, en respectant la «regie du quart», \nsoit HA 6, s = 220 mm \nou un treillis \nsoude TS 8-6-100-200. \n3. DALLE RECTANGULAIRE ARTICULEE \nSUR SES QUATRE \nC6TES \n3.1. Solution de Navier (Fig.8)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 277,
+    "line_start": 8814,
+    "line_end": 8860,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_782",
+  "text": "r \n9.13.4. Calcul des combinaisons \nOn etudiera sept combinaisons de cas de charges correspondant a sept eta pes de I' execution \ndes travaux \nou de !'exploitation avec, pour chaque cas, un coefficient multiplicateur donne \ndans le tableau ci-apres. \nComb. \nEtape M etf \n(a) \nApres pose poutre \nMoment ELU \nFleche ELS \n(b) \nApres pose \nMoment ELU \netaiement \nFleche ELS \n(c) \nApres coulage Moment ELU \nde \nIa dalle \nFleche ELS \n(d) \nApres \nMoment ELU \ndesetaiement Fleche \nELS \nAvec charges \nMoment ELU \n(e) \nd'exploitation \nFleche ELS \na court terme \n(f) \nApres retrait \nMoment ELU \na long terme \nFleche ELS \nAvec charges \nMoment ELU \n(g) \nd' exploitation \nFleche ELS \na long terme \n9.13.5. Exemple \n• Donnees \nPoutre IPE 500 \nL = portee de Ia travee isostatique = 12m \nb = Iargeur reelle de Ia dalle = 2,20 m \nCas Cas \nCas \n1 2 \n3 \n1,35 \n1,00 \n1,35 1,35 \n1,00 1,00 \n1,35 \n1,35   1,35 \n1,00 \n1,00 1,00 \n1,35 1,35 \n1,35 \n1,00   1,00 \n1,00 \n1,35 1,35 \n1,35 \n1,00   1,00 \n1,00 \n1,35   1,35 \n1,35 \n1,00 \n1,00 \n1,00 \n1,35 1,35 1,35 \n1,00 1,00 \n1,00",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 782,
+    "line_start": 27861,
+    "line_end": 27937,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

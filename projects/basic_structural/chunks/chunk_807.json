@@ -1,0 +1,17 @@
+{
+  "id": "chunk_807",
+  "text": "= 81,4 mm = Ll 246° < Ll 200° OK \net sous charges totales :/g+q = 1,25 X 5 X (3,9 + 2,64) X 20\n4 \nI (384 x 12 000 x 0,01497) \n= 94,81 mm = Ll 211° > 1 I 300° \nII conviendrait, soit d'imposer une contrefleche a Ia poutre lors de sa fabrication, soit d'aug-\nmenter sa hauteur de (3001211)013l, done 1,24 m au lieu de 1,10 m de hauteur, soit d'accep-\nter cette fleche sous charge de neige en cas rare. \n10.6. Plancher mixte bois-beton \nD~ Ia meme fa~on que l'on realise des planchers mixtes acier-beton avec des poutres en \na~Je.r et des dalles de compression en beton, le procede (brevete par Paris-Ouest) permet de \nreahser des planchers avec poutres en bois et dalle en beton rendus solidaires par des con-\nnecteurs en acier (Fig.56). \n744 \nSCHEMA DE PRINCIPE \nMur \nSur Iissa bois ou muraillere \nDaile compression beton \nComplexe \nstandard \n(possibilite \nadditil \nthermique) \nComplexe acoustique \n(en option, \nvo•r ci-dessus) \nFig. 56 -Procede Paris-Ouest de piancher mixte bois-beton \nLes portees sont de 2 m a 12 m.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 807,
+    "line_start": 29047,
+    "line_end": 29074,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

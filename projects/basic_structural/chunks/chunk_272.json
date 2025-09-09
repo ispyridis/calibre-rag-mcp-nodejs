@@ -1,0 +1,17 @@
+{
+  "id": "chunk_272",
+  "text": "Cette \ngene se traduit par une compression transversale en fibre supeneure et une traction en \nfibre inferieure. . . \nLa presence d ' acier en partie inferieure ne peut empech~r le p~enomene,,cru: tl y a traction \ndans le Mton sans allongement ; il ne peut done y  avmr tractiOn dans 1 ac1er. Comme Ia \nfibre inferieure n'est pas plus longue apres chargement qu'avant, l'acier transversal ne subit \npas \nde traction generate, mais uniquement une alternance equilibree de tractions au droit \ndes fissures et de compressions entre les fissures. \nLa regie habituelle qui consiste a disposer une armature transversale de repartition e~ale au \nquart de Ja section d'acier longitudinal ne tire done pas son origine d'un coefficient de \nPoisson ega! a 0,25. \nEn beton arme (Regles BAEL 91), on prendra un coefficie~t de ~oisson egal a .0,20 pour le \ncalcul \ndes deformations et un coefficient nul pour Ia venficat10n des contramtes ou des \nresistances.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 272,
+    "line_start": 8718,
+    "line_end": 8733,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

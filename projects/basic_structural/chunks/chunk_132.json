@@ -1,0 +1,17 @@
+{
+  "id": "chunk_132",
+  "text": "11780 \nXl•Xl'SGN(YD) \n11790 FOR IX•Xl TO X2 \n11800 Y• JH+MG-ILY'IX \n11810 LINE(!H+MG-5.YH!H+MG+5,Y) \n11820 NEXT IX \n11830 X•XB:GOSUB 12230:X2•Xl 'Barrettes sur Ox \n11840 X•ABS(XA):GOSUB 12230 \n11850 \nXl•X1\"SGN(XA) \n11860 FOR IX•Xl TO X2 \n11870 Y·IH+MG+ILX\"IX \n11880 LINE(Y.JH+MG-5)-(Y.JH+MG+5) \n11890 NEXT IX \n11900 FOR !PC• I TO IPCT ' Trace des Courbes \n11910 X1•!H+MG+JLX\"TN(O.IPC) \n11920 Yl•JH+MG-JLY\"TM(O,IPC) \n11930 \nLINE(Xl.Y1)-(X1,Y1) \n11940 FOR 11•1 TO NT9 \n11950 X1• !H+MG+JLX'TN(Il.IPC) \n11960 Yl·JH+MG-JLY\"TM(II.IPC) \n11970 \nLINE -(Xl,Yl) \n11980 NEXT II \n11990 NEXT !PC \n12000 IF NMP•O THEN 12090 \n12010 \nFOR 11•1 TO NMP 'Trace des Points (M,N) donnas \n12020 IF SYM•l THEN U1•ABS(LN(II)) ELSE U1•LN(ll) \n12030 IF SYM•1 THEN U2•ABS(LM(II)) ELSE U2•LM(II) \n12040 X1•1H+MG+JLX'U1 \n12050 Y1•JH+MG-JLY\"U2 \n12060 LINE(X1-2,Yl)-(X1+2,Yl) \n12070 LINE(X1.Y1-2)-(Xl.Y1 +2) \n12080 NEXT 11 \n407 \n\n12090 GOSUB 12320 ' Sep::xrateurs des Zones \n12100 PRINT US!NG\"M Max. -111111.111111 MNm\";YC; \n12110 \nIF SORTI<4 THEN GOTO 12160",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 132,
+    "line_start": 4299,
+    "line_end": 4340,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

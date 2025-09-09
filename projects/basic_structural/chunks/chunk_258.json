@@ -1,0 +1,17 @@
+{
+  "id": "chunk_258",
+  "text": "8,60 \nFig.39-Phase 7 \nFig.40-Cas a -Poutre equivalente \nEn premiere approche, on peut considerer Ia meme longueur d'encastrement que ci-dessus ; \non a ainsi \nune poutre d'une travee et d'une console deportee 4,10 +A= 4,431 met 3,30 m \nrespectivement \n(Fig.40) \nUn \ncalcul de poutre continue, programme « POCO » par exemple, donne les resultats \nsuivants: \nMA =  -43,8 kNmlm ; M\n8\n• \n=  -79,3 kNrn/m \nMtAB' = 37,4 kNrnfm maximum en travee. \nCas c (Fig.41) \nLe meme raisonnement donne les resultats suivants : \n4 , 131 \n4,10 \n3,30 \nFig. 41 -Cas b-Poutre equivalente \nMA =-43,8 kNmlm; M\n8 \n=-76,2 kNm/m; Me=-J Jl,lkNmlm \nMtAB = 22,2 kNmlm maximum en travee AB \nMtBc = 53,9 kNmlm maximum en travee BC'. \n464 \ncas d  (Fig.42) \n\"\" = 0 kNm/m \nJY>AI \n\"\" =  -13,9 kNm/m \nJVlBI \nMel =  -24,8 kNm/m \nMol=-47,3kNmlm \nMEl'=-66,1 kNmfm \n3,131 2,80 2,80 2,80 \nFig.42 -Cas d-Poutre equivalente \n\"\" = 3 4 kNrnfm maximum en travee A\n1\nB\n1 \nJY1tAIBI ' \n0 \n• B c \nu = 10 8 kNmlm maximum en travee 1 1 \nJVltBJCI ' \n0 \n• \nc D \n\"\" = 14 4 kNmfm maximum en travee 1 1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 258,
+    "line_start": 8329,
+    "line_end": 8379,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

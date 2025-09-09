@@ -1,0 +1,17 @@
+{
+  "id": "chunk_370",
+  "text": "classe \nIII, comme une section en beton arme en flexion composee. ~ection d'acier tendu \neventuellement necessaire est calcule avec as~ Min (2.fe 1 3; 110 .jrif,;], ce qui correspond \nau cas de fissuration prejudiciable \ndu beton arme. J \nOn peut se dispenser de mettre des armatures de beton arme si Ia contrainte de traction \ncrtraction;::: -0,5 J;\n1 \net si Ia section d'acier necessaire en ELU est nulle. \nLa condition de contrainte maximum de compression du \nbeton, rarement atteinte, est \na compression = PI S ± 6 M I (b h\n2\n) \n< 0,6 fc}\" \nEn cours d'execution, Ia traction maximum avant mise en tension des cables, ne doit pas \nde passer \ncrtraction;:::-1,5 h}. \n7.3.6. Verification globale en ELU \nA defaut de justification, on admet une surtension forfaitaire de 100 MPa pour les aciers de \nprecontrainte de section A   . • \nLe calcul est effectue en flexion composee de beton arme avec un effort de precontrainte \nP+ 100AP. . \n7.3.7. Verification locale en ELU",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 370,
+    "line_start": 12926,
+    "line_end": 12949,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

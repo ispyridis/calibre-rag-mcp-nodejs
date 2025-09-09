@@ -1,0 +1,17 @@
+{
+  "id": "chunk_579",
+  "text": "= 1 ,25 m entre nus, \ncharges permanentes \nde chantier g\n0 \n= 0,04 m x 24,5 kNfm\n3 \n= 0,98 kNim\n2 \ncharges variables de chantier q\n0 \n= 0,04 m x 24,5 kNim\n3 \n= 0,98 kNim\n2 \n(le poids de beton, \nlors \nde son coulage, est a considerer comme une charge variable du fait de concentration \nlocalisee possible \nau droit du deversement de Ia benne ou de la pompe a  beton ; a cette \ncharge, \non doit ajouter Ia charge de personnel: 1 kN concentre a mi-portee (BAEL 91, \n§ B.7.6.212 et § B.6.8.412). \nEn ELU, le moment vaut: \nMu = (1,35 X 0,98 + 1,5 X 0,98) 1,25\n2\n18 + 1,5 X 1,25 I 4 = 1,015 kNrnfm \nIe moment reduit \nJl = Mu 1 (b Jl. ab,) = 1,015 w-\n3 \n1 (0,02\n2 \nx 17) = 0,149 < 0,37 \ndone au= fe I Ys = 500 I 1,15 = 435 MPa \nZ = 0,5 d (1 + J1-21J.) = 0,5 X 0,02 (1 + J1-2 X 0,149) = 0,01837 m \nAs= Mu I (z au)= 1,015 w-\n3 \nI (435 X 0,01837) 10\n4 \n= 1,27 cm\n2\n1m \nNous retiendrons (Fig.19) 3 HA6 par dallette, soit 0,283 x 310,4 = 2,12 em 21m> 1,27 OK \n(avec deux barres par dallette, on aurait un espacement superieur a  0,33 m, valeur non",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 579,
+    "line_start": 20521,
+    "line_end": 20563,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

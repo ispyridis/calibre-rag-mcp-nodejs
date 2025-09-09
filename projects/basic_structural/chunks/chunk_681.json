@@ -1,0 +1,17 @@
+{
+  "id": "chunk_681",
+  "text": "B~ton de Ia predalle : fc\n28 \n= 30 MPa, so it cr bu = 0,85 fc\n28\nf 1,5 = 17 MPa \nBe~on CSP : fc2s = 25 MPa, so it cr bu = 0,85 fc\n28\nfi ,5 = 14,17 MPa \nAc1er \n:fe = 500 MPa, soit crsu = 500/1,15 = 434,8 MPa sill< 0,3/ \n~~~ation jugee peu prejudiciable, done pas de verification de Ia contrainte de 1 • acier en \nPo!ds propre de Iapredalle pour 1 m de Iargeur: 8t = 23,5 x 0,08 = 1,88 kN/m2 \nPotds propre du \nbeton CSP ~our 1 m de Jargeur : 8\n2 \n= 24,5 x 0,08 = 1,96 kN/m2 \n(C?r Ie CPT-Plancher autonse de prendre une masse specifique de 2 400 kgtm3 pour Ia \npredalle et le BAEL 2 500 kg/m\n3 \npour Je beton CSP) \nCharge d'exploitation en phase d'execution: \ncharge concentree Q\n1 \n= Max[1 kN; 0,5 LJ = 2 kN a mi-portee \nCharge d'exploitation: \nq\n2 \n= 2,5 kN/m2 \n8.4.2. Determination des aciers en ELU \nPredalle seule \nMoment: M'ut = 1,35 (g\n1 \n+ 8\n2\n) \nL\n2 \n18 + 1,5 Q\n1 \nL/4 \nd \n1 \n= 1,35 (1,88 + 1,96) X 4\n2\n/8 + 1,5 X 2 X 4/4 = 13 37 kNm/m pour un metre \ne argeur. ' \nMoment \nreduit: ll = M'utl (b di crbu) = 0,01337 I (0,06\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 681,
+    "line_start": 23987,
+    "line_end": 24035,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

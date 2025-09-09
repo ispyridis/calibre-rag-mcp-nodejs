@@ -1,0 +1,17 @@
+{
+  "id": "chunk_83",
+  "text": "80 N15•8'N9+3 'Nornbre de Points de Chaque Courbe d'lnteraction \n290 \nVERIF$•\"0K\":NVERIF$•'NON VERIFIE\" \n300 \nDIM U(l3),UMY(l3).TN(Nl5,6),TM(Nl5,6),TW(l5,6) \n310 DIM A(NTRM+ l),B(NTRM+ l),C(NTRM+ 1).D(NAM+ 1),E(NAM+ 1) \n320 DIM Y(N8+ l),Z(N8+ 1),l.N(NCHM+ l),IM(NCHM+ l),PCEN(IPCT+ l).DIT(NAM+ 1) \n330 DIM AP(NAP+ l).DP(NAP+ l),SP(NAP+ l),Tl3(NAP+ l),NPT(NAP+ l),PHlG(NAP+ 1), COMB(NAP+ 1) \n340 pCEN(l)-.03: PCEN(2)•.02: PCEN(3)•.01: PCEN(4)•.005: PCEN(5)• .0025: PCEN(6)•0 \n350 REM -% d 'Acier pour Chaque Courbe de l'Abaque d'lnteractlon \n360 CLS:TOUR-O:NCR=O:EL12· 0 \n370 PRINT'Voulez-Vous Entrer les Donnees :\" \n380 PRINT' 1 -sur le Clavier\":PRINT' 2 • en DATA en Fin de Programme' \n390 INPUT'• \";IECR \n400 PRJNT'Voulez-Vous les Resultats :' \n410 PRINT' 1 -sur l'Ecran seul.' \n420 PRINT' 2  -  sur l'Ecran et sur 11mprirnante.\" \n430 PRINT' 3  -  sur 11mprirnante seule.' \n440 INPUT' ' ; !MPR \n450 GOSUB 2730 ·Lecture des Donnees Geometriques \n460 GOSUB 8500 ' Caractertstiques Mecanlques Brutes",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 83,
+    "line_start": 2718,
+    "line_end": 2738,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_560",
+  "text": "0.000422 '  inertie (m\n4\n) \nPOUAPHAS \nUoulez-Uous \nEntrer les Donnees au Clavier =t ,   en DATA =2 \n=? t \nHombre de Ressorts =? 3 \nHombre de Charges Concentrees <Charges ou Couples =? t \nPortee <m> =? 23 \nAbscisse <m>, Coeff. Charge <NN/m) , Coeff. Couple <MNm/mm) \nRessort t ? tO 18. 79 12.3 \nRessort 2 ? tt.~ t8.79 t2 . 3 \nRessort 3 ? t3 18. 79 t2 . 3 \nAbscisse <m>; Charge <NH> ,   Couple <NNn~) = \nCharge t :? tt.S 0 . t2 0 \nModule d'Voung \nde Ia Poulre<NPa> =? 30000 \nMoment d' lnertie de Ia Poutre (m4> •? 0.000422 \n639 \n\nD \n4.3.3. Donnees ripities sur l'icran \nPOUAPELASiiii; \nDONNEES \nPortee = 23.000 m \nNodule d'Voung \nde Ia Poutre 30000 NPa \nMoment d' lnertie de Ia Poutre = 0.0004220 m4 \nRessorts \nno \nAbscisse Coef. sous P \nCoef. sous c \n\"' \nNN/m \nNNm/m \n1 \n10.000 \n19.70000 \n1\n2.30000 \n2 \n11.500 \n19.79000 12.30000 \n3 \n13.000 \n19.7gooo \n12.30000 \nCharges \nno Abscisse \nIll \n11.500 \nCharge Concentree \nNN \nCouple Concentre \nNNm \n0. 12000 0.00000 \nOK? \n4.3.4. Risultats \n~0 POUAPELRS \nRESULTATS \nReactions",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 560,
+    "line_start": 19832,
+    "line_end": 19893,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

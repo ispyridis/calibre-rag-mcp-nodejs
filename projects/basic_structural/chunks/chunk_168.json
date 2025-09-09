@@ -1,0 +1,17 @@
+{
+  "id": "chunk_168",
+  "text": "vaut (Fig.23) : \nTe\nl= T1 Max [sin <i>ai; sin <i>bd I sin C<i>al + <i>bl) \nDe meme pour T e2 et Te3· \nCe type de ferraillage est conseille de preference au suivant. \nPour une semelle en triangle equilateral, on obtient Te\n1 \n= T\n1 \nJ3 I 3 \n• Cerces et medianes (Fig.25b) \nUne partie notable des efforts des bielles (fraction y comprise entre 213 et 415) peut etre \nreprise par les cerces, le complement (1 -y) etant a reprendre par les aciers en position \nmediane. \nLa section d'acier des cerces vaut alors Ae = y Max[Tc1 ; Te2; Te3l I as \nLa section des aciers en position mediane Ami = ( 1 -y) T; cotg e; \nCas particulier : Semelle en triangle equilateral sans moment sous une charge P. \nLes entre axes de pieux sont egaux e = e \n1 \n= \ne\n2 \nSupposons les longueurs OA; sensiblement egales a 0,29 J;;b = 0,5 J;;b J3 I 3 \nA = e J3 /3 -0,5 J;;b J3 /3 = J3 I 3 (e -0,5 J;;b) \nle bras de levier z = 1 ,3 A \nz zJ3 \ntge = X = r; \ne-0,5,Jab \nLes efforts repris par les pieux sont egaux a Fp =pI 3 \nEffort repris",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 168,
+    "line_start": 5624,
+    "line_end": 5653,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

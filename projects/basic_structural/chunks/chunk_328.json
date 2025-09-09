@@ -1,0 +1,17 @@
+{
+  "id": "chunk_328",
+  "text": "moment de rupture donnera les equations permettant de connaitre ce ou ces parametres et \nde ctefinir le mecanisme de rupture Ie plus defavorable, done celui qui se produira Ie premier \nuand on augmentera les charges. \n~oient : r = Ie nombre de degres d'intermination des rotations des axes, \np = le nombre d'elements geometriques inconnus, \nn = le nombre d'elements plans de rupture \non doit \nverifier  : p = n -1 + r. \nEXEMPLE 1 (Fig.34) \nDalle appuyee \nsur deux cotes adjacents et un \npoteau A: \n_ J  es \ncotes BC et CD sont les axes de rotation \nconnus. \nII existe un troisieme axe de rotation \npass\nant par A mais de direction inconnue \n(r = 1), \n- les lignes \nde rupture passent par E, C, et F \n(points de concours des axes d'appuis). \na,__~__..._.,J \nI I ,' \nI I , \nI I , \n1\n1\n, \n',' ~ Axe de rotation inconnu \n,, \n1, \n.., \nF \nDans l'exemple ci-dessus, on a p = 3  -1 + \n1 = 3  avec r = 1 degre d'indetermination de \n!'axe  passant par A (un axe inconnu), p = 3  : \ncoordonnees du point N  ( = 2) et pente de la \ndroite",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 328,
+    "line_start": 11445,
+    "line_end": 11483,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

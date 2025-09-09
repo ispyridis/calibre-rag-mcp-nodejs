@@ -1,0 +1,17 @@
+{
+  "id": "chunk_111",
+  "text": "6780 K1•2:KN2·-I \n6790 QPER$•\"\" \n6800 IF ELU> 1.1 OR BP< 1 THEN 6850 \n6810 IF COMB(ICM)• O THEN QPER$•\" Execut.\" \n6820 IF COMB(ICM)•l THEN QPER$• ' Q -Perm.\" \n6830 IF COMB(ICM)•2 THEN QPER$• '  Frequente\" \n6840 IF COMB(ICM)•3 THEN QPER$• ' Rare' \n6850KLA$•'\" \n6860 IF KL•1 THEN KLA$• \" Classe 1 • \n6870 IF KL•2 THEN KLA$•\" Classe 2 • \n6880 IF KL•3 THEN KLA$•\" Classe 3 • \n6890 \nIF IMPR>2 THEN 6920 \n6900 PRINT USING\"#II ##1111* ttil* \n\";ICM;LN(ICM);l.M(lCM);RN;MSUP;MMIN·. \n6910 PRINT· ' ;VERJF$;KLA$;QPER$ ' \n6920 IF IMPR<2 THEN 6950 \n*****·*** \n?930 LPRINT USING'## #UU.#U #11*41#.##11 \n;ICM;LN(ICM);LM(ICM);RN;MSUP;MMIN· \n6940 LPRINT •  ' ;VERlF$;KLA$;QPER$ ' \n6950RETURN \n6960REM------------\n6970 REM Sollicltations dues a Ia Precontrainte \n6980 GOSUB 1650 • Sonune des Pi et Pj'eoj \n6990 FOR 113·  1 TO NP \n7000 \nSGI•PJ/ SECB-(MGP+PEJ)'(DP(Il3)-V1B)/INER \n7\n010 G6• SP(Il3)+EQU'SGI \n7020 IF Kl•1 THEN UH• D(N6) ELSE UH•liT-0(1) \n398 \n*****·*** \n*****·*** \n*****·*** \n*****·*** \n**'**·*** \n*****·***",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 111,
+    "line_start": 3591,
+    "line_end": 3628,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

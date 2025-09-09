@@ -1,0 +1,17 @@
+{
+  "id": "chunk_784",
+  "text": "0 \n= 24,5 X 2,20 X 0,08 = 4,31 kN/m \nq =charge d'exploitation = 10 kN/m\n2 \n= 22 kN/m \n• Calcul des caracteristiques geometriques homogeneisees \nAire Aho = Aa + Ac / n = 371,6 cm\n2 \nMoment statique par rapport a Ia fibre superieure de Ia daile \nmho = Aa (0,5 h + h\n0\n) \n+ 0,5 Ac h\n0 \n/ n = 4 850,5 cm\n3 \nDistance du centre de gravite de !' ensemble poutre+dalle a Ia fibre superieure de Ia dalle \nvho =mho/ Aho = 13,05 em \nMoment d ' inertie de !'ensemble par rapport a son centre de gravite \nIho = Ia + Aa (0,5 h + ho)\n2 \n+ Acf n X ho\n2 \nI 3-Aho vho\n2 \n= 116 667 cm\n4 \nOn trouve de meme, en remplayant n par 3 n : \nAh\n1 \n= 201,2 cm\n2 \nvh\n1 \n= 20,72 em \nlh\n1 \n= 89 967 cm\n4 \n~~ = fleche due au poids de Ia poutre (negative vers Ie bas)=-5 8t L \n4 \nI (384 Ea Ia) = 2,38 mm \nfo = contrefleche a rni-portee que l'on s'impose lors de Ia mise en place de l'etai (positive \nvers le haut) = 22 \nmm (soit 1/ 545° de Ia portee). Le choix de cette valeur permet d'obtenir \nune fleche maximum dans Ies Iimites du 1 \n1 400° pour notre exemple.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 784,
+    "line_start": 27982,
+    "line_end": 28028,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

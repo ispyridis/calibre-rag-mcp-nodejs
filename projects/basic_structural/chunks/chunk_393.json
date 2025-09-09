@@ -1,0 +1,17 @@
+{
+  "id": "chunk_393",
+  "text": "Trace \ndu cable \nCharges \nPre-\ncontrainte \nContraintes \nELS \n546 \nArcs de parabola : \n. travee \nde rive, point bas a 0,4 L \n. point. \nde change~e.nt de courbure a 0,05 L de l'appui \n. \namplitude de vanatton du trace du cable : o .. h -0 06 m \n. rayon \nde courbure minimum r = 0,0125 L21 o > 1 ~ \n. p~eudo,-p~rmanentes : g' -g + Max[O ; q -5 kNim\n2\n] \n. d explottatton : q ~ 2,5 g \n. \ndue a Ia precontrainte : p .. 8 Po I L \n2 \n(en travee intermediaire) \netp = 6 Po 1 L\n2 \n(en travee de rive) \nCondition : pas de traction du \nbeton sur face cote cable sous charges per-\nmanentes \nSoit \nll = moment total de precontrainte dO a une precontrainte unite (M = J..l P) \n. en travee : P ;:: M'g 1 (h 16 -!l) P \n. sur appui : P;?: - M'g 1 (h 16 + !l) \nSi l'on veut compenser une fraction y (< 1 ou ;:: 1 ) des charges permanen-\ntes pour une travee de portae L, on pendra une precontrainte egale a : \nP .. 0,125 y g L \n2\n£ o pour une travee intermediaire \nP \n= 0,1667 y g L I o pour une travee de rive \n1 Calcul en section brute non \nfissurae :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 393,
+    "line_start": 13709,
+    "line_end": 13752,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

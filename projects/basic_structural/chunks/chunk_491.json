@@ -1,0 +1,17 @@
+{
+  "id": "chunk_491",
+  "text": "Comme \non l'a vu ci-dessus, il convient de disposer d'un quadrillage d'aciers perpendicu-\nlaires de \nmeme section unitaire dans les deux directions. \n11.3.3. Triangle isocele rectangle \nPour une dalle en triangle rectangle isocele de cote AB = AC = a : \n-Ia methode des !ignes de rupture [6] donne : \nm = P sin 45° sin 45° sin 90° 131 (sin \"45o + sin 45° + sin 90°f \n= P 134,97 = p a\n2\n169,9 = 0,0,0143 p a\n2 \n-Ia methode elastique d'apres [49] donne: m = 0,0139 p a\n2 \n-Ia methode proposee donne une demi-portee = JH\n1 \n= (1 -11 Ji> a, une portee \nL = (2-Ji) a, un moment m = p L\n2\n124 = 0,01430 p a\n2 \n(Valeur identique a celle obtenue par Ia methode des !ignes de rupture) . \n• \n11.4. Exemple 4 -Daile hexagonale \nPour une daJle en hexagone regulier, Ia charge totale vaut P = 6 p (a\n2 \nJ3 I 2) I 2 \nP = 2 598 p a\n2 \n· \n-Ia dtethode d~ lignes de rupture [6] donne: m = P 120,8 = 0,125 p a\n2 \n-Ia methode proposee: portee L = 2 (a Jj 12) =a J3 d'ou \nm = p (a J3)\n2 \n{24 = 0,125 p a\n2 \n599 \n\n11.5. Exemple 5 : dalle quelconque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 491,
+    "line_start": 17374,
+    "line_end": 17413,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

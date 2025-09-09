@@ -1,0 +1,17 @@
+{
+  "id": "chunk_474",
+  "text": "pour 1•0 TO N9 (Nombre de Points par Courbe) \n3370 REM Pour Impression du Dessin sur lmprimante, Enlever le REM en 13882 \n3380 INPUT\"Suite ·:UU$:CLS \n3390 NPTA•490 · Nombre de Points d'Ecran en Abscisse-490 \n3400 NPTB•290 \n' Nombre de Points d 'Ecran en Ordonnee -280 \n3410 \nMG•30 ·Marge aux Bords \n3420 XA•IE+08:XB•-IE+08:YC•-IE+08:YDsJE+08 \n3430 \n·Recherche des Maxi et Mini des Abscisses TX(-)et Ordonnees TY(-) \n3440 FOR 16•0 TO N9 \n3450 lF TX(I6)>XB TiiEN XB•TX(I6) \n3460 IF TX(I6)<XA TiiEN XA•TX(I6) \n3470 lF TY(I6)>YC THEN YC•TY(I6) \n3480 \nIF TY(I6)<YD THEN YD•TY(I6) \n3490 NEXT16 \n3500 K9•(NPTA-·MG)/XB \n3510 K8•(NPTB-2.MG)/YC \n3520 \nlF K8<K9 THEN K9•K8 \n588 \n3530 XO•NPTA/2:YO•MG \n3540 xl-.5·rxcorK9+xo \n3550 Yl•TY(0)\"K9+YO \n3560 \nUNE <XO.YO)-(Xl,Yl) \n3570 \nFOR 19•0 TO N9 \n3580 Xl·.5·TX(I9)•K9+XO \n3590 Yl•TY(l9)\"K9+YO \n3600 \nUNE -(XI. Y l) \n3610 NEXT 19 \n3620 LINE -(XO.Yl) \n3630 \nXl•-.5·rxcotK9+XO \n3640 Yl•TY(0)\"K9+YO \n3650 \nUNE (XO.YO)-(Xl,Yl) \n3660 FOR 19•0 \nTO N9 \n3670 xl--.s·rxci9rK9+ xo \n3680 Y l • TY(I9)\"K9+ YO",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 474,
+    "line_start": 16720,
+    "line_end": 16764,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

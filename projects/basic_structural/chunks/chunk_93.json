@@ -1,0 +1,17 @@
+{
+  "id": "chunk_93",
+  "text": "IECR- 1 THEN INPUT'Verilioation d'une Section en Beton Precontraint: Oui-  1, Non- 0 ';BP \n25\n30 \nIF ELU> 1.1 OR BP>O THEN 2580 \n2540 IF \nIECR- 2 THEN READ F9,F5:GOTO 2680 \n2\n550 INPUT \n'Contrainte Admissible du Beton (MPa) -';F9 \n2\n560 \nINPUT 'Contrainte Admissible de l'ACler BA (MPa) -';FS \n2570 GOTO 2680 \n2580 \nIF IECR- 2 AND BP- 0 TiffiN READ F8,F7:GOTO 2660 \n2590 IF 1ECR- 2 AND BP>O TilEN READ F8,F7,FPEG,FPRG,KL:GOTO 2660 \n2600 INPU1\"Resistance \ndu Beton a Ia Compression (MPaJ -';F8 \n2610 INPUT'Limite Elastique de l'Acier BA (MPaJ -';F7 \n2620 If BP>O THEN INPUT'Limite Elastique et Resistance de l'Acier BP (MPa) -';CL$ \n2630 GOSUB 2290 \n2640 \nFPEG-U(O):FPRG•U(l) \n2650 IF BP>O AND ELU< 1.1 THEN INPUT'Classe de Verification:  1 2 ou 3 -\";KL \n2660 F5-F7 / GAMS \n2670 \nF9-.85'f8/GAMB \n2680 FT-.06'F8+.6 \n2690 \nIF BP< 1 OR ELU> 1.1 THEN 2720 \n2700 F5- 110'SQR(l.6'F1) \n2710 \nIF F5>2'F7 / 3 THEN FS-F7'2/ 3 \n2720RETURN \n2730 \nREMi-----------\n2740 REM Lecture des Donnees Generales et Geometriques",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 93,
+    "line_start": 3000,
+    "line_end": 3036,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_503",
+  "text": "(0,45 m) et les charges de chantier (1 kNfm\n2 \npar exemple). \nOn doit verifier le cisaillement a Ia jonction des deux phases de betonnage, comme pour \nune predalle. · \nD'apres I' art. A.5.3.3 du BAEL, on est dispense d'armatures d'effort tranchant sous forme \nd'epingles, si le cisaillement ultirne reste inferieur a 0,35 MPa. \n604 \n12.11. Planchers inverses \ndiers planchers appuyes sur le sol, peuvent etre calcules comme des planchers retour-\nLes ra ' · · (p · 'f f I · d I' ) \n, oumis a une charge repartte as touJours uru orme sau pour a  pressiOn e eau , \nnes syes sur Ies poteaux (voir Radiers Generaux, chap. 4 art.l2). Les reactions d'appui sont \nappu · I I d' \n, ales aux charges arnenees par es poteaux sur e ra ter. \n~ harge a prendre en compte pour le calcul de Ia dalle est egale a Ia difference de Ia charge \n~ndante (reaction du sol, poussee de l'eau) et du poids propre de Ia dalle (ce dernier etant \n~:~cule avec le coefficie~t 1 en ELU, c~r act.ion favorable)_. . .. ..",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 503,
+    "line_start": 17654,
+    "line_end": 17671,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_325",
+  "text": "' \n2° charge a droite \n'fin \n5.2.3. Donnees sur ecran \n30ALLCIRC \n~ lez-Uous que les Resultats Apparaissent: \nUoU 1-sur I'Ecran seulement, \n2-sur I 'Ecran et sur I· lmprimante, \n3-sur I' lmprimante seulement: \n~? \n3 \nest Articulee sur son pourtour<=l) ou Encastree<=2>=? I \nLa Plaque \nde Ia Plaque (m) =? 1.6 \nRay~nseur de Ia Plaque<m>=? 0 . 5 \nEpadosle d'Voung <MPa) =? 12000 \nMo u d p · -? 0 \ncoefficient e oosson -. \nbre de Troncons de Calcul < <=30 ) =? 4 \n~~:bra de Charges Trapezoidales (<=10)=? 2 \n5.2.4. Resultats sur imprimante \nPLAQUE CIRCULAIRE \n-----------------\nOONNEEs \nLa Plaque est articulee sur son pourtour \nRayon de Ia Plaque -1.60 m \nEpaisseur \nde Ia Plaque -0.500 m \nModule \nd'Young -  12000 MPa \nCoelflcient de Poisson -0.00 \nCharge Trapezoidale Partielle de Revolution de r1 a r2, \nNo Rayons en m Charges en kN/m2 \nrlr2enr1enr2 \n1 0 .000 0.250 4720.0 4778.3 \n2 \n0 .250 1.600 ·314.7 0.0 \nRESULTATS \n---------\n• \nAbscisse Fleche Eff.Trcmc. Moment(Mr) Moment(Mtheta) \nm mm kN/ m kNm/m kNm/ m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 325,
+    "line_start": 11342,
+    "line_end": 11383,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

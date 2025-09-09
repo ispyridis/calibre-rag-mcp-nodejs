@@ -1,0 +1,17 @@
+{
+  "id": "chunk_676",
+  "text": "1 \npourreprendre lesseules \ncharges pennanentes, avec les \nmemes portees, \n-des charges concentrees au droit des eta is correspondant aux reactions des appuis enleves \n(done de signe contraire) de Ia predalle calculee en continuite sous les charges 8\n1 \n+ 8\n2\n, ce \nqui donne une section \nd'acier A\"si• \n-de Ia charge d'exploitation q\n2 \nen phase definitive qui donne une section d'acier As\n2 \nLa section totale d'acier, dans chaque section, est egale a As= A's\n1 \n+ A\"s\n1 \n+As2· \nA I'ELU, il est loisible de calculer Ia dalle sans tenir compte des phases intennediaires, car \najouter pour chaque phase de construction, des allongements de I' acier, ne fera que deplacer \nle point \nrepresentatif du diagramme contrainte-d6fonnation sur le palier de plasticite, et Ia \ncontrainte de l 'acier rest era bien egale a fe I Ys· \nLe calcul est ensuite effectue en ELS avec : \n-une charge g I + 82 + q I pour Ia verification des contraintes du beton et eventuellement de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 676,
+    "line_start": 23854,
+    "line_end": 23881,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_660",
+  "text": "1940 REM Resuitats \n1950 vr-ABS<RG<I)) \n1960 If VT<ABS(RD(I)) THEN VT•ABS(JID(I)) \n1970 \nIF CODE•2 THEN 2010 \n682 \nO rAU•VT/(COFHT'ZZH(NORE))/ZZB(NORE)/U3 \nI~ SJG•MMAX/2/ZZICNORE)'ZZH(NORE)/U3 \n1 \nGOT02030 \n2000 MJID• 2'STA(NORE)'SE'U4/GAMA \n~g~g VRD•AV(NORE>\"SE/GAMA/SQR(3)'U3 \n30 \nfMAX•FMAX/E/ZZI(NORE) \n2~0 FMAD-L<I)/FLI\"U3 \n2 \nIF CODE•2 THEN 2090 \n2\n: \nLPRINT USING'\\ \\ ititll \\ \\ llllit.ititll itllit.itlll 1111111.111 itllit.it ititlll.itll ititit.itll 1/ \n2 \nf'·NOM$(J);NOMB(I);NOPR$(N0RE);RG(I);R.D(I);MMAX;TAU;SlG;FMAX;ABS(L(I)/ FMAX\"U3) \n~~~O LPRINT TAB(48);USING'itllll% 111111% ititii%\";TAU/TAUM\"JOO;SIG/SE'IOO;ABS(FMAX/FMAD\"I00) \n20\n60 GOTO 2110 \n2\n090 LPRINT USING'\\ \\ itllit \\ \\ itllit.itllit 111111.11111 111#1111.1111 llilit.it #111111.1111 11111.111 1/ \n#I#I#II\";NOM$(1);NOMB(I);NOPR$(N0RE);RG(I);R.D(I);MMAX;VRD;MRD;FMAX;ABS(L(I)/FMAX\"U3) \n21\noo LPRINT TAB(48);USING\"itllil% 111111% itiiii%';VT/VT'.D'IOO;MMAX/MRD\"100;ABS(FMAX/FMAD\"IOO) \n2110 NOPf(l)•NORE \n2120 HPREC•ZZH(NORE) \n2130 IF CODE•2 THEN 2170",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 660,
+    "line_start": 23400,
+    "line_end": 23432,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

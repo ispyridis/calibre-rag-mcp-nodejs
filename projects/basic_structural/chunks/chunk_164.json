@@ -1,0 +1,17 @@
+{
+  "id": "chunk_164",
+  "text": "Section d'acier: As= Tysl h = 30,36 cm\n2\n, \nsoit 7 HA25 \nd = z + 0 = z + T I (2 bob) = 1,032 + 1,32/ (2 X 0,5 X 13,33) = 1,13 m \nd'ou h = d + 0,05 = 1,18 m. \nContrainte maximwn dans les bielles : \nobc =Max [Fp\n1\n/ \n(a b sin\n2 \ne\n1\n) ; \nFp\n2\n/ \n(a b sin\n2 \ne\n2\n)] \n=Max (1,278/ (0,5 X 0,5 X 0,6517; 1,722/ (0,5 X 0,5 X 0,6297] \n=Max [7,84; 10,94] = 10,94 MPa < 0,8 x 25/1,5 = 13,33 MPa OK \n0\nbp = ~Max [oz:~\n1\n2e ; \n0\n2:;\n2\n2e ] \n1 I 2 2 \n= 1,273 Max [1,278 I (0,36 X 0,6517); 1,722 I (0,36 X 0,6297] \n= 9,67 MPa \n< 0,8 x 25 I 1,5 = 13,33 MPa OK \nCisaillement: t,. = Fprnax I (B d) = 1,722 I (0,9 X 1,13) \n= 1,69 \n< 0,20 x 25/1,5 = 3,33 MPa OK \n9.4. Semelles sur trois pieux \nCe type de semelle n'est a utiliser que lorsqu'on ne peut trouver de solution avec une \nsemelle sur deux pieux. \nEn general, ce type de semelle possede un plan de symetrie contenant le centre du poteau \net un pieu, les deux autres pieux ayant meme diametre (Fig.22). \nFig. 22-Semelle sur 3 pieux-Geometrle \n422 \nPour une semelle equilaterale, on a : \nD, = D2 = D3 \ne=e\n1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 164,
+    "line_start": 5410,
+    "line_end": 5460,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_427",
+  "text": "5= ACI-318,Enlre Axes, avec Ecrelage Va/4 \n6= BS-8110, Entre Axes, avec Ecrelage Va/4 \n7a DIN-1045 , Entre Axes, avec Ecrelag~ Va/~ Axes avec Ecrelage Va/4 \n8= EUROCODE 2,Enlre Axes au Droit de ! Appu1 ou Entre , \n10= BPEL,Dal les de Plancher Precontra1nl \n11= BAEL Planchers-Dal les \n12= Construction Helal I ique <Portee entre Axes) \n=? 11 \n565 \n\nPLADA \nNom du Po~tique~? T~avee inte~mediai~e \nNomb~e d ' Appuis en Continuite \n<N>2>:=? 4 \nPoteaux de Nemes Ca~acte~istiques \n<Oui=l \n, No\nn=O>=?  0 \nAppui de Rive Gauche: \nBp \n<m>=? 5 .25 \nAppui de Rive Gauche: Hp <m>=? 0.2 \nAppui \nde Rive Gauche: \nKn \n=? 0 .5 \nAppui de Rive Gauche: Ks =? 0 .5 \nAppui \nde Rive D~oite \n:Bp <m>=? 0 . 5 \nAppui \nde Rive D~oi te :Hp \n(m)•? \n0 . 3 \nAppui \nde Rive D~oi te :Kn =? 0 .5 \nAppui \nde Rive D~oi te \n: Ks •? 0 .5 \nAppuis Cent~aux \n:Bp \n<m) \n•? 0 . 5 \nAppuis Cent~aux \n:Hp \n(m) \n=? 0.5 \nAppuis Cent~aux \n:Kn =? 0 .5 \nAppuis Cent~aux \n:Ks =? 0.5 \nr \nFile Edit Control \nPLRDR \nHauteur d 'Etage Nord <Entre \nHauteur d 'Etage Sud <Ent~e \nEpaisseu~ Dolle (m)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 427,
+    "line_start": 14978,
+    "line_end": 15034,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

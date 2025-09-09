@@ -1,0 +1,17 @@
+{
+  "id": "chunk_485",
+  "text": "e + my cos\n2 \ne + mxy sine cos e. \n11.1. Exemple 1 : dalle carn~e \nPour Ia largeur de ligne d'appui (Fig.89-a) egale a a, on obtient les charges a appliquer sur \nIa portee a : deux charges triangulaires de valeur maximum p a. \na \na \na \na) \nb) \nFlg.~9-Daile ca\"ee \nMoment pour la largeur a : M = 0,5 p a x (0,5 a) x (a I 6) = p a\n3 \nI 24 \n(resultante des charges appliquees sur Ia demi-travee multipliee par la distance entre I' appui \net son centre de gravite) soit par unite de largeur, un moment moyen : m = p a\n2 \n1 24. \nCette valeur est identique \na celle trouvee par la methode des !ignes de rupture (voir en \n6.4-2 ci-dessus) et peu differente de Ia methode elastique : p a\n2 \nI 21 pour v = o. \nOn remarquera que le moment donne par Ia methode des lignes de rupture est un moment \nmoyen, \ncar Ia section d'acier par unite de largeur est supposee Ia meme sur toute Ia largeur, \n596 \nalors que Ia methode elastique donne un mdment maximum a mi-portee, bien qu'inferieur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 485,
+    "line_start": 17131,
+    "line_end": 17159,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

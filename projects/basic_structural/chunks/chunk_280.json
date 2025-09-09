@@ -1,0 +1,17 @@
+{
+  "id": "chunk_280",
+  "text": "non-soulevement des angles. \n2. A partir \nde la solution de NAVIER, PIGEAUD a etabli des abaques qui permettent, pour \nun rapport donne des cotes de Ia dalle et un rapport donne des dimensions de la zone rec-\ntangulaire chargee qui a le meme centre que la dalle, de calculer le moment a mi-travee dans \nchacune des deux directions. \nPour des charges rectangulaires partielles non centrees, Ia calcul est un peu plus Iaborieux, \ncar sommes \net differences de rectangles centres. \nPour \nune charge repartie uniforme, les Regles BAEL donnent en annexe E:3 un tableau \nperrnettant \nde calculer les moments maximum a mi-travee dans les deux directions. \nPour des charges reparties sur des rectangles non concentriques -en particulier des charges \nconcentrees-on pourra utiliser le programme« NAVIER ». \n477 \n\nTableau 1 \nv \n0 (*) \nv  -0,20 (*) \nLX \nLy \nM\" \nMy \n~\" = L! \n~ = M \n~\" \n~y \np X \ny X \n0,40 \n0,110 \n0,112 0,293 \n0,45 \n0,102 \n0,50 \n0,095 \n0,105 0,333 \n0,55 \n0,088 \n0,098 0,373 \n0,092 \n0,420 \n0,60 \n0,081 \n0,305 \n(*\") \n0,086 \n0,65 \n0,074 \n0,476",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 280,
+    "line_start": 8978,
+    "line_end": 9029,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

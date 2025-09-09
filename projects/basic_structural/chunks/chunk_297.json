@@ -1,0 +1,17 @@
+{
+  "id": "chunk_297",
+  "text": "appartenant \na un maillage de rectangles, un calcul bi-dimensionnel fastidieux de rectangles \ncharges et decharges (chargements en damier). \nEn effet, Ia securite a Ia rupture de Ia dalle est assuree par une redistribution des \nmoments entre moments sur appuis et moments \nen travees. La marge de 0,25 M\n0 \nper-\nmet de reduire \nIa fissuration qui serait due a une insuffisance d'acier sur appui ou en \ntravee par rapport a Ia solution obtenue par un calcul exact (programme aux elements \nfinis par exemple). \n4.5. Methodes A.C.I. \nLes regles americaines ACI-318-89 (American Concrete Institute, Committee 318, annee \n1989) proposent: \n-Ia methode forfaitaire enveloppe, \n-Ia methode de calcul des dalles rectangulaires portant dans une ou deux directions en \ntenant compte de Ia raideur des poutres d'appuis (methode directe). \nMais on utilise egalement : \n-Ia methode du portique equivalent, \n-Ia methode des bandes. \n4.5.1. Dalles portant dans une direction \n(one-way \nslabs)-Methode simplifiee",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 297,
+    "line_start": 9864,
+    "line_end": 9887,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

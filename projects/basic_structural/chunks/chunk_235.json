@@ -1,0 +1,17 @@
+{
+  "id": "chunk_235",
+  "text": "7890 ASUPX(KN)•ASUPX:ASUPY(KN)• ATST\" A / 2:AHOR(KN)•AHOR \n7900RETURN \n7910 \nREM 3 et 4 Pieux---· \n7920 LPRINT USING\"\\ \\\";NOM$(KN);:LPR1NT USING\"## illl.ilil 1111.11# ##.#II\" ;!P;A;H;Dl(KN.1); \n7930 LPRINT USING\"##.## ###.II# \";E1;ASUPX\"F4: \n7940 LPRINT USING\"###.II# ##.## #.####.#II #II.##\" ;AHOR\"F4;ATST\"F4;TAU;SIGPOT;SIGP1EU(l); \n7950 \nLPRlNT USING\"###% ###deg. ##.II##\";PCBC;ANGBIE\"180/Pl;PM(l) \n7960 LPRINT USING\" #.## 11#.1111 ##.##\";B;D1(KN.2);E2; \n7970 \nLPRINT USING\" #IIU# ###.II# #It#% #II.## #1111% ###.II##\" \n;AINFX\"F4;ACERC'F4:TAUP;SIGP!EU(2);PCBP;PM(2) \n7980 LPRINT \nTAB(20);:LPRINT USING\"##.##\";Dl(KN,3); \n7990 \nIF NP• 3 TIIEN LPRINT USING\" ##.IIII\":E3; ELSE LPR!NT\" •. \n8000 IF TAUTO(KN)>.Ol THEN LPRINT USING' ###%\";TAUTO(KN); \n8010 LPRINT \nTAB(67);:LPRINT USING\"##.## ##.ii##\";SIGP1EU(3);PM(3) \n8020 \nIF NP•4 THEN LPR!NT TAB(20);:LPR1NT USING\"##.#II\";Dl(KN.4);:LPR1NT TAB(67);:LPRINT \nUSING\"\nIIU# #U##\";SIGPIEU(4);PM(4) \n8030",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 235,
+    "line_start": 7661,
+    "line_end": 7685,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

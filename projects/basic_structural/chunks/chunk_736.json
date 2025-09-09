@@ -1,0 +1,17 @@
+{
+  "id": "chunk_736",
+  "text": "m \n3,150 \nHauteur utile d \nm \n0,080 \nMoment isostatique ELS M • 12,45 x 3,152/8 \nkNm/m \n15,442 \n13 • M I (b cP) \nMPa \n2,413 \n<30K \nMoment isostatique ELU Mu • 18,31 x 3,152/8 \nkNm/m \n22,707 \nMoment reduit ~ \n0,250 \n<0,370K \nBras de levier z \nmm \n68,26 \nAcier dalle Aso pour moment isostatique \ncm2 \n7,65 \nAciers en continuite interieur a : \ncm\n2 \n7,65 \nCaracteristiques \nunites \nbet on \nacier \ndalle seule \npoutre seule \nlargeur efficace b\n9\n, • \nl/ 4 \nmm \n2 215,0 \nHauteurs h\n0 \net h \nmm \n100,0 \n350,0 \nAires Ac et Aa \ncm\n2 \n2 215,00 \n142,80 \nMoments d'inertie lc et Ia \ncm\n4 \n18 458,33 \n33 090,00 \nltv \ncm\n3 \n3 691,67 \n1 890,86 \nPoids propres Y2 et g\n1 \nkN/m \n8,5750 \n1,0996 \nModules d'Young Ec et Ea \nMPa \n30500 \n210 000 \n9.8.2. Phase de construction \nSans etai, Ia poutrelle doit pouvoir supporter son poids propre, le poids de Ia dalle et Ia \ncharge de chantier de 1 kN par metre de largeur, soit 1,5 kN concentree, a rni-portee. \nPoids propre de Ia poutrelle: g\n1 \n= 142,8 cm\n2 \nX 0,785 kglm x 9,81 1 1000 = 1,0996 kNim \nPoids \ndu beton pour 3,50 m de largeur: g\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 736,
+    "line_start": 25764,
+    "line_end": 25844,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

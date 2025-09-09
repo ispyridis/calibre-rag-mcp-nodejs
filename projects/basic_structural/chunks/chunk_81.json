@@ -1,0 +1,17 @@
+{
+  "id": "chunk_81",
+  "text": "0.910 O.Q78 -O.Q78 OK \n0.520 0.087 -0.087 OK \n0.180 0.070 -  0.070 OK \nLe dessin de Ia courbe d'interaction n'apparait qu'avec les sorties 3 et 4. Le tableau de \nresultats ci-dessus n'apparait qu'avec Ia sortie 1. \nListing de « FLEXCOMP » \n10 REM Programme de Calcul de Flexion Composee d'une Section Queloonque \n20 REM Conlorme au BAEL 91 et BPEL 91 \n30 REM en Beton Preoontraint -Verification de Section avec Cables Injectes \n40 REM \"FLEXCOMP\" -Henry THON!ER -Decernbre 1992 \n50 ON ERROR GOTO 70 \n60GOT080 \n70 PRINT USING' Erreurlllllt Ugne ltltltlt\";ERR;ERL:STOP \n80 CAll TEXTFONT(4):CAU. TEXTSIZE(9) Taille des Lettres sur Ecran (Macintosh) \n90 Pl•3.14159311 \n100 HS•IS \n110 EQU•5 \n120CADM-.5 \n!30!PCT• 6 \n140N8•6 \n150 N9•22 \n160 Hl-1 \n170 E9•200000! \n386 \n'Coefficient d'Equivalence AcierjBeton \n' Coeff. Equivalence en Surterujion BP \n' En ELS et Pieu : CADM -0 ,3 fc cdg 1 0 ,6 fc maxi-0.5 \n' Nornbre de Courbes pour les Abaques \n' Nornbre (Pair) de Pas pour Sirnpoon (20)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 81,
+    "line_start": 2666,
+    "line_end": 2694,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

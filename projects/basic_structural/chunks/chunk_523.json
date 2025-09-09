@@ -1,0 +1,17 @@
+{
+  "id": "chunk_523",
+  "text": "table 3.13 \nPortee \nx largeur totale ~ 30 m.: ; q ~ 1,25 g ; q ~ 5 kNim.: \n1 et 2 \nUn \nseul cas de charge a etudier avec tous les panneaux \ncharges. Les moments sur appuis peuvent \netre diminues \nde \n20 %, ceux de travee augmentes en consequence \n2 \nSimplement appuyees ou encastrees \n2 \nPlanchers-dalles avec Lmax I Lmin ~ 2 \n1.4. Reglement americain (Dalles rectangulaires) \nFlexion dans \n1 ou 2 direc-\nDomaine \nd'application \ntions \n1 \n0,833 ~ L; I 4+\n1 \n~ 1.20 \nCharges uniformement reparties : q ~ 3 g \n2 \nMethode directe : art. 13.6 ; \nLmax I lmin ~ 2 ; q ~ 3 g ; \n0,833 ~ L; I 4+\n1 \n~ 1,20 ;  prise en compte de Ia raideur des \npoutres de rive \neventuelles \nMethode des portiques equivalents: art. 13.7 \n1.5. Programmes de calcul de poutres \net dalles sur ordinateur \nProgramme \nde dalles \nDomaine d'application \nou planchers \n«POCO» \nCalcul les sollicitations de poutres continues pour chaque cas de char-\nges \ntrapezo\"idales partielles, concentrees ou mobiles \n« \nBAEL»",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 523,
+    "line_start": 18182,
+    "line_end": 18227,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

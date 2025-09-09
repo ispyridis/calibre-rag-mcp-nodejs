@@ -1,0 +1,17 @@
+{
+  "id": "chunk_62",
+  "text": "870 PRINT USING'Ef1ort Horizontal en Tete-111111.111111 MN';VT \n880 PRINT US!NG'Moment en Tete -IIIIII.UII MNm';MT \n890 IF ENC• 2 mEN ENCA$• 'Encastre' ElSE ENCA$•'Articule' \n900 PRINT ENCA$;' en Tete' \n9 10 IF IPE<2 mEN 1020 \n920 LPRINT:LPRINT'OONNEES':LPRINT'-' \n930 IF IFM-0 THEN LPRINT USING'Diametre du Pieu ·1111.111111 m';H:GOTO 960 \n940 IF IFM•l THEN LPRINT US!NG'Largeur •1111.111111 met Epaisseur du Pieu •illl.llilll m ';B;H:GOTO 850 \n950 IF JFM- 2 THEN LPRINT USING'Largeur •1111.111111 met lnertie du Pieu •1111.11#11#11 m';B;X!N \n960 LPRINT US!NG'Longueur du Pieu-1111.111111 m';L \n970 LPRINT US!NG'Module d'Young du Beton •ltllllllllil MPa';EY \n980 LPRINT US!NG'Effort Horizontal en Tete-illlll.illlil MN';VT \n990 LPRINT US!NG'Moment en Tete -illlil.illlll MNm';MT \n1000 IF ENC- 2 mEN ENCA$•'Encastre' ELSE ENCA$•'Articule' \n1010 LPRINT ENCA$;' en Tete' \n1020 FORII•1 TONC \n1030 IF IPE<3 THEN PRINT USING'Couche Noilll, Epaisseur •ilil.illlll m. Module du So1•ililllilil.ll# MPa/",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 62,
+    "line_start": 1943,
+    "line_end": 1959,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

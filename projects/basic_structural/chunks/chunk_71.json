@@ -1,0 +1,17 @@
+{
+  "id": "chunk_71",
+  "text": "NX -Nombre de Points de Calcul \n3100 REM NC -Nombre de Couches de Terrain \n3110 REM HC(I) et KC(I) -Epaisseur (m) et Module du Sol (MPa/m) \n3120 DATA 0,.6,6,30000,1.0.032,0.018,20,1 \n3130DATA6,10 \n3140 DATA 0,0.6,6,30000,1,0 .026.0.009,20,1.6,10 \n3150 DATA 0,0.6,6,30000,1,0.038,0.021,20,1,6.10 \n380 \nPROGRAMME « FLEXCOMP » \nDonnees « FLEXCOMP » \n1 \n3 \n1 \n0 \n6.81 \n195 \n1 \n1 \n0.6 \n8 \n3 \n0.91 0.0401 \n0.52 0.0284 \n0.18 0.0477 \n0 \n8 16 \n' \ndonnees au clavier \n, \nresultats sur l'imprirnante seulernent \n' calcul \nen ELS \n, section \nen beton arrne \n'crb = 0.3 x 22.7 MPa \n'crs = 110~ = 195 (avecflj = 1,962 MPa) en fiss. prejudiciable \n' section circulaire \n'pieu \n1 \ndiametre (rn) \n, enrobage (ern) \na ]'axe des aciers \n' sortie de Ia courbe d'interaction \n'effort normal (MN) et moment (MNrn) cas 1 \n1 \neffort normal (MN) et moment (MNrn) cas 2 \n1 \neffort normal (MN) et moment (MNrn) cas 3 \n1 \nfin de description des sollicitations \n' pieu \narrne de 8 HA 16 \nMode d\n1\nernploi de « FLEXCOMP » -Programme de flexion composee de section \nquelconque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 71,
+    "line_start": 2224,
+    "line_end": 2279,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

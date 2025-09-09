@@ -1,0 +1,17 @@
+{
+  "id": "chunk_337",
+  "text": "r.,e travail des forces exterieures T A est calcule dans le tableau suivant : \nNombre A ire \nPlaque \nde \ndela .' Charge \nno \nplaques plaque \n1--\n1 \n2 \nb/2-A. p \n1--\" \n2 \n4 \nA.a/4 \np \nr--\n3 \n2 \nA.a/2 \np \n~A == p o a  (3 b -2 A. ) I 6 \n.__. \nLe travail des forces interieures T R est calcule dans le tableau suivant : \nr-Fissure \nNombre Acier \nLongueur \nno \n1 \n4 \nAx \na/2 \n1 \n4 \nAy \n')... \n2 \n1 \nAx \n0 \n2 \n1 \nAy \nb -2 ')... \nTR=2mo{a/A.+2flb/a) \nL' egalite T A = T R donne Ia valeur du moment m : \npa\n2 \n3bA.-2A.\n2 \nm--\n-12 a2 + 2A.J.!b \nMoment \nm \nJlm \n-\nJlm \nFleche \nau cdg \no/2 \no/3 \no/3 \nAngle \no/A. \n2 o/ a \n-\n4o/ a \nLa recherche du cas Ie plus defavorable correspond a dm I aA. = o, ce qui mene a une \nequation du 2e degre en A.: A.\n2 \n+ (a\n2\n/ \nJ.! b) A.-3 a\n2 \nI (4 J.!) = 0 dont Ia racine vaut: \nA= 2:b[ Jl+ \n3\n~:' -I] \net Ia valeur du moment m : \nm = ~:[ 1 + \n3\n2\n::, ( 1-Jl + \n3\n~:' )] \n6.4. 7. Exemple 7. Daile appuyee sur 4 cotes \nSoit une dalle de 8 m x 5,60 m soumise a une charge de 10 kN/m\n2\n.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 337,
+    "line_start": 11815,
+    "line_end": 11904,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

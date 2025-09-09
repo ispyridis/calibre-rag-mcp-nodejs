@@ -1,0 +1,17 @@
+{
+  "id": "chunk_450",
+  "text": "fc\n28 \n= 25 MPa, resistance minimum des betons de dalle prefabriquee et de beton coule en \nplace, \nlas = 0,06 fczs + 0,6 = 2,1 MPa \nMg =moment dfi aux charges permanentes = (S x m + 1 kNim\n2 \nx  1,2 m) x L\n2 \n18 \n= (0,14092 m\n2 \nx 23,5 kNim\n3 \n+ 1,2) 7,5\n2 \nI 8  = 31,7 kNm = 0,0317 MNm \n(Le CPT-Planchers autorise de prende une masse volumique de Ia dalle de 2400 kg/m\\ soit \n23,5 kNim\n3\n) \nMq =moment dfi aux charges d'exploitation = q L\n2 \nI 8 = 4  kN/m\n2 \nX 1,2 m  x 7,5\n2 \nf 8 \n= 33,75 kNm = 0,03375 MNm \nso it \n1 \n0,6/czs-(Mg + Mq) I (II v) \npo~0,8 1/S+e\n0\n/(lfv) \n0,6 X 25-(0,0317 + 0,03375) /0,006698 \n= \n0,8 ( 1/0,14092 -0,0685/0,006698) \nP\n0\n~-2,09MN \n1 fr\n28\n+ (Mg+Mq)/ (1/v') \npo~0,8 1/S-e\n0\n/(lfv') \n-2,1 + (0,0317 + 0,03375) 1 (0,006698) \n= \n0,8 ( 1/0,14092 + 0,0685/0,006698) \nP\n0 \n~ 0,554 MN \nLe CPT-Planchers-Dalles alveolees donne une valeur forfaitaire de la force de precontJ;ainte \nmaximum et minimum (Art.1 05 . 15) \nP, = 1,02 P\n0\n-0,9 LlP \nPz = 0,98 P\n0\n-1,1 LlP \nSi l'on suppose 20% de pertes, ~p = 0,2 P\n0 \nd'ou \nP, = (1,02 P\n0\n-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 450,
+    "line_start": 15872,
+    "line_end": 15938,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

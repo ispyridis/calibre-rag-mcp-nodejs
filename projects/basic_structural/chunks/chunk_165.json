@@ -1,0 +1,17 @@
+{
+  "id": "chunk_165",
+  "text": "422 \nPour une semelle equilaterale, on a : \nD, = D2 = D3 \ne=e\n1 \n=~~3D \ne\n3 \n= e .J3 I 2 \nA = B = e + (D + 0,30). J3 I 3 \nc = C\n1 \n= JD + 0,30) J3 I 3 \nc\n2 \n= e J3 I 2 + D + 0,30 \nc\n3 \n= e + 2 (D + 0,30) J3 I 3 \n9.4.1. Dimensionnement et efforts dans les bielles \nLa transmission de !'effort du poteau aux trois pieux s'effectue au moyen de trois  bielles, \npartant des points \nA\n1\n, \nA\n2 \net A\n3 \ndu_ potea_u , centre de gravite de trois aires proportionnelles \naux charges reprises par chaque \np1eu (Flg.23). \nk \n7 \nFig. 23 -Samelle sur 3 pieux-Methode des blelles \nNous supposons les pieux P\n1 \net P\n2 \nsymetriques par rapport au plan vertical passant par Ox. \nLe point A\n1 \na des coordonnees comprises entre: . \na I 4 et a 1 9 pour I' abscisse, on pourra reterur une valeur moyenne de 0,15 a. \nb I 4 et 5 b 1 18 pour l'ordonnee, ou pourra retenir une valeur moyenne de 0,26 b. \nLe point A\n2 \na une abscisse pouvant varier entre a I 4 et a I 3. \nRetenons \nIa valeur moyenne OA\n2 \n= 0,28 a. \n423",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 165,
+    "line_start": 5456,
+    "line_end": 5509,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

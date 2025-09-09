@@ -1,0 +1,17 @@
+{
+  "id": "chunk_283",
+  "text": "et en tout point au choix de coordonnees x et y. \nLa fleche est calculee en section brute (non fissuree et sans acier), avec le module d'Young \nmstantane. \n3.3. Exemple (Fig.12) \nDalle rectangulaire de 20 m par 5 m, avec une charge de 0,20 MN sur un rectangle de \n0,20 m x 0,20 m (soit 5 MN{m\n2\n) , \ndont le centre a  pour coordonnees: x = 3,10 m et \ny = 4,10 m. \nLe beton a une resistance caracteristique fc\n2\ns = 25 MPa et un coefficient de Poisson V = 0. \nOn \ntrouve un moment maximum, au milieu du rectangle charge : M = 0,03776 MNm/m. \nRemarque \n11 convient, pour des charges non centrees sur le milieu de Ia dalle, d'essayer differents \npoints \n(x,y) pour trouver le moment maximum (ou }'effort tranchant maximum), et eviler \nainsi un calcul systematique en maillage ce qui serait trop long. \nI 3.oo I o.2o \n.. .. ... \nFig. 12 -Daile rectangulalre avec une charge concentree \n3.3.1. Mode d'emploi \nLigne 1 \nh \nh = epaisseur de la dalle (m) \n479 \n\nLigne 2 \nLigne 3 \nLigne 4 \nLigne \n5 \nLigne 6 \nLigne 7 \nLigne \n8 \nLigne 9 \nLignelO",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 283,
+    "line_start": 9124,
+    "line_end": 9163,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

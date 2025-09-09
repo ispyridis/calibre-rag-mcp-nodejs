@@ -1,0 +1,17 @@
+{
+  "id": "chunk_74",
+  "text": "Ligne. \n(si Forme=1) \n14° Ligne. \n(si Forme= \nI) \n15° Ligne. \n(si Forme=2) \n16° Ligne. \n(si Forme=3) \n17° Ligne. \n(si Forme=3) \n(nt lignes) \n382 \nELU \n= 1 pour un calcul en ELS, \n= 2 pour un calcul en ELU. \nBAP \n= 0 pour un calcul en beton anne, \n= 1 pour un calcul en beton precontraint. \n<Jb \n= contrainte admissible (MPa) du beton en flexion simple, \n= \n0,6 fc\n2\ns en general. \n<Js \n= contrainte admissible (MPa) de J'acier (suivant le type de fissuration). \nfc28 \n= resistance caracteristique (MPa) du beton. \nfe \n= limite elastique (MPa) de l'acier de beton anne. \nfpeg,fprg \nfpeg = limite elastique garantie (MPa) de J'acier de precontrainte, \nfprg = resistance garantie (MPa) de J'acier de precontrainte. \nKl \n= classe de verification en beton precontraint en ELS = 1 , 2 ou 3. \nForme \n= 1 pour une section circulaire (pieu par exemple), \n= \n2 pour une section rectangulaire, \n= 3 pour une section composee de \ntrapezes superposes. \nPieu \n= 0 si I' element etudie n'est pas un pieu, \n=  1 pour",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 74,
+    "line_start": 2345,
+    "line_end": 2389,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

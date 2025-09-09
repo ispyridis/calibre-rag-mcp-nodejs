@@ -1,0 +1,17 @@
+{
+  "id": "chunk_269",
+  "text": "integrable ; elle \nse ramene a une equation differentielle du quatrieme ordre avec une seule \nvariable. \n2.1.2. Dans le domaine_post-elastique \nL'experience montre que, des I' apparition d'une rotule au point le plus sollicite, Ia fissure se \npropage en ligne droite jusqu'a atteindre une intersection de !ignes d'appui. \nCette methode suppose done que Ia  plaque \nse « casse » en plusieurs panneaux de forme \n.polygonale qui restent plans (ou quasi plans, \ncar on peut les considerer comme des plaques \nappuyees sur leur pourtour). La ligne \nde rupture (ou fissure) est le siege d'un moment resis-\ntant constant qui est fonction de Ia quantile d'acier traversant Ia fissure. \n2.2. Dalles rectangulaires portant \ndans nne seule direction(« dite dalles sur deux appuis >>) \nUne dalle rectangulaire est definie par son epaisseur h, sa longueur L, sa largeur b. \nUne dalle est dite « sur deux appuis » Jorsque le moment de flexion dans une direction est",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 269,
+    "line_start": 8679,
+    "line_end": 8695,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

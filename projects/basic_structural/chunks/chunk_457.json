@@ -1,0 +1,17 @@
+{
+  "id": "chunk_457",
+  "text": "1 pour du \nbeton ajoute aux trapezes de Ia ligne 3 \nd =distance de l'origine des ordonnees, prise a Ia partie superieure du \npremier trapeze decrit en ligne 3, \n-a Ia base superieure du trapeze decrit ou \n-  au centre du cerc1e ou demi-cercle \nr = rayon (m) du cercle ou derni-cercle \na, b, h = dimensions (m) du trapeze dans les memes conditions que pour Ia \nligne 3 \nRetour \nen ligne 1 \n9.5.2. Exemple -Donnees \n' Titre \nDaile \nalveolee de 200 mm \n19 \n1.196 1.196 0.2 \n'Nombre de trapezes et de vides (ou aciers) \n'  a, b, h du trapeze \n4 \n6-1 0 .1 0.0725 \n'6 cercles vides de 0145 mm, centres a  100 mm \ndu haut \n1 2 \n-1 0 0.034 0.025 O.Ql \n1 2 -1 0.01 0.025 0.025 0 .033 \n1 2 -1 0.043 0.025 0.032 0.013 \n1 2 -1 0.056 0.032 0.032 0.012 \n1 2 -1 0.068 0.032 0.018 0.013 \n12-1 0.081 0.018 0.018 0.091 \n1 2-1 0.172 0.018 0 0.014 \n1 2 -1 0.186 0 0.01 0.014 \n' trapeze vide \n'dito \n'dito \n'dito \n' dito \n'dito \n'dito \n'dito \n9.5.3. Donnees sur ecran \n:0 \nCttrttMec \nSouhailez-Uous Enlrer les Donnees 1 =au Clavier, 2-en DATA :=? 1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 457,
+    "line_start": 16173,
+    "line_end": 16216,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

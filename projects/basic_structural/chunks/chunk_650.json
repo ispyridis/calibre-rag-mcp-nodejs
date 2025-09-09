@@ -1,0 +1,17 @@
+{
+  "id": "chunk_650",
+  "text": "P1 \nca!cuiS suivant 1es CM 66 \n·te E!astique de rAcier • 235 MPa \nLlJll1 . \n------I 228.1197.1%1 . \n1 eontr. Maximum I \n43\n_\n7 \nI \n28\n_6% 1 (sur 100% de Ia Hauteur du Profile) \nI Cisai· Maximum I \n1\n; \n282 I 70.9% I \nI \nfleche Maximum \n[)()NNEES et cHARGES (Le poids propre est pris automatiquement) \nNom \nP3 \nP2 \nP1 \nProfile \nLong. \nm \nIPE160 2 .800 \nIPE400 9.600 \nJPE400 8.400 \nAire lnertie I/V Pds Pr. \ncm2 cm4 cm3 kN/ m \n20.1 869.0 108.6 0.155 \n84.5 \n23130.0 1156.5 0.651 \n84.5 \n23130.0 1156.5 0.651 \nNombre de Poutres -21 \nPoids Total d'Acier -42.42 kN (• 4324.3 kg) \n6.4.6. Listing« PLANCM » \n10 REM Calcul de Planchers Metalllques-\"PLANCM\" · \n20 \nREM H. THONIER-Janvier 1993 \n30 \nON ERROR GOTO 50 \n40GOT060 \n50 PRINT USING\"Erreurilt Ligneil#ii*II\";ERR;ERL:STOP \n60CLS \n70 E• 210000 ·Young \n80 FU•200 • Fleche AdmisSible (1/200 de Ia Portee) \nQ \np1 \n16.00 \n0.56 \n23.40 \n23.40 \n23.40 \n23.40 \n23.40 \n61.63 \n61.63 \n90 NK-2 · Nombre de Troncons de Calcul \n• Le cisaill· ement est Calcule sur 100% de Ia Hauteur (CM66) \n100 COFHT•1 . (0 65 CM66)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 650,
+    "line_start": 23059,
+    "line_end": 23121,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

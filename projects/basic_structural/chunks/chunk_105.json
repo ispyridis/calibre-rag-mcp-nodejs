@@ -1,0 +1,17 @@
+{
+  "id": "chunk_105",
+  "text": "5060 E2-Jl'AD3+ADI \n5070 IF E2>D8 THEN EI=(E2-D5)/V1K+D5 \n5080 GOSUB 7390 'Beton+ Aciers Tendus \n5090 NEXT Jl \n5100 RETURN \n5110 REM Pivot 3 --\n5120 AD3•(AD2-ADI)/N9 \n5130 FORJl•NOTON9 \n5140 E2•ADI+JI'AD3 \n5150 EI•(D5-E2)' AT6/(HT-AT6)+D5 \n5160 GOSUB 7390 'Beton+ Aciers Comprirnes \n5170 NEXT Jl \n5180RETURN \n5190 \nREM Pivot 3' --\n5200 AD3•(AD2-ADI)/N9 \n5210 FOR JI• N9-NO TO 0 STEP -1 \n5220 El•ADI+Jl'AD3 \n5230 E2-CD5-El)\" AT7 /(HT-AT7)+D5 \n5240 GOSUB 7390 'Beton+ Aciers Comprirnes \n5250 NEXT Jl \n5260RETURN \n5270 \nREM Pivot 2' --\n5280 AD3·(AD2-ADI)/N9 \n5290 FOR JI•N9-NO TO 0 STEP -I \n5300 EI•JI'AD3+AD1 \n5310 IF EI>D9 THEN E2•(EI-D5)/V2K+D5 \n5320 GOSUB 7390 'Beton+ Acier Tendus \n395 \n\n5330 NEXT J1 \n5340RETURN \n5350 REM Pivot l'B -  -\n5360 AD3• (AD2-AD1)/N9 \n5370 FOR J1-N9-NO TO 0 STEP -1 \n5380 E2• AD1+J1\"AD3 \n5390 \nGOSUB 7390 ' Beton  + Acier Tendus \n5400 NEXT J1 \n5410 REI1JRN \n5420 REM Pivot  l'A --\n5430 AD3-(AD2-AD1)/N9 \n5440 FOR Jl•N9-NO TO 0 STEP -1 \n5450 E2•ADl+J l \"AD3 \n5460 GOSUB 7390 ' Beton + Acier Tendus \n5470 NEXT Jl",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 105,
+    "line_start": 3371,
+    "line_end": 3417,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

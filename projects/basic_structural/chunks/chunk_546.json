@@ -1,0 +1,17 @@
+{
+  "id": "chunk_546",
+  "text": "EP = E + 100 -f. -0,9 pour crP > 1 298 MPa \np epg \navec: \n/peg= limite elastique garantie de l'acier = 1 658 MPa (voir tableau en debut d'exemple) \n'Yp = 1,15 \nEP =module d'Young de l'acier = 200 000 MPa \nLa contrainte finale \nde l'acier vaut (voir tableau en d.ebut d' exemple) 1 260 < 1 298 MPa, \ndone Ep = <Jp I EP = 6,30 %o \n630 \n3.4.2. Decompression du beton (Fig.lO) \nEn partant du diagramme de Ia combinaison 8, correspondant au cas des charges permanen-\ntes, \non trouve une contrainte crbc = 4,86 MPa au niveau du centre de gravite des aciers de \nprecontrainte. \n2,01 \n100 \n140 \n-s. 36,7 \n8,\n28 \nFig. 10-Diagramme des contraintes sous charges permanentes \nOn trouve llcr'p = 5 crbc = 5 X 4,86 = 24,3 MPa (BPEL, art. 6.3.3) \npuis \ncr'P = crP + llcr'P = 1260 + 24,3 = 1284,3 < 1290 done e'p = cr'P I EP = 6,42 %o \n3.4.3. Allongement d l'ELU \nOn calcule le moment ultime du aux charges permanentes (travee isostatique de portee L) \net variables (en continuite de deux travees deportees. L):",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 546,
+    "line_start": 19437,
+    "line_end": 19464,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

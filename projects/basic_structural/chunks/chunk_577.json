@@ -1,0 +1,17 @@
+{
+  "id": "chunk_577",
+  "text": "910 XK2•(111-19211/PIA511\"XEB\"U1)/ 311 \n920 RETURN \n930 Y •(EXP(211\"X) -1)/ (EXP(211\"X)-1) \n940RETURN \n950 DATA 1.5,0 .65,0.3.0 .15 \n955 DATA 0 .8.0.3,0 .08,0.08 \n960 DATA 0.4,0.8 \n970DATAO.O \n4.4. Calcul d 'un plancher nervure \na poutrelles prefabriquees en beton arme \n4.4.1. Donnees \nCharge d'exploitation q = 5 kN/m\n2 \n(boutiques et annexes), \nFissuration \npeu prejudiciable (interieur de biitiment), \nacier \nfe = 500 MPa, \nbeton.fc\n28 \n= 25 MPa pour le beton coule sur place, soit abu = 0,85 .fc\n28\n/1,5 = 14,17 MPa \net 30 MPa pour les predalles, soit abu = 0,85 x 30/1,5 = 17 MPa, \nportee des nervures 7,44 m entre nus d'appuis. \n4.4.2. Dimensionnement (Fig.17 et 18) \n3 cadres obligatoires A \nchaque extrAmite, las \nautres sont des cadres \nde montage \nAcier de chapeau \n~ \nderive ~ \nreprise de \ncoulage \n250 \n1-+-1 \n7.440 \nAciers de montage \n300 \n7.440 \nll \nFig. 17 -Plancher nervure -Vue en elevation des nervures \n648 \nmin2cm \nmin. 6cm \n,..., \nBetonCSP \nAciers inferieurs \nChapeaux \n80 \nPredalle prefabriquee \n540 \n1.500",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 577,
+    "line_start": 20445,
+    "line_end": 20498,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

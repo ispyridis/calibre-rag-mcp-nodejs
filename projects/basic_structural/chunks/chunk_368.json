@@ -1,0 +1,17 @@
+{
+  "id": "chunk_368",
+  "text": "8 = 0,14 met r min = 0,05 x 361 (4 x 0,14) = 3,21 m » 1 m \n2. Le calcul d'une poutre continue soumise a des charges reparties uniformes partielles \np\n8 \net Po est plus complique que pour une charge uniforme p sur toute Ia travee. Pour c ~ A• \non peut utiliser le programme« POCO)) ou, pour des travees deportees egales le table a, \n5 du chapitre 2. C'est pourquoi, on admet de prendre une charge repartie unifo~e sur to~u \nIa travee de portee L : e \n-88P \np = ----rF \ndirigee vers Ie haut, done negative, avec d = h -2 d' et d' = 0,03 m pour des mono-torons \nLes differences obtenues par rapport au calcul avec trois charges reparties par travee ~t \nfaible et peut se justifier par une redistribution des moments (voir (58]). \nOn est ramene ainsi a des cas de charge plus commodes a calculer. \nD 'autre p~rt, l_'effort axial se traduit par une contrainte constante sur la section: cr = p 1 s. \nEn tout pomt Sltue a Ia cote y par rapport a l'axe de Ia da11e situe ami-hauteur, Ia contrainte \nvaut:",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 368,
+    "line_start": 12898,
+    "line_end": 12914,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_723",
+  "text": "determines en fonction du moment au-delit de Mpl,a : Msd -Mpl,a. Cette difference \nsera \nit comparer it Ia difference de moment resistant : \nmoment \nresistant plancher mixte -moment resistant poutre seule = Mpi,Rd -Mpl,a \nLe coefficient k est done donne par : \nN Fsd \nk=-=-= \nN, FRd \n706 \nMsd-Mpl,a \nMpl, Rd -Mpl, a \nGouJons \ndue tiles \n'COnditions \ndiametre d de 16 a 20 mm, hauteur totale > 4 d \naire aile inferieure I aire aile superieure s 3 \n~ments \nLcr ~ longueur entre point de moment nul et appui ou point de moment \nmaximum . . \nbl · d ) \nM    -moment resistant \nde Ia section (vo1r calcul dans ta eaux c1-essus \nMAd • moment flechissant maximum en valeur absolue sur Ia longueur \nSdmax \ncritique Lcr \nN \nFsd \nMsd-Mpl,a \nk----= M \n-\nN, -FRd Mpl, Rd-pi, a \n~fforts \nFAd = Min (0,85 beff h\n0 \nfck I 'fc ; Aa fy I Yal S~ Msdmax ~ g \n~f 1 s1 M < \nFAd ~ (As1 +As yJc 'Is ~max ) \np = resistance cl'un goujon (suivant tableau Cl-deSSUS \nd;l1e epaisseur ho, largeur efficace beff• resist. caract. baton -fck• 'lc -1 ,5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 723,
+    "line_start": 25347,
+    "line_end": 25386,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

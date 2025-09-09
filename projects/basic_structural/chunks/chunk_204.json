@@ -1,0 +1,17 @@
+{
+  "id": "chunk_204",
+  "text": "940 PRINIEcartements des Pieux,  Hauteur de Ia Semelle H • Position du Poteau ':PRINr (0 pour chaque \nValeur lnconnue)' \n950 INPUT\"Nbre. a. b. Dl • D2. El • E2. H. d1';CL$ \n960 GOSUB 1300 ·Format l.J.bre \n970 NPI(KN)•U(O):PA(KN)•U(I):PB(KN)=U(2):D1(KN.1)•U(3):D1(KN.2)•U(4) \n980 E1(KN)•U(5):E2(KN)•U(6):H(KN)•U(7):D1C(KN)· U(8) \n990 GOSUB 8940 ' Lecture des Charges \n1000 GOSUB 4060 ' Semelle sur 3 Pieux \n1010 GOTO 830 \n1020 GOSUB 5410 ' Cage d'Armature en U \n1030 GOTO 1260 \n1040 KN•KN+1:NCH·1 \n1050 IF KN•1 THEN GOSUB 7 450 ' Titre de Semelle sur 4 Pieux \nI 060 IF IECR• l THEN Ill 0 \n1070 \nREAD NOM$(KN) \n1080 IF NOM$(KN)•\"F\" THEN 1250 \n1090 IF NOM$(KN)•\"FIN\" THEN 1290 \nI 100 READ U(O). U(l), U(2), U(3). U(4). U(5). U(6). U(7). U(8), U(9), U(!O). U(ll): GOTO 1190 \n1110 PRINT:INPUT\"Nom de Ia Semelle•';NOM$(KN) \n1120 IF NOM$(KN)•'F\" THEN 1250 \n1130 IF NOM$(KN)•'FIN\" THEN 1290 \n1140 PRINIEcrire: Nombre. Dimensions du Poteau (m). Diametre des Pieux (m)'",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 204,
+    "line_start": 6736,
+    "line_end": 6758,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_403",
+  "text": "et \nL'y = le plus petit des 4 Ly\n1 \ndes panneaux adjacents au poteau \n8.2.2. Charges de calcul \nLa charge de calcul est supposee uniformement repar,tie sur le panneau charge. \n<?n peut a~ettre des charges localisees limitees au dixieme de Ia charge totale d'exploita-\ntion supportee par le panneau (charge repartie \n+charge localisee). \n550 \n8.2.3. Dete.;.,ination des portiques. Methode generale \nOn delimite les portiques par des bandes generales de (Jalles ~atta~hees a une file de poteaux \n(Fig. 66 par exemple des bandes \ngenerales portant dans Ia duectton Ox). \nPorte-a-faux eventuels \nFig. 66 -Delimitation des banaes generales \nLes portees des traverses sont prises ~ntre axes des poteaux, les longueurs de calcul des \npoteaux de dessus de plancher (ou de dessus de fondation) \na dessus d~ plancher. \nPour Ies planchers-champignons, des correctifs sont \na app?rter aux ratdeurs et facteu~ \n1\n: \ntransmission pour tenir compte de Ia presence des chaptteaux (art. E.4.1.2 des Reg \nBAEL). \n8.3. Methode simplifiee \n•",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 403,
+    "line_start": 14077,
+    "line_end": 14103,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

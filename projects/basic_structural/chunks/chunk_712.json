@@ -1,0 +1,17 @@
+{
+  "id": "chunk_712",
+  "text": "ont pour roles : \n-de recevoir de Ia part de Ia poutre metallique un effort de cisaillement qu'il transmettent \nau be ton par butee ; cet effort correspond a 1' effort de glissement, c' est-li-dire a Ia variation \nde compression du beton due a Ia flexion ; \n-  d'empecher un soulevement du beton; cet effort de soulevement est donne par l'EC4 \ncomme n'etant pas inferieur a 10% de sa resistance ultime au gHssement. \nRemarques \n1. Cet effort de soulevement de Ia dalle est du a un m9ment negatif provoque par un effort \nde glissement applique au niveau de Ia face inferieure de Ia dalle. \nPar exemple, pour une poutre deportee isostatique L, une charge de calcul p, le moment de \ncalcul est ega! a: M = p L\n2 \nI 8; soit z le  bras de levier de Ia poutre mixte, l'effort de \ncompression de Ia table vaut : F = M 1 z. Cet effort, etant applique en face inferieure de Ia \ntable d'epaisseur h\n0\n, \ninduit un moment de flexion negatif (soulevement de Ia partie centrale) \n702",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 712,
+    "line_start": 25092,
+    "line_end": 25110,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

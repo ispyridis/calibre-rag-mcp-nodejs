@@ -1,0 +1,17 @@
+{
+  "id": "chunk_145",
+  "text": "repartie (Fig.14). \nSoit une charge \nelementaire dP a l ' abscisse X a partir du centre du poteau. \n0 \nPdx d d \nna: dP = -tgO = tgO = --:::---\na \n1 \ne/ 2 + x 2 e/ 2 -x \nLes efforts elementaires dans les pieux, dFP\n1 \net dFP\n2 \nsont determines en fraction d~; dP au \nprorata des rapports \nll2fe et J.Ltfe respectivement : · \nll2 Pdx llt Pdx \ndFp\n1 \n= dP-= -(e/  2 -x) dF \n2 \n= dP-= -(e/ 2 +x) (2) \ne ea P e ea \n414 \nL'effort \nelementaire de traction dans 1e tirant inferieur est donne par: \ndT = dFP\n1\ncotg0\n1 \n= ::i ~ -x)(~ +x) = ::; (~\n2 \n-x\n2\n) \nEn integrant sur toute la largeur du poteau, on trouve : \na/2 ( 2 j p ( 2) \nT = J _!__ ~-x\n2 \ndx = _.!. 1-~ \nead 4 4d 3e\n2 \n- a\n/2 \nso it \nPe ( a\n2\n) \nT = 4d 1-3e2 \n(3) \nFig. 14-Samelle sur deux pleux. Methode des bielles suivant FREMY \nConsiderons maintenant que la bielle horizontale superieure a sa ligne moyenne a une dis-\ntance d de la face superieure de Ia semelle (Fig.15). Appelons z la distance entre cette bielle \nhorizontale et le tirant inferieur. \nOn a alors : z = d -o.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 145,
+    "line_start": 4727,
+    "line_end": 4781,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

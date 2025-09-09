@@ -1,0 +1,17 @@
+{
+  "id": "chunk_654",
+  "text": "570 INPUT'Nombre Maximum de Charges Concentrees par Poutre •\";NMC \n580 INPUT'Nombre Maximum de Charges Trapezoidales par Poutre •';NMT \n590 DIM PROF$(NP+ I ).NOM$(NP+ l),NPOU$(NP+ l,NMC+ 1).AQ(NP+ l .NMC+ I ) \n600 DIM QI(NP+1.NMT+I),Q2(NP+I,NMT+ I),AI (NP+ I,NMT+ I).A2(NP+ l ,NMT+ I) \n610 DIM NC(NP+ I),NT(NP+ I),L(NP+ I),Q(NP+ 1.NMC+ I),RG(NP+ I),RI)(NP+ I) \n620 DIM NOPF(NP+ I),NOMB(NP+ l),KPC(NP+ l.NMC+ I).ICPT(NP+ I.NMT+ 1) \n630 DIM RGI(NP+ l).RDI(NP+ I) \n640 TAUM•.65'SE \n650SIG•SE \n660 IF CODE-I THEN COP• 4/ 3 ' Coefficient Ponderateur du Poids Propre des Poutres \n6 \n70 IF CODE•2 THEN COP•1.35 \n680 RETIJRN \n690 REM-----------\n700 REM Lecture des Donnees des Poutres \n710 PRINT:PRINT'ATI'ENTJON: les Poutres Porteuses Doivent Eire Decrites•; \n720 PRINT' apres les Poutres Portees· \n730 \nFOR I• I TO NP \n740 IF IDON• 2 mEN READ NOM$(1),NOMB(I),PROF$(1),L(l),NC(I),NT(I):G0TO 770 \n750 PRINT:INPUT'Nom.Nbre.Profil (ou X.P.< ... ,> .... I...,H ... ) et Portee (m) •\";NOM$(1),NOMB(l),PROF$(1),L(l) \n760 INPUT",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 654,
+    "line_start": 23206,
+    "line_end": 23227,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

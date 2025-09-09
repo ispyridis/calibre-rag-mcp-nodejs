@@ -1,0 +1,17 @@
+{
+  "id": "chunk_801",
+  "text": "tege), panneaux de fibres fabriques \na sec salon prEN 622-5 (emploi \nexterieur humide ou \nprotege) \n(*) Ne peuvent Atre utilises en classe de service 2 \n1 0.4.2. Calcul des deformations en ELS \nLa combinaison de calcul des fleches est : \nk GkJ + Qk.\n1 \n+ (k '¥ \n1\n,; \nQk,;) avec i > 1 \nLa deformation finale unn est calculee en fonction de Ia deformee irlstantanee uinst et d'un \ncoefficient kderqui depend du temps de chargement et de I 'hurnidite (voir tableau ci-dessous) \n\"rm = uinst ( 1 + kdef) \n741 \n\nLe calcul de fleches doivent tenir compte des glissements des assemblages. \nLes fleches limites sont : \n-  I \nI 300° de Ia portee pour les fleches dues aux charges temporaires \n-  1 1200° de Ia portee pour les fleches finales. \nClasse de duree de charge \nClasse \nPerm a-Long \nMoyen \nValeurs de kdef \nde \nservice \nnente \nterme     terme \n1 \n0,80 0,50 0,25 \nBois massif(*) et lamella colle 2 0,80 0,50 0,25 \n3 2,00 1,50 0,75 \n1 \n0,80 0,50 0,25 \nContreplaque \n2 1,00 0,60 0,30 \n3 2,50 1,80 0,90",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 801,
+    "line_start": 28816,
+    "line_end": 28856,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

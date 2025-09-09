@@ -1,0 +1,17 @@
+{
+  "id": "chunk_839",
+  "text": "A---\ns   -ht6J2 \nEn plus des cadres et etriers correspon-\ndant a une charge placee en partie \nhaute \n-  Solution 2 : Cadres supplemental-\nres \nA, h1Pu'Ys \nS = hd/\n6 \navec d1 -2 (h2 + h-h1) + b2 \n4-Changement de section \nM = moment au droit du changement de \nsection \nz 1 = bras de levier a gauche \nz2 \n= bras de levier a droite \nLet = longueur de scellement droit \n5 -About de poutre avec talon \n-Verifier l'inclinaison de Ia bielle avec \no I z compris entre 0,5 et 2 \n(Sinon, ajouter bielle et tirant supple-\nmentaires) \nReaction d'appui \n-Au \nA defaut de plus de precision, prendre : \nz = 0,9 d \nLet -longueur de scellement droit \n6-Bielle d'appui trop sollicitee \nz-bras de levier(\"' 0,9 d) \nLet = longueur de scellement droit \nVtYs V2ys \nAs1 = -,-As2 = -,-\n8 8 \nAs3 • As2 \nV1, V2 tels que: \nV\n1 \n+ V\n2\n-Vu-effort tranchant a l'appui \nV\n1 \netV\n2\n~Vu/3 \nRef. \n[6] \np. 126 \n[16] \nArt. \n4.3.2.4. \n4 \n(6] \np.69 \nBAEL \n91 [4] \nArt. \nA.5.1.31 \n3 \net 314 \n759 \n\n760 \nIll .. \n41::::1 \n><41 \nCUD! \n41 ... \n... .!!! \nc::::~ \nwe \nIll \n41 \n•41 \nt: \n0 \n11. \nE \n0 \n(0 \nci \n·IU \nE \n0 \n(') \nci",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 839,
+    "line_start": 30218,
+    "line_end": 30304,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

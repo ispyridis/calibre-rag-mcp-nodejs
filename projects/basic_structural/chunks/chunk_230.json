@@ -1,0 +1,17 @@
+{
+  "id": "chunk_230",
+  "text": "REM Lecture du Titre General \n7040 IF IECR- 2 THEN READ TITRE$ ELSE \n7050 RETURN PRINT:INPUT'Titre de !'Etude •';TITRE$ \n7~0REM-----------------\n7070 REM Ecriture des Donnees Generales \n7080 LPRINT:LPRINT'\"'\"\"''\"\"'\"\"''''\"\"'\" \n7090 LPR1NT USING\" Beton:  fc28. lilt.## MPa \"·FC \n7100 LPRINT USING\" ft28 •  ##.## MPa \"-FT. \n7110 LPRINT USING\" sbu • !Iii.## MPa ,;·SB \n7120 LPRINT USING\" tau •  ## ## MP •• : \n7130 LPRINT USING\" . a ,TAUD1;:LPRINT' en Cisaillement' \ntau •  ##.## MPa \"·TAUD2--LPRINT' p · \n7140 \nLPRINT USING'' Acier: fe •  ###.# MPa :.·FE ·· en omoonnement (hors Aciers Interieurs)' \n7150 LPRINT USING\" su • il#il.il MPa \"·SU \n7160 LPRINT USING'' sels •  ### # MPa .. :SLS \n7170 LPRINT USING\" ld •  II## tt Phi ... W \n7180 LPRINT .............................. . • \n7190LPRINT \n7200RETURN \n7210 \nREM------------------\n7220 REM Titre d e Semelle sur 1 Pieu \n7230 LPRINT:LPRINT'SEMELLES SUR UN PIEU' \n7240 LPRINT'· ·----·· \n7250 LPRINT:LPRINT'Nor:.··~·;-~--~ \n7260 LPRINT' \n7270 LPRINT \n7280RETURN \nm \nm m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 230,
+    "line_start": 7544,
+    "line_end": 7574,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

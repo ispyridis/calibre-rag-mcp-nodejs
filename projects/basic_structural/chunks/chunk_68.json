@@ -1,0 +1,17 @@
+{
+  "id": "chunk_68",
+  "text": "FOR !1•1 TO 4 \n2350 IF !1 >2 THEN UD•2\"D ELSE UD·  l \n2360 \nW(ll)•O: Jl•l \n2370 IF!l• l THENGOSUB 1310 'Fleche \n2380 IF I 1• 2 THEN GOSUB 1380 ' Rotation \n2390 IF \n11• 3 THEN GOSUB 1450' Moment \n2400 IF 11•4 TIIEN GOSUB 1520' Effort Trcmchcmt \n2410 FOR J3·1 TO 4 \n2420 \nJ5• (1ND-1)\"4+J3 \n2430 \nW(Il)•W(I1)+I)(ll,J3)\"A(J5,MM+ I) \n2440 NEXT J3 \n2450 W(!l)•W(I1)\"UD '   \"LAJ\\(11-l) \n2460 NEXT!l \n2470 FOR I4• 0 TO 3:FL(I4,1X)•W(I4+ !):NEXT 14 \n2480 IF IPE<3 TI1EN PRINT USlNG\"il# !1#.!1!1# !!!!###.## ililililil.il## \nil##ilil. \nii#\";IX;X2; W( 1 )\" 1000; W(2)\"1 000; W(3)\"1 000; W( 4)\"1000;W( 1 )\"K1\"1000 \n2490 \nIF IPE>1 THEN LPRINT USING\"## ##.#!Ill !1!1##11.## ###llil.ililil \n~~ii~!X2;W(1)\"1000;W(2)\"1000;W(3)\"1000;W(4)\"1000;W(l)\"K1.1000 \n2510 REM--------------------·-------\n2520 INPUT\"Voulez-Vous les Dessins: oui•l, non• O •\";IDE \n2530 \nIF IDE•O THEN 2800 \n2540 \nCLS \n2550 LA•500:LB•290 'Largeur et Hauteur de J'Ecrcm \n2560 FOR I• O TO 3: U(I)•O:NEXT I \nilil#ilil.ilil \n!1#11!111.!1# \nililililil.ilil \n379 \n\n2570 FOR J•O TO 3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 68,
+    "line_start": 2128,
+    "line_end": 2165,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

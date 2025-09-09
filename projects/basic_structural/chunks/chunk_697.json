@@ -1,0 +1,17 @@
+{
+  "id": "chunk_697",
+  "text": "Pour que I' ensemble travaille de fayon monolithique, ii faut s'assurer que les efforts sont \nbien transmis entre Ia poutre et le beton de la daJle. C'est le role des connecteurs. \nLes conditions a verifier sont : \n• en phase de construction : \n- la \nresistance en ELU sous poids propre de Ia poutre, poids propre de Ia dalle et de la charge \nde chantier, en general sans etai, \n-  Ia fleche ELS sous charges permanentes, qui representera la fleche initiate, \n• \nen phase d'ex:ploitation, \n-  la \nresistance de flexion en ELU sous les charges permanentes et d'ex:ploitation, \n-  la \nresistance en ELU a I' effort tranchant, \n-  la \nresistance en ELUde Ia liaison acier-beton, \n-  les effets du retrait en ELS \n-Ia deformation en ELS sous charges permanentes et d'exploitation, et retrait dans certains \ncas. \n9.1. Phase de construction-Resistance ELU a Ia flexion \nLa poutre metallique supporte seule, avec (ou plutot sans) etais, son poids propre, celui de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 697,
+    "line_start": 24617,
+    "line_end": 24638,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_4",
+  "text": "position FOR I = 1 TO NumberOfSpan FOR K = 1 TO 21 IF MP(I, K) > MM(I) \nTHEN MM(I) = MP(I, K): SM(I) = Length(I) * (K - 1) / 20 \nNEXT K \nNEXT I \nREM *********************** Printout of data and results \nOPEN \"BEAMOUT.TXT\" FOR OUTPUT AS #1 \nPRINT #1, \"TITLE \" \nPRINT #1, \"PARTIAL FACTORS OF SAFETY\" \nPRINT #1, \"FACTOR OF SAFETY FOR DEAD LOAD =\"; GK \nPRINT #1, \"FACTOR OF SAFETY FOR DEAD LOAD =\"; GK \nPRINT #1, \"FACTOR OF SAFETY FOR IMPOSED LOAD=\"; QK \nPRINT #1, \nPRINT #1, : PRINT #1, \"STRUCTURE INFORMATION\" \nPRINT #1, \"---------------------\" \nPRINT #1, \"NO. OF SPANS \"; NumberOfSpan \nPRINT #1, \nPRINT #1, \" SPAN SPAN 2ND MOMENT\" \nPRINT #1, \" NO. LENGTH(m) OF AREA(mm^4)\" \nFOR I = 1 TO NumberOfSpan \nPRINT #1, USING \" ## ####.## ####.##\"; I; Length(I); MomentArea(I) \nNEXT I \nREM \nPRINT #1, : PRINT #1, : PRINT #1, \"LOADING INFORMATION\" \n\nPRINT #1, \"-------------------\" \nPRINT #1, \" SPAN LOAD START COVER DEAD \" \nPRINT #1, \" NO. WEIGHT(kN) DISTANCE(m) DISTANCE(m) OR IMPOSED\" \nFOR I = 1 TO NumberOfSpan",
+  "metadata": {
+    "book_id": 34887,
+    "title": "BASIC-STRUCTURAL-227171226-Casio-Fx-880p-Continuous-Beam-Analysis-Qbasic-Freebasic-Structural-Analysis-Civil-Engineering",
+    "authors": "user",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 11261,
+    "chunk_index": 4,
+    "line_start": 108,
+    "line_end": 135,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

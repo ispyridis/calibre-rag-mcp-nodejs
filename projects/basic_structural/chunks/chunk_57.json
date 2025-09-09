@@ -1,0 +1,17 @@
+{
+  "id": "chunk_57",
+  "text": "32.00 \n27.83 \n23.85 \n20.05 \n16.44 \n13.02 \n9.77 \n6.67 \n3 .72 \n0.89 \n-1.83 \n-4.47 \n-7.04 \n-9.57 \n-  12.06 \n-  16.99 \n-  19.45 \nGraphique de « PIEUHOR » \nPIEUHOR \nFleche maxi \n4 .546 mm \nRotation maxi \n1. 557 rd/ 1000 \nMoment maxi Eff.   Tranch. maxi \n? \nListing de« PIEUHOR » \nI 0 ON ERROR GOTO 30 ' Henry lliONIER -  Decembre 1992 -\n20GOTOSO \n30 PRINT USING\"Eneur No#lt# Ligneiiiiiiiiii';ERR;ERL:STOP \n40 CLS:DEFDBL A-H:DEFDBL L:DEFDBL N -Z \n40.3958 kNm 32. 0000 kN \n50 REM Progranune de caJcul de Pieu avec Effort Horizontal en Tete \n60 REM et Sol elastique en Plusieurs Couches : 'PIEUHOR' \n70 DIM U(!3),UMY(l3) \n80 CALL TEXTSIZE(9):CALL TEXTFONT(4) ' Propre au Mcintosh \n90IDIM•O \nIOOCLS \n110 PI•ATN(lit)'4# \n120 GOSUB 370 ·Lecture des Donnees \n130 FOR I•! TO MM:FOR J•1 TO MM+1:D(I.J)•Oit:NEXT J:NEXT I \n140 GOSUB 1090 ·Conditions en Pied et Tete \nISO IF NC• 11HEN 190 \n160 \nFOR INC-I TO NC-1 · Pour Chaque Interlace de Couche \n170 GOSUB 1590 ·Conditions de Compatibilite entre Couches \n180 NEXTINC",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 57,
+    "line_start": 1810,
+    "line_end": 1855,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

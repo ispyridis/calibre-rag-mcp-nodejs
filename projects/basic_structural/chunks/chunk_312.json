@@ -1,0 +1,17 @@
+{
+  "id": "chunk_312",
+  "text": "6 m -2 X 0,5 m = 5 m \nAu point d'inflexion, la reaction R vaut 14 X 0,50 m = 7 kN. \nLe moment negatif est \ndonne par : \nM  = -  R \nXI I 2 -p (0,5 xl? I 2 = -  7 X 0,5 -  14 X o,SZ I 2  = -5,25 kNm \nmoment positif M = \n14 x 1,02 I 2= 7 \nreaction= \n14 X 1,0 = 14 \nmoment negatif M =-14 x 1,0-0,5 x  14 x 1,0\n2 \n=-21 \nmoment positif M  = p (0,6 y\n1\n)\n2 \nI 2  = 0,5 x 14 x 0,54\n2 \n= 2,04 \nreaction= 14 x 0,54 = 7,56 \nmoment negatif M  = -  7,56 x \n0,36 -0,5 x  14 x 0,36\n2 \n= -  3,63 \nmoment positif M = \n0,5 x 14 x 1,08\n2 \n= 8,16 \nreaction= 14 X 1,08 = 15,12 \nmoment negatif M = -15,12 x \n0,72 -0,5 x 14 x 0,72\n2 \n= -14,52 \nmoment positif M  = \n14 x  1,35\n2\n12 = 12,76 \nreaction= \n14 X 1,35 = 18,90 \nmoment negatif M =-18,90 x 0,9-0,5 x 14 x 0,9\n2 \n= -  22,68 \nLes schemas des moments recapitulent ces valeurs \nsur les figures 25-c et 25-d. \nLes armatures \ns'en deduisent et les arrets de barres peuvent etre effectues en tenant compte \ndes differentes zones. \nRemarque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 312,
+    "line_start": 10672,
+    "line_end": 10720,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

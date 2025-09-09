@@ -1,0 +1,17 @@
+{
+  "id": "chunk_860",
+  "text": "bed floors), 635 \n-d'exploitation (live load or imposed load), \n114 \n-de neige (snow load), 116 \n-dynamiques sur planchers, 751 \n-en cours de travaux (during execution), 605 \n-  Iocalisees, 604 \n-\nmobiles, 604 \n-\npermanentes (dead load), 111 \n-de seisme (earthquake), 129 \n-triangulaires, 19 \n-  de vehicule, \n115 \n-de vent (wind), 118 \nCisaillement (shear stress) \n-d'une section rectangulaire, 23 \n-en flexion composee (with axial load and \nflexure), 26 \n- a Ia jonction aile-arne ou table-nervure \n(web-flange junction), 24 \nCode civil,  I \nCoefficient de Westergaard (coef. de ballast, \ncoefficient d ' \nelasticite du sol, module de reac-\ntion du sol), 305, 322 \nCombinaison d'action (load arrangement, load \ncases, combination \nof actions), 193 \nContrainte (stress) \n-dans une section, 4 \n- de calcul du sol, \n208 \nConnecteurs (connectors), 704 \nContreplaque (plywood), 740 \nDallages (slabs on grade) \n-calcul (design), 321 \n-en beton de fibre (fiber concrete), 339 \n-fondation (foundation), 329",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 860,
+    "line_start": 31906,
+    "line_end": 31945,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

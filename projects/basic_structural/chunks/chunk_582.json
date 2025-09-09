@@ -1,0 +1,17 @@
+{
+  "id": "chunk_582",
+  "text": "moment \na mi-travee Mut = M\n0 \n+ Mua 12 = 1,395 kNm{m \nUne regie de trois avec l'acier trouve precedemment (c.e qui va dans le  sens de Ia securite \ncar le moment est inferieur et le bras de levier plus grand) donne : \nAs= 0,61 X 1,39511,57 = 0,54 cm\n2\n1m < 0,85 OK. \nLe moment maximum est legerement superieur au moment a mi-travee, cependant, compte \ntenu \nde la section d'acier mise en place tres superieure, nous n'effectuerons pas le calcul. \n650 \nCisaillement P.n ELU \nOn doit verifier 1e non-glissement entre la predalle et le beton coule sur place. \nEffort tranchant ultime \nV u = 1,10 Pmax L I 2 avec une majoration de 10 % pour tenir compte \nde Ia continuite, soit : \nVu = 1,10 X 10,15 X 1,25 I 2 = 6,98 kN K \n'tu = v\" I (b d)= 348 kPa < 0,35 MPa (BAEL § A.5.3.3) 0 . \nOn n'aura pas a disposer d'armatures de couture entre Ia predalle et le beton coute sur place \na condition qu'il y ait des indentations en partie superieure des predalles. \nFlexion en ELS",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 582,
+    "line_start": 20649,
+    "line_end": 20671,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

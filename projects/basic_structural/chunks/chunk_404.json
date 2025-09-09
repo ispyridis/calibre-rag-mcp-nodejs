@@ -1,0 +1,17 @@
+{
+  "id": "chunk_404",
+  "text": ": \ntransmission pour tenir compte de Ia presence des chaptteaux (art. E.4.1.2 des Reg \nBAEL). \n8.3. Methode simplifiee \n• \nComme les chapiteaux sont d'un usage peu courant et qu'en biitiment les c~ar~es d'exp~oi­\ntation sont moderees, on pourra utiliser Ia methode simplifiee suivante qm dtspense d  un \ncalcul en portique fastidieux. \n8.3.1. Conditions d'application \n-Ia structure est contreventee par ailleurs (voiles, palees de contreventement, · · .), \n-iJ existe au moins deux travees dans chaque direction, \n551 \n\n-les charges d'exploitation ne depassent pas les deux-tiers des charges permanentes \n-  les dimensions des poteaux ne depassent pas le quart de \nIa portee adjacente Ia plus faibi \ndans Ia meme direction, e \n-  les rapports des \nportees de deux travees consecutives sont compris entre 0,5 et 2 \n-  les portees sont prises entre axes des poteaux. ' \n8.3.2. Methode de calcul \nChaque bande generale de Ia figure 66 est calculee comme une dalle continue (methodes \ndes trois moments, de Caquot",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 404,
+    "line_start": 14099,
+    "line_end": 14121,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_221",
+  "text": "5310 BO•H(KN)/6 \n5320 \nIF BO>LARG/6 THEN BO~LARG/6 \n5330 OMEGA•(!.ARG-BO)\"(H(KN)-BO) \n5340 PERI•2\"(LARG+H(KN)-2\"BO) \n5350 TAUTO•MOMT/2/0MEGA/BO \n5360 TAUV•\nEFFT/LARG/(H(KN)-ENRA) \n5370 UI\n•SQR(TAUTOA2+TAUVA2)/TAUDl\"IOO \n5380 \nIF UI>TAUTO(KN) THEN TAUTO(KN)•U1 \n5390 ATORS•GS\"MOMT/2/0MEGA/FE \n5400 RETURN \n5410 REM ............................................... . \n5420 REM Ecriture du Ferraillage en Gages en Forme de U \n5430 LPRINT:LPRIN1\"FERRAILLAGE\":LPRIN1\"---· \n5440 LPRINT:LPRINT'Nb A     B    H Diam. Aciers Cote A \n5450 LPRINT' m     m m max. mm m mm \n5460 LPRINT \nAciers Cote B\" \nmm \nm \nmm· \n~~~ ~o:p~~~~ ~~~X(IS!)-ASUPX(IS1)\"C3: ASUPY(ISI) • ASUPY(IS1)\"C2: AINFX(IS!) • AINFX(!Sl) \n• C3: AlNFY(ISI)-  AINFY(I$1) • C2 \n5490 LPRINT \"Samelle: \";NOM$(1Sl) \n5500 NSEM•NPI(IS1) \n5510 A• A(IS1):B•B(ISI):H- H(IS1):D- H-ENRA \n5520 \nNBIN -O:AS 1-AINFX(IS I ):A 1· A:B l•B:AXY•  I \n5530 \nGOSUB 6430 · Cole A pour Nbre de Banes \n5540 NBINA•NBARI :ACI•O:AXY-3 \n5550",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 221,
+    "line_start": 7303,
+    "line_end": 7337,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

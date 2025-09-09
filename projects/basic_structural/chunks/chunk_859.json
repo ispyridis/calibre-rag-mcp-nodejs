@@ -1,0 +1,17 @@
+{
+  "id": "chunk_859",
+  "text": "INDEX \nPages I a 350 : tome I \nPages 351 a 782 : tome 2 \nAbout de poutre, 759 \nAciers, 67 \nAction : voir Charges \nAPD \n= avant-projet detaille, I, 2 \nAPS = avant-projet sommaire, I, 2 \nAvis techniques du CSTB (planchers), \n607 \nBacs collaborants (voir dalles) \nBeton arme (reinforced concrete), resume, 66 \nBeton de fibre en dallage, voir dallage \nBielle (strut) \n-d'appui, 759 \nBlevot (methode des bielles suivant), 414 \nBois Iamelle \ncolle (glue ll'minated timber, glu-\nlam), 738 \nBulbes de pression (de contrainte), \n200 \nBureau de controle, 2 \ncables non adherents (unbonded tendons), 531, \n546 \nCaillebotis (grating), \n670 \nCaquot (methode de), 12 \nCaracteristiques des sols (soil characteristics), \n210 \nChangement de section (change of cross sec-\ntion), 759 \nCharges (load) \n- concentrees sur dalle (concentrated loads on \nslabs, 474 \n-  concentrees sur planchers nervures (on rib-\nbed floors), 635 \n-d'exploitation (live load or imposed load), \n114 \n-de neige (snow load), 116 \n-dynamiques sur planchers, 751",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 859,
+    "line_start": 31870,
+    "line_end": 31910,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

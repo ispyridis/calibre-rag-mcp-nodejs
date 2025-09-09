@@ -1,0 +1,17 @@
+{
+  "id": "chunk_492",
+  "text": "{24 = 0,125 p a\n2 \n599 \n\n11.5. Exemple 5 : dalle quelconque \nSoit par exemple une dalle dont Ia geometrie est donnee sur Ia figure 92-a. \nEtudions le panneau hachure. \nLa portee de calcul est de 2 x 4,65 m = 9,30 m. \nLe chargement de ce panneau polygonal est donne sur Ia figure 92-b. \nLe moment total, c'esHi-dire pour toute Ia largeur d'appui de 10,50 m est Ia somme des \nmoments \ndonnes par les 5 triangles ou rectangles (Fig.92-b) : \n10,20 \n3,80 \n\"-I \n4,60 \n9,30 \na) \nb) \nFig. 92 -Daile de forme quelconque \nM\n1 \n= 3,80 X 56,5 X (3,80 /2) = 407,93 kNm \nM\n2 \n= 0,5 (102-56,5) X 3,80 X (3,80 /3) = 109,50 kNm \nM\n3 \n= 0,5 (56,5 -  9,5) X (0,80) X (3,80 + 0,80 /3) = 76,45 kNm \nM\n4 \n= 9,5 X 0,80 X (3,80 + 0,80 /2) = 31,92 kNm \nM\n5 \n= 0,5 X 9,5 X 0,05 X (4,60 + 0,05/3) = 1,10 kNm \nM = M\n1 \n+ M\n2 \n+ M\n3 \n+ M\n4 \n+ M\n5 \n= 626,90 kNm \net le moment par unite de Iargeur pour des aciers perpendiculaires a l'appui de longueur \n10,20m: \nm = 626,90/10,2 = 61,46 kNm/m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 492,
+    "line_start": 17409,
+    "line_end": 17457,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_220",
+  "text": "!O u\n2\n•CBR(KN,l6)+WVB(KN.l6rH(KN):EFFT• PABR(KN.l6)/2 \n~\n20 \nIF U2>MOMT THEN MOMT•U2 \n503\no NEXT 16 \nO I.ARG•B(KN):MOMT•MOMT/2 \n504\n50 \nG()SUB \n5280 · Etude de Ia Torsion \n~ ATORS<KN. !)•A TORS \n70 \nATORS•ATORS(KN.O) \nSO O IF ATORS<KN.1)>ATORS THEN ATORS•ATORS(KN.1) \n5()8 IF NP•3 THEN 5150 \n~ ASUPX•ASUPX+ATORS\"(B-BO) \n51\n10 \nASUPY•ASUPY+ATORS\"(A-BO) \n51\n20 \nAJNFX•AINFX+ATORS\"(B-BO) \n;~\n30 \nAJNF'(•AINFY+ATORS\"(A-BO) \n51\n40 GOTO 5190 \n5150 \nASUPX•ASUPX+ATORS \n5160 \nASUPY•ASUPY+ATORS \n5170 \nAJNFX•AINFX+ATORS \n5180 \nAINFY· A!NFY+ATORS \n519\no AHOR•ATORS\"(H-BO) \n5200 \nI<ETURN GOTO 5230 \n5210 IF NP•3 THEN ROL•SQR(AINFX\"AINFY>/ D+2\"ACERC/ Ul/H: \n5220 \nROL• SQR(AINFX/B/D\"AINFY /A/D) \n523\n0 \nIF ROL>.015 THEN ROL•.015 \n5240 \nTAUD\n3\n•(.05+1.5\"ROLrD/H\"FC/GB \n5250 \nIF TAUD3<TAUD2 THEN TAUD3• TAUD2 \n5260 \nTAU·Pl/Ul/H:TAUP=TAU jTAUD3\"100:TAUl•TAU \n5270 \nRETURN \n5280 REM \n5290 REM Etude de Ia Torsion \n5300 IF U2<.001 THEN 5400 \n5310 BO•H(KN)/6 \n5320 \nIF BO>LARG/6 THEN BO~LARG/6 \n5330 OMEGA•(!.ARG-BO)\"(H(KN)-BO) \n5340 PERI•2\"(LARG+H(KN)-2\"BO)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 220,
+    "line_start": 7242,
+    "line_end": 7307,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

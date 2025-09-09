@@ -1,0 +1,17 @@
+{
+  "id": "chunk_107",
+  "text": "5760 D(ll)• D(I) \n5770 NEXT! \n5780 FOR 17•1 TO N6:DIT(17)•DIAC:NEXT 17 \n5790 D(N6)•PHIP-ENR \n5800RETURN \n5810REMt--------------------\n5820 REM Ecriture Tableau des Verifications \n5830 \nIF IMPR>2 THEN 5890 \n5840 \nPRINT:PRINT'VERIFICA TIONS\":PRINT'---\":PRINT \n5850 PRINT'No Sollicitations Agissantes Sollicitations Resistantes Verification\" \n5860 PRINT' N   M    N Mmax Mmin \" \n5870 PRINT\" (MN) (MNm) (MN) (MNm) (MNm)\" \n5880 PRINT \n5890 IF IMPR<2 THEN 5940 \n396 \n900 LPRINT:LPRINT\"VERIFICATIONS\":LPRINT\"---\":LPRINT . . • \n5 \n0 \nLPRlNT\"No Sollicitations Agissantes Sollicitations Resistantes Verification \n591 Mm Mmin\" \n5920 LPRINT\" N M N ax \n5930 LPRINT \n5940RETURN \n5950 \nREM---------.---\n960 REM Verification de Mu entre Mmin et Mmax \n;\n970 \nREM Recherche du Pivot pour Mmax \n5980 \nJCB• 1:KN2•-l:RN• O \n5990 J<l-\n1 \n6000 VER1F$•\"0K\" \n6010 IF BP>O THEN 6040 \n6020 \nIZ• 1:El•Dl:E2•D1:GOSUB 7390 \n6030 \nIF LN(JCM)<F1 THEN VERIF$• NVERIF$:RN•F1 :MSUP• O:MMIN• O:GOTO 6860 \n604\n0 IZ• 2:E1• 0:E2-Dl :GOSUB 7390",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 107,
+    "line_start": 3453,
+    "line_end": 3495,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

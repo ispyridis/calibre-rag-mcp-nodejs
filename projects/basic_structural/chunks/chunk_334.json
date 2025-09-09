@@ -1,0 +1,17 @@
+{
+  "id": "chunk_334",
+  "text": "1/b \n'A.IJ.mfb \n. \n() La figure.39 montre que l'on peut ecnre ms-mR avec ms moment resistant de l'acier par unite de largeur comp· \nlee perpendtculairement il eel acier (·As z os, As -section d'acler par metre de largeur). L'axe de rotation d6 Ia ligna \nde rupture est alors comptee perpendiculalrement ill'acier. \nsoit T R = 2 m at A I b + b 1 A) \n514 \nCalcul du travail des forces exterieures (T A) \nDeplacement du \nTravail exterieur pour \nElement Aire de chargement \ncentle de gravite \n• l)G (\"') \nune charge p \nII 'A.b/2 ~-l>/3•1/3 \np 'A.b/6 \nIll \n'A.b/2 \n1/3 \np 'A.b/6 \n1 .. rect. + (a-2 'A.) b \n1/2 \npb(a-2'A.)/2 \ntriangle \nil pour un deplacemenl maximum o • 1. \nSoit T A = p b (3 a -2 A ) I 6 \n'A.b \npb (3a-2A) \nTR = TA donne m = (b llil') \n12 -+-\nA b \n1/3 \np 'A.b/3 \nRecherche du mcptent maxim~ de rupture (c'est-a-dire Ia pos~tion de Ia premiere ligne \nde rupture qui apparaitra parmi !'infinite de !ignes de rupture possibles) \nm = f(p, A) \nam \ndA = \n0 \n2b\n2 \n[ \n9!la\n2 \n] \nA=-1+---1 \n3!la 4b\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 334,
+    "line_start": 11695,
+    "line_end": 11743,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

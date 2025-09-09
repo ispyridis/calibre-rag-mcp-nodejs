@@ -1,0 +1,17 @@
+{
+  "id": "chunk_245",
+  "text": "RETURN \n10180 IF A>AMIN-.01 TiiEN 10230 \n10190 \nPRINT USING'Longueur A Lue •11#.111111 m';A \n10200 PRINT U5!NG'Longueur A Minimum •llll.ll!rll m':AMIN \n10210 INPurNouvelle Valeur pour A (sinon -0) •';UI \n10220 IF U1>.02 TiiEN A•UI \n10230 IF NP• 3  TiiEN 10290 \n10240 \nIF B>BMIN-.01 TiiEN 10290 \n10250 PRINT \nU51NG'Longueur B Lue •1111.#11# m ';B \n10260 PRINT U51NG'Longueur B Minimum ~11#.111111 m';BMIN \n10270 INPurNouvelle Valeur pour B (sinon ·0) •';U1 \n10280 \nIF U1>.02 TiiEN B•UI \n10290 \nA•INT(A'l00+.9)/100 \n10300 B•INT(B'I00+.9)/100 \n10310 \nRETURN \n10320 REM-----------------\n10330 REM Verification des Contraintes des Bielles \n10340 PMAX•PMB{l) \n10350 \nFOR 11·2 TO NP \n10360 \nIF PMB{I1)>PMAX TiiEN PMAX•PMB{I1) \n10370 \nNEXT 11 \n10380 5BP•0:5BC•O:ANGBIE•I000:5BC1-0:U2- 0 \n10390 \nFOR 11•1 TO NP \n10400 \nIF ANGB!E>Tii{l1) TiiEN ANGBIE• Tii(ll) \n10410 TiiS•5lN(Tii(ll))\"2 \n10420 UI•PMB{ll)/5P{ll)/TiiS \n10430 \nIF U1>5BP TiiEN 5BP•U1 \n10440 U2•PMB{ll)/PA/PB+U2 \n10450 U1•PMB{Il)/PA/PB/TiiS \n10460 \nIF U1>5BC TiiEN 5BC•U1 \n10470",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 245,
+    "line_start": 7987,
+    "line_end": 8030,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

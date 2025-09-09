@@ -1,0 +1,17 @@
+{
+  "id": "chunk_324",
+  "text": "0 \n0 \n508 \nr \nr = rayon de Ia dalle circulaire (m) \nh \nh= \nepaisseur de Ia da1le circulaire (m) \nE \nE =module d'Young (MPa) \nv \nv  = coefficient de Poisson \nn \nn = nombre de troncons de calcul (~ 30) \nnt \nn, = nombre de charges trapezoidales (~ 10) \nLes lignes 8 a 11 sont a ecrire n\n1 \nfois \nrl \nr\n1 \n=rayon minimum (m) de Ia charge trapezoidale partielle \nr2 \nr\n2\n= rayon maximum (m) de Ia charge trapezoidale partielle \nP1 \np\n1 \n= charge (kN/m\n2\n) \nau droit du rayon minimum de Ia charge trapezoldale \nP2 \np\n2 \n= charge (kN/m\n2\n) \nau droit du rayon maximum de Ia charge trapezoidale \n5.2.2. Donnees \n'  articule sur le pourtour \n'  rayon \nde Ia plaque \n'epaisseur \n'Young \n'Poisson \n'  4 troncons de calcul \n'  2 charges \ntrapezoidales partielles \n'  rayon minimum \nde Ia 1° charge \n'  rayon maximum \nde Ia 1° charge \n' \n1° charge a gauche \n' \n1° charge a droite \n'  rayon minimum \nde Ia 2° charge \n'  rayon maximum \nde Ia 2° charge \n' \n2° charge a gauche \n' \n2° charge a droite \n'fin \n5.2.3. Donnees sur ecran \n30ALLCIRC",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 324,
+    "line_start": 11277,
+    "line_end": 11346,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

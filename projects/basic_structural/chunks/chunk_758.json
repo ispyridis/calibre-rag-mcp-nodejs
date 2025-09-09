@@ -1,0 +1,17 @@
+{
+  "id": "chunk_758",
+  "text": "en continuite Charges d'exploitation \nMq \nCalcul en flexion composee \nOn suppose que l'axe neutre est dans I'ame. Nous distinguerons deux cas: \n-  calcul avec Ia poutre seule sous moment positif avant durcissement du beton de Ia dalle \nou sous moment negatif, \n-  calcul \nen tenant compte de Ia dalle sous moment positif apres durcissement du beton de \nIa dalle (sous charges d'exploitation). \n721 \n\n• Moment resistant avec Ia poutre seule (Fig .50) \nfy/ya \n2fy/ya \nI \np \n• fy/ya \na) \nb) \nc) \nFig. 50 -Flexion composee sans dalle \n~ s~he:na de contraintes a) est equivalent a Ia somme des schemas b) etc). \n~'t:j ~ :f~ort de precon~r~te p ~~ega! a.l'aire hachuree multipllee par Ia contrainte de \n. . Y (2 /y I YJ d  ou Ia posttJOn de I axe neutre : y = Ya pI (\n2 \n/y t). \nM\nEn a~d2tttso~lant les effets des cas a) et b), le moment resistant de Ia section vaut. \nRd -Jy Ya + Y P 12 ' \nsi S designe le moment statique de 1 rt' d   1 · , \ngravite (valeur donnee dans le catalo~~: d':s ;o~~i~~~:::~q:~d~~~~ de son centre de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 758,
+    "line_start": 26545,
+    "line_end": 26575,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

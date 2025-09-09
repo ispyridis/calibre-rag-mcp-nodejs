@@ -1,0 +1,17 @@
+{
+  "id": "chunk_58",
+  "text": "ISO IF NC• 11HEN 190 \n160 \nFOR INC-I TO NC-1 · Pour Chaque Interlace de Couche \n170 GOSUB 1590 ·Conditions de Compatibilite entre Couches \n180 NEXTINC \n190 GOSUB 1800 ' Resolution du Systeme de MM Equations a MM Inconnues \n200 GOSUB 21 10 ' Ecriture Titre \n210 \nFOR JX- 0 TO NX \n220 X2•1X\"L/NX \n230 GOSUB 2220 ' Ecriture des Resultats \n240 NEXT!X \n250 GOSUB 2510 'Dessins \n260 IX•O:CLS \n270 PRINT:INPUT'Voulez-Vous les Resultats pour une Autre Cote: oui-1. non-0 •\";11 \n280 IF n-o tHEN 340 \n375 \n\n290 GOSUB 2110 ' Ecrlture Titre \n300 PRINT:!NPUT 'Cote (m)•';X2 \n310 IF X2•0 niEN 340 \n320 GOSUB 2220 ' Ecriture Resultats \n330GOTO 300 \n340 \nPRINT:!NPUT'Voulez-vous Ef1ectuer un Autre Colcul: oul• l . non• O • ';!DIM \n350 IF IDIM•1 niEN 100 \n360END \n370REM-------------------------------------------\n380 REM Lecture des Donnees \n390 PRINT'Voulez-Vous Entrer les Donnees:' \n400 INPUT' 1 -au Clavier,  2 -en DATA en Fin de Prog.amme •';LDA \n410 \nPRINT:PRINT'Voulez-Vous les Resultats :' \n420 PRINT\" 1 -  a  l'Ecran seulement.\"",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 58,
+    "line_start": 1851,
+    "line_end": 1884,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

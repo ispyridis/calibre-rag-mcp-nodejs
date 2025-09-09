@@ -1,0 +1,17 @@
+{
+  "id": "chunk_133",
+  "text": "12090 GOSUB 12320 ' Sep::xrateurs des Zones \n12100 PRINT US!NG\"M Max. -111111.111111 MNm\";YC; \n12110 \nIF SORTI<4 THEN GOTO 12160 \n12120 PRINT\" \nCourbes :\"; \n12130 FORI-  I TOIPCT \n12140 PRINT US!NG\" II.IIIt% \";PCEN(IrJOO; \n12150 \nNEXTI \n12160 PRINT \n12170 PRINT US!NG\"M Min. -ltltll.ltlllt MNm';YD \n12180 PRINT USING\"N Max. -111111.111111 MN';XB \n12190 PRINT US!NG\"N Min. - ltllll.ltltlt MN';XA \n12200 IF SORTI- 4 AND ICB<!PCT THEN 12220 \n12210 \nPRINT:INPUT'Suite ';UU:CIS \n12220 IF IMPR> I TIIEN LCOPY \n12225 RETURN \n12230 REM---------------\n12240 REM Nombre de Barrettes sur les Axes Ox et 0y \n12250 FOR 1-1 TO 10 \n12260 X1-X\"l011(-4+!) \n12270 \nIFX1>1 THEN 12290 \n12280 \nNEXT I \n12290 X3-X1 \n12300 X1-!NT(Xl) \n12310 RETURN \n12320 REM------------\n12330 REM Sep::xrateurs des Zones sur Courbes \n12340 FOR 1- 1 TO 7 \n12350 IF I-4 THEN 12420 \n12360 \nll-l\"N9 \n12370 XO-IH+MG \n12380 \nYO- JH+MG \n12390 XI-XO+JLX\"TN(ll,IPCT) \n12400 \nY1-YO-JLY\"1M(Il,IPC'l) \n12410 UNE(XO.Y0)-(X1,Y1) \n12420 \nNEXT! \n12430 RETURN \n12440 REM---------·--------",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 133,
+    "line_start": 4336,
+    "line_end": 4383,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

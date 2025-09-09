@@ -1,0 +1,17 @@
+{
+  "id": "chunk_353",
+  "text": "6eme Ligne: Description des Fissures: 3 Lignes de a valeurs \n1: Numero de Fissure, \n2 et 3: Deux Numeros des Points definissant Ia Fissure, \n4 et 5: Deux Numeros des Points definissant le 1er Axe, \n6 et 7 :  Deux Numeros des Points definissant le 2eme Axe, \na: Numero du Point de Deformee Haximale. \nI, II, 12, lA, IB, IC, 10, IG=? 1  2 6 2 3 2 1 6 \nI, 11, 12, lA, IB, IC, 10, 10=?2672358* \nI , I 1, 12, I A, I B, I C, I 0, I G=? 3 6 9 1  2 * \nValidez-Vous les Donnees: Oui=1 , Non=O? 1 \nVariations des Parametres:  3 Lignes de 3 Valeurs \nNumero du Parametre,Valeur Hini, Valeur H~i=? 1 a. 1  25 \nNumero du Parametre,Valeur Hini, Valeur Hax i=? 2 0 . 1 7.9 \nNumero du Parametre,Valeur Hini, Valeur Haxi=? 3 0 . 1 4.9 \nVal idez-Vous les Donnees: Oui= 1 \nNon=O? 1 \nQl \n527 \n\n4DRLLRUPT \nVoulez-Vous Modifier les Donnees : Oui=l, Non=O =? 0 \nMoment Maximum Aciers paralleles a Ox: m= 67.5666 kNm/m \nVoulez-vous Refaire un autre Passage pour plus de Precision,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 353,
+    "line_start": 12525,
+    "line_end": 12547,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

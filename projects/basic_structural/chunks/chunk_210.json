@@ -1,0 +1,17 @@
+{
+  "id": "chunk_210",
+  "text": "2350 IF B·O THEN B• BMIN \n2360 GOSUB 10180 'Verification de A et B \n2370 AlRE·A·B \n2380 IF NP-1 THEN 2430 \n2390 IF NP•2 THEN H•(D(1)+D(2)):UB(l)=PB:UB(2)~UB(I):D•H-ENRA \n2400 IF NP-3 THEN H• 2.15.(D(I)\"2+D(3))/ 3 : UB(l)•SQR(PA\"PB) : UB(2)•UB(l): UB(3)•PB:D- H-ENRA \n2410 \nIF NP-4 TiiEN H • 2•(D(l)+D(2)+D(3)+D(4))/4: UB(l)-SQR(PNPB): UB(2)-UB(I): UB(3)-UB(l): UB(4) \n-  UB(1): D-H·ENRA \n2420 PPRO•A!RE\"H.PSPEC \n2430RETURN \n2440REM \n2450 REM Volume et Coffrage \n2460 IF NP•3 THEN VOI..S(KN)•VOLS(KN)\"H:COFS(KN)=COFS(KN)\"H:GOTO 2480 \n2470 VOLS(KN)•NB·H:COFS(KN)•(A+Br2·H \n2480 PPRO•VOLS(KN)\"PSPEC \n2490 \nA(KN)•A \n2500 B(KN)• B \n2510 H(KN)•H \n2520 FOR 1•1 TO NP:D 1(KN,I)•D(I):NEXT I \n2530 \nEl(KN)•E1:E2(KN)•E2 \n2540 ANGBIE-1000 \n2550 FOR 1• 1 TO NP \n2560 \nIF Tii(I)<ANGBIE THEN ANGBIE•Tii(l) \n2570 NEXT! \n2580RETURN \n2590 REM----------\n2600 REM LAP(!) ET LAPmax \n2610 ON NP GOTO 2710,2620.2660.2670 \n2620 OA1-.5·PA·PMB(2)/ (PMB(1)+PMB(2)) \n2630 OA2• .5.PB.PMB( 1 )/(PMB( I)+ PMB(2)) \n2640 l.AP(l)•D1COA1 :l.AP(2)•E1-D1C-OA2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 210,
+    "line_start": 6900,
+    "line_end": 6934,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_602",
+  "text": "-p a /18 au heu : · \nP a\n2 \nI 24 par les lignes de rupture (voir chapitre 6) \np a~ I 27 par Ia m~thode ~e Navier pour un coefficient de Poisson nul (BAEL, annexe E3) \np a I 22,7.  par Ia meme methode avec un coefficient de Poisson egal a 0,2. \nOn \npourratt penser que cette difference est due au nombre de insuffisant poutr · \ncompte. es pnses en \n~ayons avec 3 poutres dans chaque direction (Fig.24). Par raison de symetrie on a tr · \nmconnues Ri. • ots \na/4 \n~ \na/4 \n2 \n3 \n2 \na \na/4 \n2 \na/4 \na/4 \na/4 \na/4 \na/4 \nw \nII: \nII: \n.. \n.. \n• \n.. \n.. \n.. \n.. \na \nFig.24-Trois nervures dans chaque direction \nSach.ant que.~~ fle~he a l'abscisse a sous une charge placee a l'abscisse X d'une poutre de \nportee \nLet d  mertte I est donnee par (voir chapitre 2, cas 3) : \nf = Q x (L -a) (x2 +a\n2 \n-2 a L) I (6 E I L) pour x < a et \nI = Q a (L-x) (a\n2 \n+r-2 x L) 1 (6 E I L) pour x >a \nLa.figu~e 24 bis donne I~ va_Ie~rs de k pour une tleche de Ia forme/=_ k LJ 1 (E 1). \nSmt PI-PIa charge apphquee a chaque nreud: p  = p a2 1 16 \nf \n~ \n::r:::::==---:a \nk=",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 602,
+    "line_start": 21162,
+    "line_end": 21213,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

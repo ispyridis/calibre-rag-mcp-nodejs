@@ -1,0 +1,17 @@
+{
+  "id": "chunk_470",
+  "text": "2110 IF IMPR<2 TIIEN 2160 \n2120 IF TYP•1 TIIEN LPRINT USING\"IIII Trapeze 1111 111111.11 1111.11111111 1111.11111111 1111.11111111 1111.11111111 \nIIII.IIIIIIIIIIII\";Il;NB;COEF;D1;A;B;C;(A+B)/2'C \n2130 IF TYP•2 TiiEN LPRINT US!NG\"IIII l/2cercsup 1111 111111.11 1111.11111111 1111.11111111 \nIIII.IIIIIIIIIIII\";II ;NB:COEF;D 1; R;PI'R/\\2/2 \n2140 IF TYP•3 TIIEN LPRINT USING\"IIII 1/2cercin1 1111 111111.11 1111.11111111 1111.11111111 \n1111 .IIIIIIIIIIII\";I I ;NB:COEF;D 1 ;R;PI'R/\\2/2 \n2150 IF TYP• 4 TIIEN LPRINT USING'IIII Cercle 1111 111111.11 1111.11111111 1111.11111111 \nIIII.IIIIIIIIIIII\";II;NB;COEF;D1;R;PI\"RI\\2 \n2160 NEXT 11 \n2170 RETURN \n2180 REM------------\n2190 REM Vldes sur le cdg des Cercles ou Dem!-Cercles \n2200 B4•2\"SQR(RA2-{V-DI)A2) \n2210 LAG•LAG+B4'UK \n2220 FOR J 1•0 TO NC \n2230 U3•R'JI/NC \n2240 IF TYP•2 OR TYP•4 TiiEN D2•DI-R+U3 \n2250 IFTYP•3TIIEND2•Dl+U3 \n2260 B4•2\"SQR(RA2-(D2-Dl)A2) \n2270 Z(J1)•B4'D2 \n2280 Y(Jl)•B4 \n2290 NEXT J1 \n2300 GOSUB 3040 ' Simpson \n2310 M• M+AR'UK",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 470,
+    "line_start": 16571,
+    "line_end": 16595,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

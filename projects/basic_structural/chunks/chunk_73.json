@@ -1,0 +1,17 @@
+{
+  "id": "chunk_73",
+  "text": "- une section rectangulaire, \n- une section quelconque \ncornposee de trapezes superposes (Te, I, H, ... ). \nLa verification, le calcul du tableau, le dessin de \nIa courbe d'interaction ou l'abaque d'inte-\nraction peuvent etre effectues en ELS ou en ELU en beton arrne (BAEL 91). \nLa verification peut \netre faite en beton precontraint en ELS ou ELU (BPEL 91). \n1° Ligne. \n2° Ligne. \nSaisie \n= 1 pour une saisie des donnees sur le clavier, \n= 2  pour une lecture des donnees en DATA en fin de programme. \nResul \n= 1 pour une ecriture des resultats sur l'ecran seulernent, \n= 2 pour une ecriture des resultats sur l'ecran et sur 1\n1\nirnprirnante, \n= 3 pour une ecriture des resultats sur l'irnprimante seulernent. \n381 \n\n3° Ligne. \n4° Ligne. \n5° Ligne. \n(si \nELU= 1) et \n(si BAP=O) \n6° Ligne. \n(si ELU= 1) et \n(si BAP=O) \n7° Ligne. \n(si \nELU=2)ou \n(si BAP=1) \n8° Ligne. \n(si ELU=2)ou \n(si BAP=1) \n9° Ligne \n(si BAP=1) \n10° Ligne \n(si BAP=1)et \n(siELU=1) \n11° \nLigne. \n12° Ligne. \n(si \nBAP=O) \n13° \nLigne. \n(si Forme=1) \n14° Ligne. \n(si Forme= \nI)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 73,
+    "line_start": 2297,
+    "line_end": 2349,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

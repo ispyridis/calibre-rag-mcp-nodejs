@@ -1,0 +1,17 @@
+{
+  "id": "chunk_392",
+  "text": "Materiaux \nL = portae de Ia dalle M = moment de calcul ELS -\nh = epaisseur de Ia dalle Mu .. moment de calcul ELU \ng = charge repartie permanente Mg -: d~ aux charges permanentes \nq =charge d'exploitation Mq • du aux charges d'exploitation \nAP = section d'acier de precontrainte Mfl .. \" dO a Ia precontrainte \nAs = section d'acier passif eventual M g -  \" dO aux ch. pseudo-\nP \n= effort de precontrainte .. Ap oP permanentes \n. \nBeton: f\n028 \n= 25 ou 30 MPa en general -\n. Acier passif \nHA: f\n9 \n= 500 MPa \n. Acier \nde pre~ntrainte en torons ~raisses gaines : \nT13 \n= 93 mm ; T13 S ·100 mm ; T15 = 139 mm2; T15 s =150 mm2 \nfP!JJ = 1860 MPa; p1000 = 2,5% (TBR) \n. Pertes \nde precontrainte flop (valeur approchee) : \nde ~.16 fprfJ. pou~ ltotal = 40 m a 0,26 fprg pour ltotal = 100 m \n. Precontratnte ftnale \n= (0,8 fprg -flop) Ap \n. Epaisseur dalle h : \nDimensions \ntravee isolee = Ll30; travee de rive .. Ll40; travee intermed ... Ll50 \n. Enrobage : 20 mm au nu ; 30 mm a l'axe du cable \nTrace \ndu cable \nCharges \nPre-\ncontrainte",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 392,
+    "line_start": 13678,
+    "line_end": 13713,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_568",
+  "text": "!160 IF 18•MM TIIEN 1220 \n1170 FOR M9•18+ I TO MM \n1180 FOR J9·MM+ 1 TO 18 STEP -1 \n1190 A(M9,J9)•A(M9,J9}-A(M9,18)'A(I8,J9) \n1200NEXT J9 \n1210 NEXTM9 \n1220 NEXT 18 \n!230 FOR 18-MM TO 1 STEP -1 \n12401FI8•MMTIIEN 1280 \n1250 \nFOR K8•18+ I  TO MM \n1260 A(I8,MM+ 1)•A(I8,MM+ 1}-A(I8,K8)'A(K8,MM+ 1) \n1270 NEXTK8 \n1280 NEXT 18 \n1290RETURN \n1300 REM-----------\n131 0 REM Ecriture des Resultats \n1320 GOSUB 1680 • Calcul des Reactions \n1330 PRINT:PRINT\"RESULTATS':PRINT\"--':PRINT \n1340 PRINT\"Reactions':PRINT\"--' \n1350 PRINT\"no Abscisse Reac.Vertic. Couple de Reaction· \n1360 PRINT\" m MN MNm':PRINT \n1370 FOR 1•1 TO NR \n1380 PRINT USING'ilil ilil.ililil ililil.ililililll ililililililil.llfililii';I;XR(I);RH(I);RO(l) \n1390NEXTI \n1400 PRINT \n1410 PRINT'Sollicitations et Deformations':PRINT\" \n1420 PR!NT\"no Abscisse E!fort Tr. (MN) Moments (MNm) Rotation Fleche' \n1430 PRINT\" m Gauche Droit Gauche Droit mrd mrn• \n1440PRINT \n1450 I•O:X•O:GOSUB 1600 \n1460 \nFOR 1•1 TO NR \n1470 X•XR(l) \n1480 GOSUB 1600 \n1490 \nNEXT! \n1500 FOR !•1 TO NC",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 568,
+    "line_start": 20115,
+    "line_end": 20152,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

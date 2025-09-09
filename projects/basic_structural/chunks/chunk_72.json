@@ -1,0 +1,17 @@
+{
+  "id": "chunk_72",
+  "text": "arrne de 8 HA 16 \nMode d\n1\nernploi de « FLEXCOMP » -Programme de flexion composee de section \nquelconque \nLe programme au choix : \n1 -\nveri fie une section donnee, pour des aciers donnes et des couples de sollicitations (M, N) \ndonnes, \n2 -irnprirne, sous forme de tableau, tous les couples (M, N) d'une section donnee, pour des \naciers \ndonnes, dans les cas de section entierernent cornprirnee, partiellernent tendue ou \nentierernent tendue, \n3-dessine Ia courbe d'interaction pour les memes donnees que ci-dessus et positionne les \ncouples de sollicitations (M, \nN) eventuellernent donnes, \n4  -dessine les courbes d'interaction d'une section donnee pour plusieurs pourcentages \nd'acier ainsi que les couples \nde sollicitations (M, N) eventuels. \nLes sections peuvent \netre : \n- un cercle (pieu par exernple), \n- une section rectangulaire, \n- une section quelconque \ncornposee de trapezes superposes (Te, I, H, ... ). \nLa verification, le calcul du tableau, le dessin de \nIa courbe d'interaction ou l'abaque d'inte-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 72,
+    "line_start": 2275,
+    "line_end": 2301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

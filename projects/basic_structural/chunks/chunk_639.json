@@ -1,0 +1,17 @@
+{
+  "id": "chunk_639",
+  "text": "pondere: 4 I 3 x 0,651 = 0,868 kNim. 1000-0,651 kNim \nLe moment y co · ·ds \nIa con . ~pns pot propre M  = 251,5 + 0,868 X 9,62 I 8  = 261 5 kNm \nLa fl' trhamte est egale a cr = M I (lfv) = 0,2615 I 1156,5 X 106 = 226 1 MPa < 235 MPa OK \nec e  calculee avec Ies h ,  , ' \n5 charges concentrees. c  arges non ponderees vaut : f = 396 p• a3 I (24 E I) pour les \n674 \n/\"\" [396 X 23,40 X 1,6\n3\n124 + 5 ~ 0,651 X 9,6\n4\n1 384] I (210 000 X 23 130) X 10\n8 \n.. \n3\n2,56 + 1,48 = 34,04 mm sott \n1 1 282° de Ia portee OK \n{forts tranchants a l'appui (reactions d'appuis) : \n~on pondere Q' = 2,5 P + pp L 12 = 2,5 x 23,40 + 0,651 x 9,612 = 61,62 kN \npondere Q = 2,5 x 34,93 + 0,868 x 4,8 = 91,49 kN. \n6.3.3. Poutres principales \nLeS poutres principales ret;oivent 2 poutres secondaires (fig.32). \ni \nj \n21 \n2,800 \n2,800 \n2,800 \nr \n.. \n.... \n.. \n8,400 \nFlg.32-Charges sur poutre prlnclpale \nHors poids propre des poutres principales, on trouve: \nM \n= Q a= 91,49 x 2,8 = 256,17 KNm \nd'ou lfv ~ M 1 cr = 256,17 x 10\n3\n1235 = 1 090,1 cm\n3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 639,
+    "line_start": 22699,
+    "line_end": 22739,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_711",
+  "text": "A\n0 \n= section totale du profile \nb \n= largeur hors tout \ntf= epaisseur de !'aile (flange) \ntw = epaisseur de )'arne (web) \nr = rayon du conge de raccordement \nToutes \nces valeurs peuvent etre lues dans le catalogue des produits [10]. \n9.5. Resistance de Ia connexion poutre-dalle \nLe fonctionnement de fayon rnonolithique d 'un tel planchet n'est possible que si Ia con-\nnexion entre Ia poutre metallique \net le beton se fait sans glissement. C'est pourquoi, on est \noblige de disposer des elements de liaison appeles connecteurs, du type goujons Nelson, \nconnecteurs Robinson, equerres, plats, crochets, etc. (Fig.42). \nCes connecteurs \nont pour roles : \n-de recevoir de Ia part de Ia poutre metallique un effort de cisaillement qu'il transmettent \nau be ton par butee ; cet effort correspond a 1' effort de glissement, c' est-li-dire a Ia variation \nde compression du beton due a Ia flexion ; \n-  d'empecher un soulevement du beton; cet effort de soulevement est donne par l'EC4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 711,
+    "line_start": 25075,
+    "line_end": 25096,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

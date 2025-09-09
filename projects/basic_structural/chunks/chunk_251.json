@@ -1,0 +1,17 @@
+{
+  "id": "chunk_251",
+  "text": "10.2. Longrines de redressement \nLorsque des moments sont apportes par le  poteau sur Ia semelle superficielle ou en tete de \npieu et que ces \ndernil!res ne peuvent les reprendre, il peut etre necessaire de reprendre ces \nmoments ou une fraction de ces moments \npar une poutre au prorata de sa rigidite par rapport \na celle de Ia fondation. \nLa rigidite de la Iongrine valant I 1 (3L) pour une longrine articulee a son autre extremite \nou I I (4L) si elle y est encastree. . \nVoir un exemple dans le chapitre 4 « Fondations superficielles >> article 6. Ces longrmes \nsont particulierement recommandees pour les semelles \nsur un pieu avec ou sans moment, \ncompte tenu de \nIa· tolerance sur l'excentricite par rapport a !'axe theorique. \n10.3. Longrines porteuses \nLes longrines decrites precedemment sont supposees etre non-porteuses, c'est-a-dire non-\nflexibles. Pour cela, il  peut etre necessaire de disposer d'un espace vide entre le dallage et \nIa longrine pour eviter d'appliquer des charges a cette derniere.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 251,
+    "line_start": 8170,
+    "line_end": 8187,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

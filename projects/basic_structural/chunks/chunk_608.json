@@ -1,0 +1,17 @@
+{
+  "id": "chunk_608",
+  "text": ". fl' hi ts d' lancher-caisson a partir \nEn conclusion, ne jama1s calculer les moments ec ssan un P \ndes methodes de calcul des dalles pleines. \n5.4. Programme « POUCROI » \n5.4.1. Mode d'emploi \nProgramme de calcul de poutres croisees sur une maille rectangulaire sans prise en compte \nde Ia resistance a Ia torsion. \nl\n0\nLigne Nx,N\n1\n,Type \nN = nombre de poutres paralleles a Oy \nNx = nombre de poutres paralleles a Ox . \norYpe = 1 pour des poutres regulierement distribuees, = 0 dans le cas contraJre \n659 \n\nzo Ligne \n3° Ligne \n(si Type= 1) \n4° Ligne \n(si \nType= 0) \nE, L..,,L\n1 \nE =module d'Young du materiau (MPa) \nL.., = portee (m) suivant Ox . \nL,. = portee (m) suivant Oy \nIx,Iy,p \nI.., = moment d'inertie (m\n4\n) \ndes poutres paralleles a Oy \nI,. = moment d'inertie (m\n4\n) \ndes poutres paralleles a Ox \np = charge repartie unifonne (kN/m2) \ni,j, e, I \nde Ia poutre i a Ia poutre j : \ne: ecartemen~.entr~ Ia p~utre et Ia.precedente (ou l'appui) \nI  -moment d  mertte \n(m ) de flexiOn de Ia poutre, en commen~ant par Ies",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 608,
+    "line_start": 21495,
+    "line_end": 21537,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

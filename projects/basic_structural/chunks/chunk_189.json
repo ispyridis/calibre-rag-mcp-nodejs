@@ -1,0 +1,17 @@
+{
+  "id": "chunk_189",
+  "text": ", a, b, D\n1\n, \nD\n2\n, \nE\n1\n, \nA, B, H, d\n1 \npour sem. sur 2  pieux \nN\n11\n, a, b, Dl> D\n2\n, \nEl> El, H, d\n1 \npour sem. sur 3 pieux \nN\n11\n, a, b, D\" D\n2\n, \nD\n3\n, \nD\n4\n, \nE\n1 \nEz, H pour sem. sur 4 pieux \nN\n11 \n= nombre de semelles identiques \na = cote (m) du poteau suivant Ox \nb = cote (m) du poteau suivant Oy \n0\n1\n, \n0\n2\n, \n0\n3\n, \n0\n4 \n= diametres (m) du ou des pieux, = 0 si calcules par le programme \nE\n1\n, \nHz= entre axes (m) des pieux, = 0 si calcule par le programme \nA = longueur (m) de Ia semelle suivant Ox, = 0 si calculee par le programme \nB = Iargeur (m) de Ia semelle suivant Oy, = 0 si calculee par le programme \nH = hauteur (m) de Ia semelle, = 0 si calculee par le programme \n435 \n\nLigne 6 \nLigne \n7 \nRemarque \nd\n1 \n= distance suivant !'axe Ox \n,  entre le centre du pieu (ou des pieux) situe a \n= 0 si calculee par le programme en playant le \ngravite des aires des pieux \ngauche et le centre du poteau, \ncentre \ndu poteau au centre de \nN ,., M,.,., M,., (H,.,., H,.,) \nNu = effort (MN) vertical ELU \nChargesELU",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 189,
+    "line_start": 6228,
+    "line_end": 6303,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

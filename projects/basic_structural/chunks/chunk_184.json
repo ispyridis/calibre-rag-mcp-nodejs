@@ -1,0 +1,17 @@
+{
+  "id": "chunk_184",
+  "text": "9. 7.1. Semelle sur deux pieux \nEn supposant que les pieux puissent resister a un moment exerce en tete, un moment My en \npied de poteau se traduit par un moment de torsion dans le  semelle T u = My. \nLa verification du cisaillement et le calcul des aciers de torsion de Ia semelle s'ecrivent \n(BAEL, art. 5.4.22) : \n'ty2 + 'tTl ~ 'tlim2 avec 'ttim = 0,20 fc\n2\nsl Yb en fissuration peu prejudiciable \net 0,15 fc\n2\nsl Yb dans le cas contra ire. \navec: \nb\n0 \n= Min[B; h] 16 \nQ = (B -b\n0\n) (h -b\n0\n) \n't = Tu I (2 n b\n0\n) \nepaisseur de Ia paroi creuse de calcul \naire du contour trace a mi-epaisseur \ncisaillement de torsion \nU = 2 (B + h -2 b\n0\n) \nAJs, = Ys Tu I (2 Ofe) \n'LAtf u = Tu Ysl (2 Ofe) \nperimetre du contour d'aire n \nacier transversal de torsion par metre suivant Ox (Fig.33) \nacier longitudinal de torsion \npar metre de perimetre u \n9. 7.2. Semelle sur trois pieux \nII n 'y a  de torsion que pour un moment My Cette demiere est reprise par les deu~ pieu.x \ndisposes suivant",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 184,
+    "line_start": 6080,
+    "line_end": 6117,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_818",
+  "text": "Sections d'acier (cm\n2\n) \nsuperieur et infeneur a   a sctsse m tquee sur ecran. \nM, Md , . , h , dr . ha \nMoments d'encastrement (negattt) en kNm a gauc e eta mte pour c que \ncharge \nNET= nombre d'etapes de chargements (< 14) \nDATE = temps ecoule entre Ia premiere etape de chargement prise comme \norigine et I'etape \nde chargement que l'on decrit (ne rien indiquer pour la pre-\nmiere \ncar DATE = 0) \nCas, Fract (n variable) \nIndiquer le cas de charge \nCas et Ia fraction Fract prise en compt~ dans l'~tape \nde chargement decrite. Pour passer a l'etape de chargement smvante (a une \nautre date), faire Cas = 0 et retourner a Ia ligne 11. \n'L, b, h, d, b\n0\n, \nh\n0 \n'% d'humidite relative (region Nord par exemple) \n'Age du beton lors du premier chargement = 15 jours \n'fc\n28 \netf~ en MPa . \n' deux charges reparties : charge permanente et charge vanable \n'No 1, abs, long, Chg, Chd (met kN/m), charges pe~. \n' No 2, abs, long, Chg, Chd (m et kN/m), charges vanables \n'nombre de coupures ou I' on decrit les aciers\n2 \n• ,   •",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 818,
+    "line_start": 29379,
+    "line_end": 29412,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

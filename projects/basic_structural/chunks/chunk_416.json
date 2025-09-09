@@ -1,0 +1,17 @@
+{
+  "id": "chunk_416",
+  "text": "0,38 en demi-bande d'appui: 79,95 kNm \n-  panneau intermedi\naire: M\n1\notal =-40,46 kNm/m x 5,50 m = -222,53 kNm·a repartir en \n0,38 en demi-bande d'appui : 84,56 kNm,  soit au total sur appui \n79,95 \n+ 84,56 = 164,5 1 kNm sur 1,65 m, soit 99,70kNm/m \n0,24 en bande centrale: 53,41 kNm sur  3,85 m, soit 13,87 kNm/m \nValeurs symetriques pour le reste. \nTravee 2: \n- panneau de rive : Mtotal = 17,88 kNm/m X 5,20 m = 92,98 kNm a repartir en \n0,3 e n bande de rive: 27,89 kNm sur 1,45 m, soit 19,24 kNm/m \n0,4 en bande centrale: 37,19 kNm SUI# 2,50 m, soit 14,88 kNm/m \n0,3 en demi-bande d 'appui :   27,89 kNm \n- panneau in termediaire : \nM\n10181 \n= 17,88 kMm/m X 5,50 m = 98,34 kNm a repartir en \n0,3 en demi-bande d'appui: 29,50 kNm, soit au total sur appui \n27,89 \n+ 29,50 = 57,39 kNm sur 2,615 m, soit 21,95 kNm/m \n0,4 en bande centrale: 39,34 kNm sur 2,77 m, soit 14,20 kNm/m \nValeurs symetriques pour le reste. \nLes aciers sont \ncalcules a I 'ELU a partir des moments ci-dessus. Les sections en cm\n2\n/m sont",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 416,
+    "line_start": 14561,
+    "line_end": 14588,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

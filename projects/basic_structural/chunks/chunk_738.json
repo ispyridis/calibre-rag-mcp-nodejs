@@ -1,0 +1,17 @@
+{
+  "id": "chunk_738",
+  "text": "444,36 \n712 \n1/793° OK \n> 139,79 OK \n9.8.3. Phase d'exploitation-Flexion ELU \nSupposons )'axe neutr~ dans Ia dall~. \nLa resistance a Ia tractiOn du profile vaut : \nFa== Aa/y 1 'Ya == ~42,8 x 10~\n4 \nx, 235 I 1,1? = 3,0_519 MPa \nLa hauteur du beton comprune est donnee par . \ny = Fa I (0,85 b~JJfck I 1,5) \n== 3,0521 (2,215 X 14,166) = 0,09722 m < h\n0 \n= 0,10 m. \n~n verifie bien que !'axe neutre est dans Ia dalle. \nLe bras de levier du couple plastique z = 0,5 h + h\n0\n-\n0,5 Y = 0,175 + 0,10-0,5 X 0,09722 \nz == 0,2264 m \nLe moment resistant du plancher est donne par : \nM \n= F z = 3 051 X 0 2264 == 0,69065 MNm = 690,65 kNm \nRd a • • \nLe moment agissant ELU est ega! a : \n2 \nMsd = [1,35 (g\n1 \n+ g\n2\n) \n+ 1,5 q] L I 8 \nM == (1,35 x 9,675 kNim + 1,5 X 10 kN/m\n2 \nX 3,5 m] 8,86\n2 \nI 8 \nM Sd = 643 31 kNm. Cette valeur est inferieure au moment resistant de 690,65 OK . \nc~~ supp~se que Ia connexion est complete. Si l'on ne dispose que des connecteurs JUSte \nsuffisants, cette inegalite devient une egalite. \nEn exploitation ELU",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 738,
+    "line_start": 25919,
+    "line_end": 25960,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

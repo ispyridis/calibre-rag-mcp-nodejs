@@ -1,0 +1,17 @@
+{
+  "id": "chunk_588",
+  "text": "sfyb = 3,33 MPa \nSi \nl'on dispose d'indentations d'au moins 5 mm de profondeur (BAEL 91, § A.5.1.23), on \npeut, pour des nervures prefabriquees avec reprise de betonnage, ne pas disposer d~ cadres \ndans Ia partie centrale de Ia travee sur une longueur egale a : \n652 \n:Max [LI2; L-4 h] =Max [7,4412; 7,44-2 X 0,62] =Max [3,72; ~,~0] =.6,20 m \n· 1 cisaillement est inferieur a 0,3 fc\n28 \n= 0,75 MPa. Comme cette venficatlon est bonne \netste ,. • d •·  · 1 d062 \na \n2 \n% \npres, nous ne dispo~erons d acte:-' ~u .a~x ~ux extremttes sur un~ ongueur e , m \net a condition que le ctsatllement y smt infeneur a 0,3 /as = 0,3 X 2,1 -0,63 MPa. \ns 't 3 cadres HA6 espaces de 0,40 m a chaque extremite. \nL?~pacement maximum autorise est de 0,40 m. \nA \n1 'abscisse x = 0,05 + 2 x 0,40 = 0,85 m de 1 'appui intermediaire, 1' effort tranchant vaut \ny = 87,4 kN-0,85 m (1,35 g + 1,5 q) = 71,4 kN \net\"1e cisaillement 'tu = 0,626 MPa < 0,63 OK. \nC \nndant pour des raisons de montage \ndes aciers inferieurs, nous disposerons de cadres",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 588,
+    "line_start": 20846,
+    "line_end": 20870,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

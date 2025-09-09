@@ -1,0 +1,17 @@
+{
+  "id": "chunk_84",
+  "text": "420 PRINT' 2  -  sur l'Ecran et sur 11mprirnante.\" \n430 PRINT' 3  -  sur 11mprirnante seule.' \n440 INPUT' ' ; !MPR \n450 GOSUB 2730 ·Lecture des Donnees Geometriques \n460 GOSUB 8500 ' Caractertstiques Mecanlques Brutes \n470 IF BP>O THEN SORTI•  l :GOTO 550 \n480 IF IECR-2 THEN READ SORTI:GOTO 550 \n490 PRINT:PRINT'Type de Sortie :' \n500 PRINT' 1 -Verification d'une Section pour un ou des Couples (M,N)' \n510 PRINT' 2 • Tableau des Resultats: N, M , x . eo' \n520 PRINT' 3 -Dess!n de Ia Courbe d'lnteraction (N,M)' \n530 PRINT USING' 4  -Abaques d'lnteractlon pour 1111 Pourcentages d'Acier\"; IPCT \n540 INPUT' •';SORTI \n550 \nIF SORTI-1 THEN N9•2 \n560 IF SORTI-1 OR SORTI• 3 OR SORTI• 4 THEN GOSUB 3170 'Lecture des Charges \n570 IF SORTI•4 THEN GOSUB 3430 :GOTO 600 'Calcul des Aciers Abaques \n580 GOSUB 3580 ' Lecture des Aciers \n590 CPS• ! ·Section d'Acier Preoontrainte pris en Compte a 100% \n600 IF TOUR< ! THEN GOSUB 9910 'Ecriture des Donnees \n610 IF E(l)>O THEN GOSUB 10950 'Repetition des Donnees Aciers",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 84,
+    "line_start": 2734,
+    "line_end": 2754,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

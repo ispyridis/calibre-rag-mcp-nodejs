@@ -1,0 +1,17 @@
+{
+  "id": "chunk_285",
+  "text": "= 200 kN sur un cam~ de 0,20 m x 0,20 m \n' \nde l'abscisse 3m \n'a l'abscisse 3,2 m \n' \net de I' ordormee 4 m \n• a l'ordormee 4,2 m \n• resuJtats au point de coordormees : \n'x = 3,1 m \n'ety=5m \n3.3.3. Donnees sur ecran \n1 NRUIER \n~ulez-vous que les Resullals appara1ssen~: \nlvv 1-sur I 'Ecran seulemenl, \n:=? 3 \n2 -sur I 'Ecran el sur I' lmprimanle, \n3-sur I 'lmprimanle seulemenl: \nE aisseur h <m>=? 0 . 2 \nH~dule d'Voung<MP~) =? 12000 \ncoefficient de Po1sson=? 0 \nLongueur Su!vanl Ox<m>:~ 20 \nLongueur Su1vant Oy<m>-. 5 \nHombre de Rectangles Charges=? I \nCharge \nH\n0 \nI en HN/m2 =? 5 \nAbscisse Debut de Charge(m)=? 3 \nAbscisse Fin de Charge(m) =? 3 . 2 \nOrdonnee Debut de Charge<m>=? 4 \nOrdonnee Fin de Charge(m) =? 4 . 2 \nVoulez-Vous des Resultats pour un autre Point? <Oui=I,Hon=O>? I \nabscisse<m>=? 3 . I \nordonnee<m>=? 5 \nvoulez-Vous des Resullals pour un autre Point? ( Oui=I,Non=O>? 0 \nVoulez-Vous Faire un Autre Calcul <oui=l non=O> =? 0 \n3.3.4. Sorties sur imprimante \nDONNEES: \nModule d\n'Young -12000 MPa \nCoet. Poisson  -0.000",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 285,
+    "line_start": 9228,
+    "line_end": 9268,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_799",
+  "text": "<J ~ contramte maximum de calcul en flexion en supposant un diagrarnme lineaire des con-\ntramtes \nfd = kmodfr I 'Ym avec : \n~od = facteur de modification, fonction de Ia duree des sollicitations et de l'hurnidite, voir \nc1-dessous \n/,=resistance caracteristique du materiau (voir ci-dessus) \n'Ym =coefficient partie] pour Ia propriete du materiau = 1,50 pour les combinaisons fonda-\nmentales et = 1, lO pour les combinaisons accidentelles. \n740 \nClasses \nTeneur en humidite \nPour les resineux, cela correspond \nde service \nde l'air a 20° c \na un taux d'humidite du materiau \n1 ~65%(*) :S 12% \n2 :S 85% (*) \n:S 20% \n3 \n>85% >20% \n(*) que pendant quelques semames au cours de l'annt§e \nClasses de dun!e de charge \nOrdre de grandeur cumule de \nExample de charge \nduree de charge caracteristique \nPermanente \nplus de \n1 0 ans \npoids propre \nLong terme de \n6 mois a 10 ans \ncharges imposees \nMoyen terme d'une semaine \na 6 mois \ncharge \nde neige (*) \nCourt terme moins d'une semaine \nneige et vent \n(*) \nlnstantane \n-\ncharge accidentelle \n..",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 799,
+    "line_start": 28717,
+    "line_end": 28759,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

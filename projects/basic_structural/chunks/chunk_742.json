@@ -1,0 +1,17 @@
+{
+  "id": "chunk_742",
+  "text": "m \n= 2,45 mrn. \n714 \nFleches \n_neche initiale: 11,17 mrn, soit I I 793° \n-neche instantanee d ' exploitation: 15,58 mrn, soit 11569 ° \n_ neche finale d'exploitation : 20,58 mrn, soit I I 430° \n_ neche de retrait : 2,5 mrn, soit I I 3 620° \n_neche totale sous charges d e courte duree: 11,17 + 15,58 + 2,45 = 29,20 mrn, soit 11303° \n_ neche to tale so us charges de longue duree : 11,17 + 20,58 + 2,45 = 34,20 mm, so it 11259° \nRemarque \nOn peut demander une contrefleche en usine de 14 mrn pour compenser la fleche initiale \nsous poids propre \net Ia fleche de retrait. \non peut rechercher la soiution optimale en ponderant les quantites avec des prix relatifs. \nPrix acier (1 kg a 1 unite) \nPrix \nbaton (1 m\n3 \n= 80 unites) \nPrix total \n9.8.5. Effort tranchant \nLa verification se fait en ELU par V sd s V Rd \nL'effort tranchant de calcul vaut ici: \nu \n993,1 \nu 248,1 \nu \n1 241,2 \nv Sd = [1,35 (gl + g~ + 1,5 Q] Ll 2 = [1,35 (1,100 + 8,575) + 1,5 X 35] X 8,86 I 2  = 290,4 kN \nL' effort tranchant resistant est dorme par :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 742,
+    "line_start": 26133,
+    "line_end": 26163,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

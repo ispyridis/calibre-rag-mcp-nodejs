@@ -1,0 +1,17 @@
+{
+  "id": "chunk_292",
+  "text": "4.2.3. Donnees sur ecran \n2DRLLRECT \nVoulez-Vous que les Resullals Apparaissent· \nI -sur I 'Ecran seulernenl · \n2-sur I 'Ecran el sur I ·lrnprirnanle \n3-sur l'lrnprirnanle seulernenl \n1 \n~3 . \nDALLE RECTANGULAIRE \n===== ============= \ne-------------c \nI I \nI I \nb \nI I \n0-------------A ---> X \na \nLes deux Coles OS el AC sonl obi igaloirernenl arlicules \n486 \n-\n20RLLRECT \n= \n• \nLeS deux Coles 08 el AC sonl obi igaloiremenl arlicules \nLongueur suivanl Ox = a =? 8 \nLongueur suivanl OV = b =? 4 \nLa Charge reparlie p est plane (lrapezoidale dans les deux Directions) \nUaleur de p en 0 (kN/m2>=? 40 \nUaleur de p en A <kN/m2>=? 40 \nUaleur de p en B <kN/m2>=? 0 \nConditions d'Appui des Coles de Longueur a: \nPour y=O <Cole OA> Libre(1) \n1 \nArlicule(2) ou Encaslre(3) =? 3 \nPour y=b <Cole BC> : Libre(1) \n1 \nArlicule<2> ou Encaslre(3) =? 2 \nEpaisseur de Ia Dal le <m>=? 0.25 \nNodule d'Voung <NPa> =? 11000 \nCoeficienl de Poisson =? 0 \nSouhailez-Uous Eludier un autre Point? (0ui=1 \n1 \nNon=O>? 0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 292,
+    "line_start": 9703,
+    "line_end": 9745,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

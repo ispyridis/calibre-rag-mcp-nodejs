@@ -1,0 +1,17 @@
+{
+  "id": "chunk_282",
+  "text": "bt---------. \n0 j.. a1 .. j a2 ,.. a \nX \nFig. 9 -Daile rectangulaire slmplement appuyee \navec \nune charge concentree sur un rectangle. \n3.2. Programme de calcul « NAVIER » \nConditions d'emploi: \n-  dalles rectangulaires \n-  articulees \nsur leur p~urtour \n-  charge uni~ · · ' \norme repartte \nsur un ou plusieurs rectangles  (Fig.lO) \n-  rapport des \ncotes compris entre 0, lO et 10. ' \n478 \ny \nEZ:J \n~ \n8 \n~ \n4 \n2 \n5 \n-\nA \n~ \nX \nol .. \nf/g. 1 0 -Daile rectangulaire \navec trois charges \nFig. 11 -Cinq points de calcu/ \npar rectangle \nResultats : moments et efforts tranchants dans les deux directions et fleche, \n_au milieu et aux quatre sommets du rectangle pour un seul rectangle charge, (Fig.ll) \n_ ou au milieu de Ia dalle quand il y a plusieurs rectangles charges \n_ \net en tout point au choix de coordonnees x et y. \nLa fleche est calculee en section brute (non fissuree et sans acier), avec le module d'Young \nmstantane. \n3.3. Exemple (Fig.12) \nDalle rectangulaire de 20 m par 5 m, avec une charge de 0,20 MN sur un rectangle de",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 282,
+    "line_start": 9086,
+    "line_end": 9128,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

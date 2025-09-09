@@ -1,0 +1,17 @@
+{
+  "id": "chunk_268",
+  "text": "D  = raideur de \nIa dalle = \n2 \n2 \n1 (1-v  ) \nE = module d'Young du materiau constitutif de Ia dalle, \nv  = son coefficient de Poisson, \nh = epaissseur de Ia dalle. \nDans le plan \n(x,y), Navier a propose une solution de !'equation differentielle (1), pour le cas \nparticulier d'une dalle rectangulaire articulee \nsur ses 4 cotes, par une double serie de sinus. \nDe meme, pour le cas de dalle rectangulaire ayant deux bords opposes articules et l  es deux \nautres pouvant etre encastres, articules ou libres, Maurice Levy a proposee une solution de \nl'e~uation ( 1) par une serie de Fourier produit de sinus et d'un polyn12me de fonctions hyper-\nbohques. \nEntin, pour des dalles circulaires soumises \na un chargement de revolution, I' equation ( 1) est \nintegrable ; elle \nse ramene a une equation differentielle du quatrieme ordre avec une seule \nvariable. \n2.1.2. Dans le domaine_post-elastique \nL'experience montre que, des I' apparition d'une rotule au point le plus sollicite, Ia fissure se",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 268,
+    "line_start": 8661,
+    "line_end": 8683,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

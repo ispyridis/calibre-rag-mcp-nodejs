@@ -1,0 +1,17 @@
+{
+  "id": "chunk_479",
+  "text": "-section d'acier: S = 11,95 cm\n2\n/m, • , . . \n_ distance du centre \nde gravite des aciers du bac par rapport a  Ia fibre infeneure : 31,4 mm, \nd' ou hauteur utile d = 0,22 -0,0314 = 0,1886 m \n-moment d'inertie du hac seul: I= 92,5 cm\n4\n/m, \n-module d'inertie du hac seul 1/v = 29,46 cm\n3\n/m, \n-  limite elastique \nde l'acier :fe = 330 MPa, \n- poids propre du bac: g\n1 \n= 10,05 kg/m\n2\n. \nFlg.85-Bac utilise (Cofrastra 70) \n1 0.2.1. Calcul des sollicitations \n1 \nFig.86-Poutre de deux travees-Charges et moments \nPour des charges pI et P2 sur chacune des ~eux travees (Fig.8~), le moment iso~tatique dans \nIa premiere \ntravee vaut M\n0 \n= p\n1 \nL\n2\n/8 et le moment sur appw central est egal a: \nM =-(pi+ P2) L2/16 , (P . t \nL':bscisse relative du point de moment nul dans Ia premiere travee est donnee par roJe \nde BetonArme, [43], p.111): \nX\n0 \n= 0,5 + Ma /  (8 M\n0\n) , \net Ia valeur du moment maximum dans cett~ travee par : \nMtmax = 4  ( 1 -X\n0\n) \nX\n0 \nM\n0 \n+ X\n0 \nMa \nDesignons par : \n2 \n2 \ng = poids propre du bac = 10,05 kg/m = 0,099 kN/m . d ~ .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 479,
+    "line_start": 16862,
+    "line_end": 16916,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

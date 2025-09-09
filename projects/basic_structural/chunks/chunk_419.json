@@ -1,0 +1,17 @@
+{
+  "id": "chunk_419",
+  "text": "3° Ligne \n5° Ligne \n8.5.1. Mode d'emploi \nTitre \n11 \nPour un calcul de plancher-dalle \nNom \nNom du portique calcule \nNa \nNombre d'appuis \nCodP \n= 1 si poteaux centraux et de rives ont les memes caracteristiques \n561 \n\n= 0 dans le cas contraire \nSi CodP = 1, aller a Ia ligne 14 \n6° Ligne \n(si \nCodP = 0) \nBP \nEpaisseur du poteau de rive gauche perpendiculairement au plan du porti· \n(m) que \n7° Ligne HP \n(si CodP = 0) Largeur du poteau de rive gauche dans le plan du portique (m) \n8° Ligne K\n11 \n(si CodP = 0) = 0 pour un poteau de r!ve gauche superieur articule en pied \n= \nI pour un poteau de nve gauche superieur encastre en pied \n= \n0.5 pour un poteau de rive gauche superieur semi-articule en pied \n9° Ligne Ks \n(si CodP = 0) = 0 pour un poteau de rive gauche inferieur articule en pied \n= \nI pour un poteau de rive gauche inferieur encastre en pied \n= \n0.5 pour un poteau de rive gauche inferieur semi-articule en pied \n10° Ligne BP \n(si CodP = 0) Epaisseur du poteau de rive droite perpendiculairement au plan du portiqu",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 419,
+    "line_start": 14644,
+    "line_end": 14682,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_378",
+  "text": "g = 0,32 x 25 kNim\n3 \n+ 0,9 = 8,9 kNim2. \n7.4.3. Effort de precontrainte P \nNous souhaitons limiter au maximum Ies defonnations de Ia dalle. Pour cela, nous equili-\nbrerons les charges pennanentes g par I' action radiale p de Ia precontrainte. \nPour \nune travee intenn6diaire, I' effort de precontrainte est donne par [58] : \npL2 gL2 \nP = -85 =SF \nPour une travee de rive, !'amplitude de variation du cable a mi-portee (Fig.62) est peu \ndifferente de \n0,75 o: \n-pL2 gL2 \nP= \n8 (0,750) = 6F \n538 \nue le choix de Ia portee de rive qui vaut J(fi5 fois Ia portee centrale car ( 131 15)\n2 \nOn remarq · , · dans t I tr ees \n_ \n0 \n75 . On obtient ainsi Ia meme va!eur de .P~econtramte n~cessarre tou es es av \n-1~ meme action radiale, done Ia fleche mtrumum et un cablage filant. \n~t ,. h _ 2 d' = 0,32 -0,06 = 0,26 m \ngL\n2 \n8\n•\n8 \nx \n152 \n= 963 kN = 0,963 MN \np ::: 8 0 = 8 X 0,26 \n7.4.4. Clibles \nPr nons a priori une contrainte finale apres pertes de 70 % de.{p,\n8\n: \ncrP = I 300 ~Pa.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 378,
+    "line_start": 13119,
+    "line_end": 13157,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

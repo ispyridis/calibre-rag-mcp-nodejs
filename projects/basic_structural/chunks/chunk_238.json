@@ -1,0 +1,17 @@
+{
+  "id": "chunk_238",
+  "text": "8490 REMI-----------\n500 \nREM Repetition des Donnees • \n6 \n. \npru•n-n 1 des Donnees\":LPRINT'·---··----····---· \n6510 LPRINT.L ,., .-appe \n6520 \nGOSU~ 7060 · Donnees Generales \n6530 LPRINT:LPRINT Chmges (MN) Moments (MNm) Eff.Hor.(MN)\" \n6540 LPRINT'Nom Semelles Poteaux Ma Mb Ha Hb\" \n6550 LPRINT' A B a b N \n6560 LPRINT \n8570 FOR !• I TO KN \n8560 IF WELU(J. 1 )> 1 TIIEN ELUS$•\"ELU' ELSE ELUS$•\"ELS\" \n6590 \nLPRINT NOM$(1);TAB(6); \n6600 IF NOM$•\"FIN' OR NOM$•\"F' THEN 6700 \n8610 \nIF A(l)-0 TIIEN 6700 \n6620 \nLPRINT USING\" 1111.##11 #11.11#11 II.IINII 11.1111#\"; A(I);B(I);PA(I);PB(Il: \n8\n630 LPRINT USING\" #11.#1111 1111.111111 \n\"·PABR(J.1);CAR0.1);CBR(I, 1);WV A0.1);WVB(I, I);:LPRINT ELUS$ \nS640 FOR J-2 TO NTCH \n6650 IF WELU(J.J)> 1 TIIEN ELUS$•'ELU' ELSE ELUS$•\"ELS\" \n8660 IF PABR(l,J)-0 TIIEN 8690 \n8670 LPRINT TAB(37);:LPRINT USING\" \n11#.#1111 \n: p ABR(I.J);CAR(I,J);CBR(I,J); WV A(I,J); WVB(I.J); : LPRINT ELUS$ \n6680 NEXT J \n6690 NEXT I \n6700 RETURN \n6710 REM-------·-------\n6 720 REM Traction dans les Pieux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 238,
+    "line_start": 7752,
+    "line_end": 7787,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

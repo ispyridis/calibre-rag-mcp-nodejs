@@ -1,0 +1,17 @@
+{
+  "id": "chunk_421",
+  "text": "BP \nEpaisseur des poteaux centraux perpendiculairement au plan du portique (m) \nHP \nLargeur des poteaux centraux dans le plan du portique (m) \nK\" \n= 0 pour les poteaux centraux superieurs articules en pied \n= \nI pour les poteaux centraux superieurs encastres en pied \n= \n0.5 pour les poteaux centraux superieurs semi-articules en pied \nKs \n= 0 pour les poteaux centraux inferieurs articules en pied \n= 1 pour les poteaux centraux inferieurs \nencastres en pied \n= 0.5 pour les poteaux centraux inferieurs semi-articules en pied \nHn \nHauteur de l'etage superieur de dessus de plancher a dessus de plancher (m) \nHs \nHauteur de l'etage inferieur de dessus de plancher a dessus de plancher (m) \nh \nEpaisseur de Ia dalle (m) \n20° Ligne \n21° Ligne \nd \nHauteur utile de Ia dalle (m) \n22° Ligne \nB \nLargeur de Ia traverse du portique etudie (m) \n23° Ligne Cons \n=  1 s'il y a des consoles en extremites gauche ou droite \n= 0 s'il n'y en a pas. Dans ce dernier cas, aller en ligne 30 \n24° \nLigne Lg",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 421,
+    "line_start": 14712,
+    "line_end": 14744,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

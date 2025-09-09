@@ -1,0 +1,17 @@
+{
+  "id": "chunk_347",
+  "text": "I = numero du point parametre decrit, \nX(l) = abscisse du point \nI,(= 0 si PX i: 0) \nY(l) = ordonnee du point I,(= 0 si PY i: 0) \nPX \n= numero du parametre representant l'abscisse X(l) du point I, \nPY = numero du parametre representant l'ordonnee Y(l) du point I, \nPoint 7, d'abscisse \nAt et d'ordonnee 5 m : 5 0 5  1 0 \nPoint \n9, d'abscisse ~ et d'ordonnee ~: 6 0 0 2 3 \n4 ° Ligne. \nI, 11, 12, 13, 14 \n(NPI lignes) I = numero du point decrit comme intersection de 2 droites, \n11 et 12 = numeros des points determinant Ia 1 o droite, \nI3 et \n14 = numeros des points determinant Ia 2° droite, \n5° Ligne. \nI, 11, 12, 13, lA, IB, IG,p \n(NTR lignes) I = numero du triangle, \n11, I2 et 13 = numeros des points sommets du triangle, \nIA et IB = numeros des points determinant I' axe d'appui (axe de rotation), \nIG = numero \nde point de deformation maximum verticale omax = 1 \np = charge repartie uniforme sur le triangle (kN/m\n2\n) \n6° Ligne. 11, 12, lA, IB, IC, ID, IG \n(NFI !ignes) I = numero de Ia fissure decrite,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 347,
+    "line_start": 12275,
+    "line_end": 12303,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

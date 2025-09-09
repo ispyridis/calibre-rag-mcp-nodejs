@@ -1,0 +1,17 @@
+{
+  "id": "chunk_329",
+  "text": "Dans l'exemple ci-dessus, on a p = 3  -1 + \n1 = 3  avec r = 1 degre d'indetermination de \n!'axe  passant par A (un axe inconnu), p = 3  : \ncoordonnees du point N  ( = 2) et pente de la \ndroite \nEF (angle CEF par exemple) (= 1). \nE Flg.34 \nEXEMPLE 2 (Fig.35) \nOn a: \nr = 2  axes de rotation inconnus passant par \nA etB, \nP = 3 - 1 + 2 = 4, soient 2 pour les coordon-\nneesde N \net 1 pour chaque pente des axes passant par \nAetB. \n6.3. Methode utilisee \n• \n~'-L\"'-~.L.J.:..L.<'---A \n\\ \n\\ \n\\ \n\\ \n\\ I \n\\ I ,' \n\\ I I \n,.1 \n• \n, I \nI \nI \nFlg.35 \nOn ecrira l'egalite : \ntravail des forces interieures (travail resistant) = travail des forces exterieures (travail \nagissant) \nTR =TA \nle long des lignes d'articulation, c'est-a-dire de rupture, en fonction des parametres que sont \nla pente des axes de rupture et les coordonnees des points de rencontre de ces lignes. \n511 \n\n6.3.1. On recherchera une equation du type \nchar~e.appliqu~ p = fonction du moment de rupture met des parametres 1..\n1\n, \n~. ~ •••• \nOn ecnra enswte: \np = j{m, A.lt ~ •... )",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 329,
+    "line_start": 11479,
+    "line_end": 11524,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

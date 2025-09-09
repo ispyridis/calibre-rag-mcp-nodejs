@@ -1,0 +1,17 @@
+{
+  "id": "chunk_381",
+  "text": "Ebi =module d'Young du beton le jour de Ia mise en tension, lorsque celui-ci aura \nune resistance \nd'au moins 23 MPa (resistance du beton sous l'ancrage), soit a \nIO jours pour un beton de 30 MPa de resistancefc\n28 \n(d'apres art.2.1.2 du BPEL) \nEbi = 11 000 Ji:;_: _I I 000 3Ji3 = 3I 282 MPa, d 'ou \nL\\(Jn = 0,5 X 190 UUU X 3,49 I 3I 282 = 10,6 MPa \nRemarque \nCe delai peut etre reduit en augmentant Ia resistance du beton jeune par emploi de ciment \nrapide \net en ajoutant des superfluidifiants. \n• Perte par recul a l'ancrage \nLe recul des clavettes lors du blocage des cables est de I' ordre de 5 a 7 mm, nous prendrons \ng = 6 mm. La longueur A de repercussion du recul a l'ancrage peut etre determine [45] par: \nA= JgEplp\n1\navecp\n1\n= perte due au frottementpar unite de longueur \np\n1\n= 76 MPa 128m= 2,71 MPalm, d'ou A= J o,006 x 190 000/ 2,7I = 20,50 m, \nsoit avant \nIa rni-longueur de Ia poutre. La valeur moyenne, a pres pertes de frottement et de \nrecut \na l'ancrage, vaut:",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 381,
+    "line_start": 13204,
+    "line_end": 13230,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

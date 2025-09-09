@@ -1,0 +1,17 @@
+{
+  "id": "chunk_563",
+  "text": "-  nervure 2  : \n0,06453 MN \nValeurs proches de celles obtenues \npar le calcul manuel simplifie ci-dessus. \n4.3.5. Listing de « POUAPELAS » \n10 REM Prograrrune \"POUAPELAS\"-Henry n!ONIER-Janvier 1993 \n20 REM Poutres sur deux Appuis Simples et sur Appuis Elastiques Ponctuels \n30 ON ERROR GOTO 50 \n40GOT060 \n50 PRINT US!NG\"Erreur JIJI Ugne###III\";ERR;ERL:STOP \n60 CI.S:DEFDBL A-H,K-M,O-Z \n70 DEFINT I,J,N \n80 CALL TEXTFONTC4):CALL TEXTSIZE(9) \n90 GOSUB 180 ' Lecture des Donnees \n100 GOSUB 780' Repetition des Donnees \n110 GOSUB 550' Calcul des Coell. de Ia Matrioe \n120 GOSUB 1050' Resolution du Systeme d'Equations \n130 GOSUB 1320' Ecriture des Resultats \n140 INPUT'OK'.IOK \n150 \nEND \n160 REM-------------\n170 REM Lecture des Donnees \n180 lNPUT'Voulez-Vous Entrer les Donnees au Clavier •1, en DATA -2: •\";ITR \n190 \n' NR -Nombre de Ressorts, NC -Nombre de Charges, L • Portee \n200 IF ITR•2 THEN READ NR,NC,L:GOTO 240 \n2 10 \nlNPUT'Nombre de Ressorts •\";NR \n220 lNPUT'Nombre de Charges Concentrees (Charges ou Couples · \";NC",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 563,
+    "line_start": 19976,
+    "line_end": 20005,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

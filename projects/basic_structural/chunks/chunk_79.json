@@ -1,0 +1,17 @@
+{
+  "id": "chunk_79",
+  "text": "Diamelre (m)=? 0 . 6 \nEnrobage a I 'Axe des Aciers <em>=? a \nFLEHCOMP \nType de Sorlie : \n1 \n=Verification d'une Section pour un ou des Couples <M,N> \n2 =Tableau des Aesultats N, M, x, eo \n3 = Dessin de Ia Courbe d' Interaction <N,M> \n4  = Abaques d' Interaction pour 6 Pourcenlages d\"Acier \n=? 1 \nEffort Normal <MN> el Moment <MNm> appliques : \nN \net M < Fin=O> =? 0 . 91 0.0404 \nEffort Normal (MN) et Moment (HNm> appliques \nN et H ( Fin=O> =? 0 .52 0 .02a4 \nEffort Normal (MN) et Moment <MNm> appliques \nN et M < Fin=O> =? 0 . 1a 0 . 0477 \nEffort Normal <HN> el Moment <MNm> appl lques : \nN \nel H < Fin=O> =? 0 \nHombre de Barres (Pair> el Diametre en mm =? a 16 \nSui le ? \n384 \nQ] \nResultats de « FLEXCOMP » \nDONNEEs \n·············· \nCalcul en ELS \neontrainte Admissible du Beton = 6.81 MPa \neontrainte Admissible de l'Acier = 195.00 MPa \nSectio n Circulaire : Diarnetre = 0.600 m \nArmee de 8 Phi 16 \nEnrobage a !'Axe des Aciers = 8.0 em \nCharges Appliquees en ELS \nNo \n1 \n2 \n3 \nAciersBA \nEft. Normal \nMN \n0.910 \n0.520 \n0.180 \nMoment \nMNm",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 79,
+    "line_start": 2521,
+    "line_end": 2566,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

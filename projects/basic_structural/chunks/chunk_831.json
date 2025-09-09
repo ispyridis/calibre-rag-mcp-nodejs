@@ -1,0 +1,17 @@
+{
+  "id": "chunk_831",
+  "text": "2 \navec \nun coefficient de charge dynamique \na = 0,4. L' acceleration maximum admise pour ne pas \nprovoquer de \ngene aux personnes assises est Yo = 2  % de g. Le module d'Young instantane \ndu \nbeton est pris ega! a 30 000 MPa. \n::u \nu \nu \nu:: \n!0,11 \n0,5 0,6 \n1,\n30 \n1,30 \n1,30 \n. \n,.v,v \n,ry \n~ . \n~ . \n~ \n\" \n... ). A .. \n\" \n0,20 \n0,20 \n0,20 \n0,20 \nL= 6,20 m \nFig. 59 -Plancher neNure supportant une salle de danse \nMoment d'inertie du plancher \n0,2 m x 0,6 m = 0,12 m\n2 \nx 0,6 m I 2 = 0,0360 m\n3 \nX \n(213) X 0,6 m = 0,014400 m\n4 \n1,3 m x 0,1 m = Q..U m\n2 \nX \n0,1 m I 2 = ~ m\n3 \nX \n(213) X 0,1 m = O.OOQ433 m\n4 \nS = 0,25 m\n2 \nm = 0,0425 m\n3 \nIa = 0,014833 m\n4 \nd'ou v = m I S = 0,17 met I = ~ -S v2 = 0,007608 m\n4 \npour 1,50 m de largeur, soit \n0,00507 m\n4 \npar m. \nCharges au m\n2\n_ \npoids propre plancher = 0,25 m\n2 \nx 24,5 kNim\n3 \nI 1,5 m = 4,083 kNim\n2 \nchape = 0,05 m x 22 kNim\n2 \n= 1,100 kNim\n2 \nfaux plafond 0,250 kNim\n2 \ntotal = 5,433 kNim\n2 \ncharge de personnes q = 2,500 kNim\n2 \nTotal p = 7,933 kNim\n2 \nDeformee sous charges",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 831,
+    "line_start": 29872,
+    "line_end": 29954,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

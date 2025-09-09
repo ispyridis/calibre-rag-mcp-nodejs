@@ -1,0 +1,17 @@
+{
+  "id": "chunk_348",
+  "text": "p = charge repartie uniforme sur le triangle (kN/m\n2\n) \n6° Ligne. 11, 12, lA, IB, IC, ID, IG \n(NFI !ignes) I = numero de Ia fissure decrite, \nIl et I2 = numeros des points d'extremite de Ia fissure decrite, \nIA et \nIB = numeros des points determinant !'axe d'appui (axe de rotation) \nsitue d'un cote de Ia fissure, \nIC et ID =  numeros des points determinant l'axe d'appui (axe de rotation) \nsitue de I' autre cote de Ia fissure, \nIG = numero de point de \ndeformation maximum verticale Omax = 1 \n7o Ligne. IP, PI, PM \n(NPA lignes) Plage de variation des parametres. \nIP = numero du parametre ( < 7) (FIN = 0) \nPI = valeur minimum de Ia plage (m) \nPM = valeur maximum de Ia plage (m) \nRetour en ligne \n7 pour un nouveau tour avec une plage de variation reduite, compte tenu \ndes \nresultats donnes par le tour precedent. \nLa somme des nombres totaux de points, de triangles et de fissures ne doit pas depasser 50. \n524 \nFig. 54-Exemple de mecanisme de rupture \n3 4 2 3 6 3 0.6 \n100 \n205 \n385 \n480 \n50510 \n60023 \n73456 \n84512 \n98614",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 348,
+    "line_start": 12299,
+    "line_end": 12333,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_139",
+  "text": "Cages de ferraillage \nII peut etre pratique de disposer les armatures en cages prefabriquees en fonne de U pour \nles aciers inferieurs \net de U renverses pour les aciers superieurs, que l'on appelle couram-\nment paniers. Le recouvrement des crochets \ndes U superieurs et inferieurs assurent une \ncontinuite verticale tenant lieu de cadres (Fig.lO). \nII ne reste alors qu'a disposer des armatures de repartition horizontales sous fonnes de \ncadres horizontaux repartis sur Ia hauteur de Ia semelle. \nFig. 10 -Cages de ferraillage en panier \n9.2. Semelles sur un pieu \nLes semelles sur un pieu sont calculees comme des semelles superficielles isolees en appli-\nquant \nIa methode des bielles. \nSoient: (Fig.ll) \nD  = diametre du pieu, \na = cote du poteau suivant Ox, \nb = cote du poteau suivant Oy \nh = hauteur totale de la semelle \nd = hauteur utile \nde Ia semelle \nA \net B = dimensions en plan de Ia semelle \nC =cote equivalent du pieu s'il etait carre :  C = J1tD\n2 \nI 4 \nP = charge apportee par le poteau",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 139,
+    "line_start": 4557,
+    "line_end": 4583,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

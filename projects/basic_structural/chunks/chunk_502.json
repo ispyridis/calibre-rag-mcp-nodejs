@@ -1,0 +1,17 @@
+{
+  "id": "chunk_502",
+  "text": "place, ne doit pas depasser une certaine valeur (0,35 MPa, BAEL § A.5.3), sous peine de \nprovoquer \nun decollement. On aurait alors deux plaques independantes. Voir Le Projet de \nBetonArme, p.138 [43]. \n12.10. Dalles epaisses \nII peut arriver que pour une dalle epaisse (> 0,40 m par exemple), on soit amener a Ia couler \nen deux phases de fa~on que l'etaiement des planchers inferieurs puissent supporter le poids \nde \nIa premiere phase et que Ia  dalle de premiere phase pillsse supporter Ie poids de Ia \ndeuxieme phase (Fig.98). \n\"' \n... \ncS \nFig. 98 -Dalles epaisses coulees en deux phases \nDans l'exemple de Ia figure 98, supposons que l'epaiseur de 0,25 m soit le maximum que \npeut supporter l'etaiement inferieur. Le ferraillage \ndo it pouvoir supporter le poids de Ia dalle \nentiere \n(0,45 m) et les charges de chantier (1 kNfm\n2 \npar exemple). \nOn doit verifier le cisaillement a Ia jonction des deux phases de betonnage, comme pour \nune predalle. ·",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 502,
+    "line_start": 17636,
+    "line_end": 17658,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

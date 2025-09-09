@@ -1,0 +1,17 @@
+{
+  "id": "chunk_556",
+  "text": "2 entre axes \n•  3,0 m \n25,1 56,1 \nportae de Ia nervure • 1 0 m \n14,8 31,4 \nOn constate que la longueur de table prise en compte a une grande irtfluence sur le resultat. \nOn note egalement que Ia somme Rt + 2 R\n2 \nn'est pas egale a P = 120 kN du fait que l'on a \nsuppose \nque les extremites de Ia dalle de 4,50 m de portee etaient indeformables. Cette \ndifference \nrepresente les deux reactions d'appui aux extremites. \n4.3. Programme « POUAPELAS » \nCe programme permet de calculer les reactions, sollicitations et deformations d'une poutre \nsur deux appuis simples et sur appuis ponctuels elastiques, sournises a des charges et cou-\nples \nconcentres. \nOn peut, par exemple, determiner les charges reprises par un ensemble de nervures d'un \nplancher nervure, lorsqu 'une charge concentree est appliquee sur une des nervures. \n637 \n\n4.3.1. Mode d'emploi \nLorsqu'il y a plusieurs donnees sur une meme ligne, elles peuvent etre rentrees en format \nlibre \nen les separant par un (ou plusieurs) espace blanc. \n1°Ligne N,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 556,
+    "line_start": 19719,
+    "line_end": 19745,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

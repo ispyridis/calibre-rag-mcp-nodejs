@@ -1,0 +1,17 @@
+{
+  "id": "chunk_75",
+  "text": "= 3 pour une section composee de \ntrapezes superposes. \nPieu \n= 0 si I' element etudie n'est pas un pieu, \n=  1 pour \nun pieu (de section circulaire, rectangulaire ou quelconque). \nDiam \n= diametre (m) de Ia section circulaire en beton. \nEnr \n= enrobage a l'axe (em) des aciers de Ia section circulaire. \nb,h \nb = largeur (m) de Ia section rectangulaire, \nh = hauteur (m) de Ia section rectangulaire. \nn, \nn, = nombre de trapezes superposes et accoles composant Ia section. \n~~c . \na = largeur (m) de Ia partie superieure du trapeze, \nb = largeur (m) de Ia partie inferieure du trapeze, \nc = hauteur (m) du trapeze. \nSortie \n=  1 pour Ia verification de Ia section pour un ou plusie~ couples de \nsollicitations Moment -  Effort Normal (M, N), (seule posstble en BP), \n18° \nLigne. \n=  2 pour le tableau \ndes resultats: N, M, x, e\n0\n, \ndeformations (ELS) ou \ncontraintes (ELU) pour toute position de Ia fibre neutre X de -00 a + oo, \n= 3 pour le dessin de Ia courbe d'interaction (N, M),",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 75,
+    "line_start": 2385,
+    "line_end": 2415,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

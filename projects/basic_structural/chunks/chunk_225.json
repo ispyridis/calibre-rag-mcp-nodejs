@@ -1,0 +1,17 @@
+{
+  "id": "chunk_225",
+  "text": "IF NP•3 THEN LPRIN1\"' '; :GOTO 5980 \n5970 \nLPRINT USING\" (U.IIU x U.IIII#)\";A-2\"ENR;B-2\"ENR; \n5980 \nLPRINT USING' Densite•JfU.U kg/m3';AO/VOLS(ISI) \n5990 AQ(ISI)•AQ(ISI)+AQ \n6000 IF ATORS(!Sl.O)>.Ol THEN LPRINT USING\" AJOUTER Aclers de Torsion (Moment d'Axe Parallele a \nOy) • Jfiiii.U crn2/m';ATORS(JS1.0) \n6010 IF ATORS(JSI,l)>.Ol THEN LPRINT USING' AJOUTER Aclers de Torsion (Moment d 'Axe Parallele a \nOx) • #U.U crn2jm';ATORS(IS1.1) \n6020 GOSUB 6290 • Ancrages Verifies ? \n6030 NEXT IS 1 \n6040RETURN \n6050REM \n6060 \nREM Calcul des Cadres \n6070 NCA•INT(H/.25+.7)-1 \n6080 IF NCA<2 THEN NCA•2 \n6090 NC17·NCA:NCI8•NCA:N10•8 \n6100 IF ICER•1 THEN NC17•l:NC18•12 \n6110 FOR NCA•NC17 TO NC18 \n6120 FOR 15•1 TO N10 \n450 \n6130 J6-15 \n6140 IF PI\"NCA\"DIO(I5)A2j4>AHOR THEN 6180 \n6\n150 NEXT 15 \n6\n160 NEXT NCA \n61\n70 NlO•lO:GOTO 6110 \n61\n80 pHJT• DIO(J6):RM•DM2(J6)/2 \n190 IF PH1T>.0 14 AND ICER•OTHEN NCA•NCA+l:GOT06 120 \n~2()0 LCA•2\"(A+B-4\"ENR)-8\"(RM+PHln+2.5\"PI\"(RM+.5\"PHin+20\"PHIT \n6",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 225,
+    "line_start": 7391,
+    "line_end": 7426,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

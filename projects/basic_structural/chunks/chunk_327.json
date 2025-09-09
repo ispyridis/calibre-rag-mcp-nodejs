@@ -1,0 +1,17 @@
+{
+  "id": "chunk_327",
+  "text": "-\nes ~xes de rotation sont des axes d'appuis . , \n-  les hgnes d'articulation passent \npa 1 .' d'' . \n(eventuellement \nparaiieles) r  es pomts mtersect10n des axes de rotation \n-  les !ignes \nde rupt ' ..:: · \nure sont negatives pour un appui encastre. \nAxes de rotation \n(d'appui) \nLignes de rupture \nnt§gatives \nLignes d'articulation \n(de rupture) \nLignes \nde rupture \npositives \nFig.33 \n510 \nyw .. ,. \non recherche, parmi tous les mecanismes de rupture poSsibles, celui qui, pour une meme \n11\narge exterieure p, donne Ie moment de rupture maximkn (moment fiechlssant exterieur). \nces rnecanismes peuvent etre reperes par un ou plusieurs parametres. La derivee nulle du \nmoment de rupture donnera les equations permettant de connaitre ce ou ces parametres et \nde ctefinir le mecanisme de rupture Ie plus defavorable, done celui qui se produira Ie premier \nuand on augmentera les charges. \n~oient : r = Ie nombre de degres d'intermination des rotations des axes, \np = le nombre d'elements geometriques inconnus,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 327,
+    "line_start": 11420,
+    "line_end": 11449,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

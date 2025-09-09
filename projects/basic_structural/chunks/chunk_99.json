@@ -1,0 +1,17 @@
+{
+  "id": "chunk_99",
+  "text": "IF IECR-2 TIIEN 3940 \n3870 PRINT:PRINT' \nAciers BP: \n3880 PRINT' d -distance (m) a la Fibre Superieure.\" \n3890 PRINT' \nn -Nornbre de Torons a cette Altitude. • \n3900 PRINT' \nT• 13 pour T13, 14 pour Tl3S. IS pour TIS. 16 pour TISS.\" \n3910 PRINT' \nSigmap-Con!Iainte de l'Acier du Cable apres Pertes (MPa):\" \n3920 PRINT' Phig • Diarne!Ie de Ia Gaine (mm)\" \n3930 PRINT' (Les Cables son! a  Decrire par d Croissant)\" \n3940 \nlF IECR-2 mEN READ U(O).U{l).U(2).U(3),U(4):GOTO 3960 \n39SO INPUT \"d n  T Sigmap Phig(Fin•O) •\";CL$:GOSUB 2290 \n3960 \n1F U(l)• O THEN 4070 \n3970 \nIF U(O)>·HT mEN PRINT' Acier en Dehors de Ia Section. Recommencez\": \nGOTO \n38SO \n3980 NP•NP+ 1 \n3990 DP(NP)•U(0):T13(NP)-U(2):NPT(NP)•U(I):PHIG(NP)•U(4)/IOOO \n4000 \nIF DP(NP)<DP(NP-1) THEN PRINT' ATTENTION, Distances Crotssantes SVP, Recommencez\":GOTO 38SO \n4010 IF U(2)•13 THEN AP(NP)=93/IOOOOOO!\"U(l) \n4020 \nIF U(2)•14 mEN AP(NP)=100/IOOOOOO!\"U(l) \n4030 \nIF U(2)•1S THEN AP(NP)-139 /IOOOOOO!\"U{l) \n4040 IF U(2)•16 THEN AP(NP)•lSO/IOOOOOO!\"U(l)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 99,
+    "line_start": 3212,
+    "line_end": 3242,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

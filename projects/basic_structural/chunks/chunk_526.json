@@ -1,0 +1,17 @@
+{
+  "id": "chunk_526",
+  "text": "Daile circulaire appuyee ou encastree sur sa peripherie, soumise a des \nchargements \ntrapezo\"idaux partiels de revolution \n<< DALLRUPT » \nDaile \nde forme quelconque par Ia methode des lignes de rupture. ~alcul \ndu maximum du moment m (A.\n1\n.~.f..:3, ... ) pour 6 parametres max1mum. \nCalcule le \nmoment maximum et sa position \n<< PLADA» \nPlancher-dalle \nsuivant les Regles BAEL 91 par Ia methode simplifiee et \nles formules de Caquot \n<< PLBP» \nDaile precontrainte par cables non-adherents suivant le BPEL 91 \n<< PLANCM » \nPlancher metallique \n2. CALCULDESPOUTRESCONTUNUES \nLes poutres continues sont calculees suivant le cas, selon les metho~es de Ia Resi~tance des \nMateriaux ou des methodes adaptees au beton arme, comme les methodes d~es a Caquot. \nOn trouvera dans les chapitres 1 et 2, les elements de calcul des poutres continues. \n615 \n\nMethodes de calcul (par ordre de preference). \nPoutres sans table \nAvec charges roulantes \n1 -Trois moments \nde compression \nSans charges roulantes \n1-Caquot \n2 -Trois moments",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 526,
+    "line_start": 18273,
+    "line_end": 18305,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

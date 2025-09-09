@@ -1,0 +1,17 @@
+{
+  "id": "chunk_497",
+  "text": "Les deux panneaux sont ancres dans Ies appuis par : \n-\nune soudure sur appui intermediaire car en general V + M f z est negatif, \n601 \n\n- trois soudures en appui de rive. Pour l'appui de rive, on peut remplacer cet ancrage Par \nacier HA en forme de U, la branche superieure reprend le moment reglementaire rninirn un. \nde 0,15 M\n0 \n(BAEL § A.8.2.44), Ia branche inferieure re~rend l'effort tranchant V\" (Fig.\n9\n~~ \nu \nr \nFig.94-L\n3\n-\nMax [400 + 0,8 h; 0,05 L + 0,8 h] \n• Deux panneaux de longueur differentes \nLes deux panneaux sont de memes sections et ecartements, mais de longueur differentes \n(Fig.95). \nt \nL4 \nt \n. . \n• \nI I I I I I I I I I I \nI I . . 0 \nl \nL \nl \nFig.95-Panneaux de longueurs differentes \n12.3. Aciers transversaux \nOn verifie que Ia section d'acier dans une direction est au moins egale au quart (au tiers en \ncas de charges mobiles) de Ia section dans I' autre direction (BAEL § A.8.2.42). \n12.4. Empilement de panneaux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 497,
+    "line_start": 17518,
+    "line_end": 17553,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

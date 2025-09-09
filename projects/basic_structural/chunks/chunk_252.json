@@ -1,0 +1,17 @@
+{
+  "id": "chunk_252",
+  "text": "Ia· tolerance sur l'excentricite par rapport a !'axe theorique. \n10.3. Longrines porteuses \nLes longrines decrites precedemment sont supposees etre non-porteuses, c'est-a-dire non-\nflexibles. Pour cela, il  peut etre necessaire de disposer d'un espace vide entre le dallage et \nIa longrine pour eviter d'appliquer des charges a cette derniere. \n461 \n\nDans le cas contra ire, les longrines sont calculees en flexion simple -ou en flexion compo_ \nsee \nen cas d'effort axial -sur deux appuis (les semelles), ou sur sol elastique si l'on est \nassure \nde Ia qualite du terrain sur lequel elles sont coulees. \nOn n'oubliera pas de disposer d'un beton de proprete de 50 mm d'epaisseur. \n11. PAROIS MOULEES \nLes parois moulees sont des pieux rectangulaires de longueur egale a plusieurs (1 a 6) fois \nleur epaisseur. Elles sont \nalors appelees barettes et out un role porteur. \nOu bien elles sont de grande longueur et ont principalement un role de soutenement et \naccessoirement un role porteur.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 252,
+    "line_start": 8183,
+    "line_end": 8201,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

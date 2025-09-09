@@ -1,0 +1,17 @@
+{
+  "id": "chunk_620",
+  "text": "1620 J3•Kl'NX+J2 \n1630 X2• LG(J2) \n164016•Kl+1+NX \n1650 L·LX:X1• XI(I6) \n1660 Q•B(J3) ·Charge \n1670 X1•XO-EPS:GOSUB 3140:VI•V:XCI =C:Rl=R:FI•F 'Calcu! de V . C, R. F \n1680 Xl•XO+EPS:GOSUB 3140:V•(V+VI)/ 2:C=(C+ XCI)/ 2:R• (RI +R)/ 2:F•(Fl +F)/ 2 \n1690 VX•VX+V:CX•CX+C:RX•RX+R:FX=FX+F \n1700 NEXT J2 \n1710 Xl•XIB:XO•XI \n1720 XK 1• XK( 1 ):XK2• XK(2) \n1730 \nFOR J2•1 TO NY \n1740 J3•(J2-1)'NX+K2 \n1750 X2• LG(NX+J2) \n1760 \nL•LY:Xl•Xl(K2) \n1770 Q•P(J3)-B(J3) • Charge \n1780 X1•XO-EPS:GOSUB 3140:V1• V :XC1•C:Rl•R:F1• F 'Calcul de V, C, R. F \n1790 X1·XO+EPS:GOSUB 3140:V• (V+V1)/ 2:C•(C+XC1)/2:R•.(R1 +R)/ 2:F•(F1 +F)/2 \n1800 VY•VY+V:CY•CY+C:RY•RY+R:FY•FY+F \n1810 NEXT J2 \n1820 VX(JI)•VX:CX(JI)• CX:RX(J1)•RX:FX(J1)=FX \n1830 VY(J1)•VY:CY(J1)•CY:RY(J1)•RY:FY(JI)•FY \n666 \n1840 NEXT J1 \n1850 J<ETI.T_RN ________ _ \n1860 ~Repetition des Donnees \n1870 RJNT:LPRJNT'OONNEES':LPRINT'--' • \n1880 \nLP RJNT USING' U Poutres Paralleles a Ox de Portee IHI.UII m ;NX;LX",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 620,
+    "line_start": 22100,
+    "line_end": 22130,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_675",
+  "text": "8\n1 \n= poids propre de Ia predalle \n8\n2 \n= poids propre de Ia dalle coulee sur place, \nq\n1 \n= Ia charge d'exploitation de chantier, \nq\n2 \n= Ia charge d'exploitation en situation d'exploitation. \nLa charge q\n1 \npeut etre representee par une charge concentree Q\n1 \nsitue a mi-largeur de pre-\ndalle eta mi-portee entre etais ou appuis. La valeur de Q\n1 \nest d01mee par [2) : \nQ\n1 \n= p b L, non inferieure a 1 kN, avec p = 0,5 kN/m\n2\n, b = largeur de Ia predalle, valeur \nlimitee \na 2 m et L = portee entre etais ou appuis. \nLe calcul est alors effectue en ELU avec: \n-une charge 8t + 8\n2 \n+ q\n1 \npour Ia detennination de Ia section d'acier As\n1 \nnecessaire pour \nreprendre Ia phase d'execution, avec Ia portee entre etais eventuels, \n-une charge8\n1 \n+ 8\n2 \npour Ia detennination de la section d'acier A's\n1 \npourreprendre lesseules \ncharges pennanentes, avec les \nmemes portees, \n-des charges concentrees au droit des eta is correspondant aux reactions des appuis enleves",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 675,
+    "line_start": 23813,
+    "line_end": 23858,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

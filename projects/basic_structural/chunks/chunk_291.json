@@ -1,0 +1,17 @@
+{
+  "id": "chunk_291",
+  "text": "a = longueur suivant Ox \nb \nb \n= longueur suivant Oy \nPo \nPo= valeur de Ia charge pen 0 (origine des coordonnees) en kN/m\n2 \nPA \np A = valeur de Ia charge pen A (abscisse Lx, ordonnee nulle) en kN/m\n2 \nPB \np\n8 \n= valeur de Ia charge p en B (abscisse nulle, ordonnee Ly) en kN/ m\n2 \nex \nCx =condition d'appui le long de l'axe Ox, ordonnee nulle (OA) : \n=  1 pour \nun appui libre, \ncb \n= 2 pour un appui articule, \n= 3 pour \nun appui encastre. \nCb =condition d'appui le long de BC, ordonnee egale a b: \n= 1 pour un appui libre, \nh \n= 2 pour un appui articule, \n= 3 \npour un appui encastre. \nh = epaisseur de Ia dalle (m) \n485 \n\nE \n10° Ligne \nE =module d'Young du beton (MPa) \nv \nv = coefficient de Poisson \n8 \n4 \n40 \n40 \n0 \n3 \n2 \n0.25 \n11000 \n0 \n4.2.2. Donnees \n'  longueur L~ \n'  longueur Ly \n'  charge a l'origine en x = 0 et y = 0 \n'  charge en x = a et y = 0 \n'  charge en x = 0 et y = b \n'encastre sur l'axe Ox (ordonnee nulle) \n'articule en tete (ordonnee b) \n'  epaisseur de Ia dalle \n'module d'Young \n'  coefficient \nde poisson",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 291,
+    "line_start": 9644,
+    "line_end": 9702,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

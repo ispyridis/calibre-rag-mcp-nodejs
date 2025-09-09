@@ -1,0 +1,17 @@
+{
+  "id": "chunk_814",
+  "text": "La CO!ll'bure est a}ors egale a r = d \nnM(d-x) \nnMx \nESI \n1128 \nCette derniere valeur peut etre diminuee forfaitairement de -\n2\nE pour tenir compte de Ia \nsPf \nresistance du beton a Ia traction entre deux fissures, a condition que le pourcentage d'acier \nPt soit limite a (BAEL, art. A.4.6.12) : \nA 1128 \nPt = bodi :S; crs \navec d\n1 \n=maximum de 0,3 d et de 2 (h-d) . \nRemarque \nDans le cas de section rectangulaire sans acier comprime, on obtient : \nbx212+nAx-nAd=O \nbx\n3 \nLe moment d'inertie est donne par :  I = 3 + nA ( d-x) \n2 \n11.1.3. Rotation etjleche \nLa rotation est alors calculee par integration de Ia courbure et la·   fleche par integration de Ia \nrotation entre les abscisses o \net X : \nX X \nro(X) = J (llr)dX+ro\n0 \nI(X) = frodX \n0 \n0 \n747 \n\n11.2. Exemple. Programme « FLECHE2 » \nCalcul de Ia fleche d'une dalle isostatique de 6,00 m deportee, de 0,26 m d'epaisseur, sou-\nmise a une charge permanente (longue duree) de 9,5 kN/m\n2 \net une charge d'exploitation \n(courte \nduree) de 5 kN/m\n2\n.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 814,
+    "line_start": 29234,
+    "line_end": 29277,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

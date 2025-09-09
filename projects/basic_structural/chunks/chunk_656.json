@@ -1,0 +1,17 @@
+{
+  "id": "chunk_656",
+  "text": "ING' ililii\";NOMB(I); \n~\n40 \nPRINT USING' \\ \\ **.II## !Ill #II';PROF$(1);L(I);N C(I);NT(I) \n950 \nIF NC(I)- 0 THEN 990 \n9\n60 FOR \nJ • 1 TO NC(I) \nCoetr \n970 \nPRINT TAB(43);USI\nNG' \\ \n980 \nNEXT J \n\\ ll#.ililll iiii.#IIII';NPOU$(l,J);AQ(I,J);KPC(I,J) \n9\n90 IF NT(l)• O THEN 1030 \n1000 FORJ• l TONT(I) • . . . \n10IO PRINT TAB(43);USING\"###.## ###.II# 1111.#1111 #11.##11 #.II## ;QI(I.J);Q2(1,J),Al(l,J),A2(1,J).KPT(I,J) \n1020 NEXT .J \n1030 NEXT! \n1040 PRINT STRJNG$(79,55) \n1050 INPUT' OK\";OK$ \n1060RETURN \n1070 \nREM---------\n1080 REM Tetiere des Resultats \n1090 LPRINT:LPRINT'RESULTATS':LPRINT'--\" \n1100 IF CODE-2 THEN 1140 \n1110 LPRINT'Nom \nNbre Profile Eff.Tr.(kN) Mmax Cisail. Contr. Fleche soir \n1120 LPRINT' Gauche Droit kNm MPa Mpa mm• \n1130 GOTO 1160 \n1140 LPRINT'Nom \nNbre Profile VSd (leN) MSd VRd MRd Fleche soil\" \n1150 LPRINT' \nGauche Droit kNm kN kNm mm· \n1160 RETIJRN \n1170 RruM------------------\n1180 R@M \n1190 CONM• O:TONM• O:FONM=O \n1200 FOR 1• 1 \nTO NP \n1210 \nPPC• O • Poids Propre",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 656,
+    "line_start": 23258,
+    "line_end": 23303,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

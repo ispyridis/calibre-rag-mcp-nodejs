@@ -1,0 +1,17 @@
+{
+  "id": "chunk_720",
+  "text": "represente l'integrale de I' effort de glissement entre le point de moment nul \net le point de moment maximal. \nPour une charge repartie uniforme \nd'une travee sur deux appuis, Ia variation de !'effort \ntranchant est lineaire, maximum \na I 'appui, nulle a mi-travee. Ainsi, le glissement par unite \nde longueur maximum sur appui v.finax est tel que : 0,5 v.finax L I 2  = v\n1 \nd'ou v.finax = 4 VII L. \n705 \n\nL'espacement minimum des connecteurs sur appui est ega! it smin = V\n1\nt vfinax \nL'espacement moyen vaut le double (puisque Ia variation de !'effort est lineaire) et le nom-\nbre total \nde goujons sur Ia portee L est de 0,5 L I smin. \nEspacement maximum \nII n 'y a pas de limite maximum, cependant il est de bonne regie de construction d ' avoir des \nespacements compris entre cinq fois le diametre \ndu goujon et six fois I' epaisseur de Ia dalle, \nsans depasser \n0,80 m (EC4,art. 6.4.1.5 et 6.4.2 (3)). \n9.5.3. Connecteurs dans les zones de moment negatif",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 720,
+    "line_start": 25297,
+    "line_end": 25320,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

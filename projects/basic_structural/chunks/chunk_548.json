@@ -1,0 +1,17 @@
+{
+  "id": "chunk_548",
+  "text": "1\ne = 329 -  603 < 0 \nL'axe neutre est dans Ia table d'ou: \n1.1. = Mu I (b d2 crbu) = 0;0150471 (0,62 X 0,20331\n2 \nX 14,17) = 0,0426 \nIa position de Ia fibre neutre ~=xI d =  1,25 (1 -J1-21.1.) \n= 1,25 (1 -J1-2 X 0,0426 ) = 0,0544 soit X=~ d = 0,0544 X 0,2033 \n= 0,0111 m < 0,05 =  1,25 h\n0 \nOa fibre neutre est bien dans Ia table) \nLe bras de levier vaut z = d (1 -  0,4 x) = 0,2024 m \nL'allongement de l'acier est donne par llE\"p = Eb (1 -~I~ \n= 0,0035 (1 -0,0544) I 0,0544 = 0,0607 > 0,01, nous lirniterons llE\"p a 10 %o. \nAu total e\"P = E' + llE\"P = 6,42 + 10 = 16,42 o/oo. • \nPar application de !'equation de l'acier ~equation du 5° degre ci-dessus), nous trouvons \n<J\"P = 1520,4 MPa soit P\" = AP crp = 58,8 10-\n6 \nx  1 520,4 = 0,0894 MN. \n631 \n\n•   • \n•   • \nFig. 11 -Examples d'elements prefabriques \n~ dall~ peuvent etre prefabriquees en totalite ou en partie (predalles), en beton anne ou \nprecontramtes par fils adherents.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 548,
+    "line_start": 19491,
+    "line_end": 19516,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

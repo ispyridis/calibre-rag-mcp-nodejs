@@ -1,0 +1,17 @@
+{
+  "id": "chunk_750",
+  "text": "en travee par voie de consequence, plus eleves. \nOn se trouve dans le meme contexte que pour les poutres continues de b6ton arme ou I' on \npeut redistribuer les moments, particulierement en utilisant les formules de Caquot, en \nminorant \nou non les mome nts sur appuis dus aux charges permanentes. \nPour tenir compte de Ia realite, on peut proceder a une redistribution des moments. \n717 \n\nL'Eurocode 4 (art. 4.5.3.4) 1 'autorise dans les limites suivantes pour des poutres de hauteur \nconstante \nsituees dans des batiments : \n-diminution des moments sur appuis de 0 a 40 %, \n-  augmentation des moments sur appuis de 0 a 10 %. \nLes moments d'inertie en travee augmentent de valeur apres le durcissement du beton de Ia \ndalle; c'est done pour les charges appliquees apres ce stade que Ia redistribution des \nmoments peut etre effectuee. \nUne diminution des moments sur appuis est interessante car le moment resistant y est plus \nfaible.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 750,
+    "line_start": 26323,
+    "line_end": 26340,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

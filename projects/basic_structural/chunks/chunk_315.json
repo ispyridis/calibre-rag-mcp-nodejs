@@ -1,0 +1,17 @@
+{
+  "id": "chunk_315",
+  "text": "exterieur \nde rive \ninterieur interieure \ninterieur \nMoment \n0 0,086 F L -0,086 F L 0,063 F L \n-0,063 F L \nEffort \n0,4 F \n0,6 F \n0,5 F \ntranchant \n-\n-\nNote 1 : F represents Ia charge ultima totale •  1.4 G + 1 ,6 a \nNote 2 : lest Ia portae effective, entre axes -2/3 de Ia largeur des appuis \n4.6.3. Dalles rectangulairesjlechies dans deux directions, \narticulies sur leur pourtour (art.3.5.3.3) \nFonnule forfaitaire tenant compte d'une non-resistance a Ia torsion dans les angles: \navec a.= Lxf Ly \nRemarque \na.4 a.2 \nM p L\n2 \nM -p Ly\n2 \nX = 8 ( 1 + a,2) X y -8 ( 1 + a,2) \nPour une dalle cam~e, a= 1, on trouve Mx = My = 0,062 p  L\n2 \n(= p  L\n2 \n1 16) valeur tres \nsuperieure \na celle deduite de Ia resistance des materiaux, qui donne \np L\n2 \n/27 = 0,037 p L\n2\n• \n4.6.4. Dalles rectangulairesflechies dans deux directions, \nencastrees \nsur leur pourtour (art. 3.5.3.4 et 3.5.3.5) \nLes moments dans les deux directions valent : \nMx = PsxP Lx\n2 \net My= P.syP L/ \nConditions d'application",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 315,
+    "line_start": 10793,
+    "line_end": 10839,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

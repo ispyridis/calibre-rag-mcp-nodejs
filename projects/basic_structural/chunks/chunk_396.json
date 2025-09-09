@@ -1,0 +1,17 @@
+{
+  "id": "chunk_396",
+  "text": "Verification en flexion composee de beton arme avec M'u et P'u \n1 -Toutes les zones tendues en ELS \net en ELU (sauf si ob;::-0,5 ttl en ELS \net si  acier d'ELU nul) \nAs;:: 0,003 Abt avec Abt-section de baton tendu en ELS de Ia section droite \nsupposee \nfissurae (marne si ob < -1,5 &> \nEspacement maximum des aciers -250 mm \n2 \n-Zone d'appui de dimension dans chaque direction, de part et d'autre du \npoteau, \negale a celle du poteau augmentee du 1110\n9 \nde Ia portae adjacente \netAs;?: 0,002 h \n1 -Daile portant dans une direction, pas d'aciers d'effort tranchant si : \n'tu-1,5 Vr(,d u I (db h) ~ 0,09 fcj I Yb (Yb -1,5) \n(Vr(,d u = effort tranchant dimtnue des charges transmises directement a \nl'appui et de Ia compt>sante verticale de !'effort de precontrainte) \n2-Planchers-dalles, pas d'aciers d'effort tranchant si : \n'tu .. 1,5 Vr(,d u I (u h) ~ 0,09 fc;l Yb \navec u = perlmetre a distance 0,5 h du contour du poteau \nApplication numerlque \n• \nDaile sur poutres paralleles, 6 travees de 10 m, . .  .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 396,
+    "line_start": 13823,
+    "line_end": 13847,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

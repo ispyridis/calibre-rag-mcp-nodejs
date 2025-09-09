@@ -1,0 +1,17 @@
+{
+  "id": "chunk_702",
+  "text": "et Yc =  1,5 en combinaisons fondamentales. \nLa \nresultante de traction est ega! a Fa = A a/y I Ya puisque toute Ia section Aa de Ia poutrelle \nest sournise \na Ia meme contrainte de traction. \nEn !'absence d'effort normal exterieur, l'egalite Fa= Fe permet de determiner Ia hauteur de \nAafyYc \nbeton com prime y: y -----::--7---::.-::-::-\n-YabeJfJ,85fck \nLa position de Ia resultante de compression est a y I 2 de Ia fibre superieure du beton, celle \nde Ia resultante de traction de l'acier Fa est au centre de gravite Ga de Ia section de Ia poutre, \nsoit \na Ia distance v de Ia fibre superieure de Ia poutre. \nLe bras de levier du couple plastique vaut : z = v + h\n0 \n-0,5 y \nLe moment resistant: MRd =Fa z = Aa/y z I Ya \nPour une poutre symetrique : z = 0,5 h + h\n0 \n-0,5 y \nAxe neutre dans Ia dalle \nDonnees \nPoutre: section A\n8\n, \nhauteur totale h, acier (f ,y\n8\n) \nDaile : epaisseur h\n0\n, largeur effective batt• blton (fck• \"Yc) \nAxe neutre \nA/rYe \n~ho \n(dans Ia dalle) \ny-\n-\"'(\n8\nb\n9\n, 0,85fck \nMoment \nbras de levier : z • v + h\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 702,
+    "line_start": 24773,
+    "line_end": 24816,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

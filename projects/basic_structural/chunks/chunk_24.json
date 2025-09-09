@@ -1,0 +1,17 @@
+{
+  "id": "chunk_24",
+  "text": "Programmer/Designer/ Structural Engineer   : Bienvenido  C. David    Date:  Jan \n19, 1970 PRC NO: 10170 \n \nDESCRIPTION: Cantilever Retaining Wall Design By U.S.D. format \n         \n                                                               \nSUBJECT:  Reinforced Concrete Design (USD ALTERNATIVE 1983 ACI \nCode) \nTITLE: Design Of Cantilever retaining Wall      \n\n258 \n \nCODE NAME: Ret - Wall \n \nMACHINE LANGUAGE : IBM BASIC    COMPUTER: IBM PERSONAL                                                \nProgram steps: 310 \nLIBRARY MODULE: Floppy Disk  PROGRAM NAME: RET - WALL        \nPTR NO: 40589345 at Baguio City 01/12/1987 \n                                                                  \n                                                  DRAWING   FIGURE \n \n \n \n \nREFERENCE TEXTBOOKS: \nFoundation Analysis & \nDesign By Joseph Bowles \nFoundation Design By \nGregory Chebotariof \n \nSoil Mechanics In \nEngineering Practice By \nCharles B. Peck",
+  "metadata": {
+    "book_id": 34880,
+    "title": "BASIC-STRUCTURAL-388457483-Retaining-Wall-Design-Analytical-and-Computer-Methods-By-Ben-David-CE",
+    "authors": "Ben David",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 39295,
+    "chunk_index": 24,
+    "line_start": 1053,
+    "line_end": 1087,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

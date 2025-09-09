@@ -1,0 +1,17 @@
+{
+  "id": "chunk_729",
+  "text": "4 \ndans les clirnats humides (France sauf quart sud-est), \n3 \nw-\n4 \ndans les climats temperes sees (France quart sud-est), \n4  I \no-\n4 \ndans les clirnats chauds et sees, \n5 w-\n4 \ndans Jes clirnats tres sees et desertiques. \n9.6.2. Calcul de la deformation due au retrait \nLe retrait du beton est gene par Ia liaison entre beton et acier de poutre grace aux connec-\nteurs. Appelons Ec le retrait final reel du beton en son c~ntre de gravite (milieu de dalle). \nSoient (Fig.43) : \nF, = effort de compression exerce sur Ia poutre et dil au raccourcissement du beton, applique \nau centre de gravite de Ia dalle, \nEc =module d'Young du beton instantane et Ec 1 3 le module differe, \n708 \nd \nl\ne d'Young \nde l'acier de Ia poutre, \nc \"' mo u , . 3 E I E \n\"\"a fficient d'eqmvalence n = a c \n,. coe d ll \n11 \n_ Jar eur reelle de Ia a e . \nh t -\n1 \ng eur efficace de Ia dalle = Mm (bt ; Lo 14) \nb \n.. arg lh \nelf · du profil de hauteur tota e \nAa\"' aue. d Ia dalle d'epaisseur ho = be!fho .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 729,
+    "line_start": 25489,
+    "line_end": 25525,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

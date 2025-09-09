@@ -1,0 +1,17 @@
+{
+  "id": "chunk_573",
+  "text": "Ecrilure des Donnees en For~al Libre : les Zeros en Fin de Ligne \npeuvenl elre oubl ies \nb, h bo ho <Fin=O>=? 1.50 0.65 0.30 0. IS \nb h \nbo \nho <Fin=O>=? 0 . 8 0.30 0.08 0 .08 \nb \nh \nbo ho <Fin=O>=? 0 \nno \nb h bo ho \nA \nire Moments d' lnerlie <m4> \n(~) \n<m > \n(m > \n<m > \n(~2) \nFlexion Torsion \nI 1.500 \n0.650 \n0.300 0.150 0.3750 0 . 013053 0.004717 \n2 0.800 \n0.300 0.080 0 . 080 0.0816 0 . 000416 0 . 000160 \nListing « INERTORS » \n10 REM Progranune \"INERTORS\" -Calcul des Moments d'Inertie de Flexion et de Torsion \n20 REM de Section Rectangulaire te en Te \n30 REM Henry 1HONIER-Mars 1993 \n40 ON ERROR GOTO 60 \n50GOT070 \n60 PRINT USING\"ErreurU, Ugneii#Uii\";ERR;ERL:STOP \n70 DEF FNTIN(X)• (EXP(2ii\"X)-l)/(EXP(2ii\"X)+ 1) \n80 CAll TEXTFONT(4):CAll TEXTS1ZE(9) ' Propre au Macintosh \n85 DEFDBL A-H.O-Z \n90 PI•ATN(lil)\"4il \n100CLS \n110 DIM U(l5),UMY(l5),B(30),H(30).B0(30).H0(30),AlR(30),XIT(30),XIN(30) \n120 INPU'iVoulez-Vous Entrer les Donnes au Clavier•]. en DATA-2 •\";lET \n130 IF lET-1 THEN 200 \n140 H•O:BO•O:H0-0 \n150READB",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 573,
+    "line_start": 20297,
+    "line_end": 20337,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

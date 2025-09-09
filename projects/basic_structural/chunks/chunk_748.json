@@ -1,0 +1,17 @@
+{
+  "id": "chunk_748",
+  "text": "• 5,36 cm\n2\n1m en travee, que l'on peut disposer en deux lits avec 2,68 cm\n2\n1m filantjusqu'a \nJ'appui (cette valeur est superieure \na 0,66), soit HA 8, s = 0,125 m (= 4,02 cm\n2\n1m), \n• la somme des deux aciers a l'appui 10,30 est superieure a 4,67 cm\n2\nlm OK \nOn verifie bien qu'entre deux connecteurs successifs, i1 passe au moins une barre. \nRemarque \nOn pourrait disposer les connecteurs par paires en les espayant de 25 em au lieu de 12,5 em. \nEn effet, !'aile a une largeur de 300 mm (voir Remarque 3 en art. 9.5 ci-dessus) superieure \na 2,5 d + 2 X 20 = 2,5 X 22 + 2 X 20 = 95 mm. \non aurait ainsi plus de liberte pour le choix des ecartements des aciers transversaux (ecar-\ntements maximum de 25 em au lieu de 12,5 em). \n~ \n5\n~ \n100 \n1L \n100 \n1L\n50\nf HA 10 E = 125 \n12122 s=250 \n00 \n350 \n300 \nFig.45 -Ferrail/age et connecteurs \n9.9. Poutres continues \nLes sollicitations peuvent etre calculees par les methodes habituelles de Ia resistance des",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 748,
+    "line_start": 26281,
+    "line_end": 26315,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

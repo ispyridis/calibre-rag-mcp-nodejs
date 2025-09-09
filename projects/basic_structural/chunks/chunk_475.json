@@ -1,0 +1,17 @@
+{
+  "id": "chunk_475",
+  "text": "UNE (XO.YO)-(Xl,Yl) \n3660 FOR 19•0 \nTO N9 \n3670 xl--.s·rxci9rK9+ xo \n3680 Y l • TY(I9)\"K9+ YO \n3690 LINE -(Xl.Yl) \n3700 NEXT 19 \n3710 LINE -(XO.Yl) \n3720 \nREM LCOPY \n3730 INPUT\"Sulte •;UU:CLS \n3740RETURN \n3750REM-----------------------\n3760 REM Donnees en DATA \n3770 REM: N  . NT -Nbre de Trapezes . Nbre de Vldes + Aciers (FIN•O.O) \n3780 REM: \na  . b  . c (N Fois) en metres \n3790 REM: Type • Nbre . Coeff.. Dis!., a  . b . c (ou r) (NT Fois) en metres \n3800REM \n3810 \nDATA Plancher Alveole 200 mm \n3820 DATA 1,9 \n3830DATA l.l96,l.l96,.2 \n3840 \nDATA 4,6,-1.0.1.0.0725 \n3850 \nDATA l.2.-l.0.0.034,0.D25.0.0l \n3860 \nDATA 1.2.-1,.01 .. 025,.025,.033 \n3870 \nDATA 1,2,-1,.043,.025,.032 .. 013 \n3880 \nDATA 1.2.-1 .. 056,.032 .. 032 .. 012 \n3890 \nDATA 1,2,-1,.068,.032,.018,.013 \n3900 \nDATA l.2.-l .. 08l,.Dl8,.018,.091 \n3910 \nDATA 1.2,-1,172 .. 018.0 .. 014 \n3920 \nDATA 1.2.-1..186.0 .. 01 .. 014 \n3930 \nDATA FIN \n10. DALLES MIXTES BETON \nA BACS COLLABORANTS \n10.1. Generalites",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 475,
+    "line_start": 16760,
+    "line_end": 16805,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

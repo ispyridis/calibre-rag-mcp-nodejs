@@ -1,0 +1,17 @@
+{
+  "id": "chunk_430",
+  "text": "2. Piliers dAngle de Sections Iden tlques (>Bpi2.Hp12) \n3. Piliers de Riv e de Sections Id entlques (>Bpi2.Hp ou Bp•Hp12) \nArt.E.4.0.4 ... 1. Ly 12 <• Lx <• 2·Ly  (Pour tout panneau) \n2. Bpl2 <• Lxol5 ; Bp <• Lyol5 \n3. Hp <• Lxol 5 ; Bp <• Lyol5 \n(Lx o et Lyo  : Dimensions du Panneau d e plus Petite Surface). \nKn(ou \nKs): Coefficient d'Encast:remen t Nord (ou Sud) \nArticule: K• O ,Semi-encast:re: K•0.5 .Encastre: K·1 \n567 \n\nPORTIQUE:Travee lntennediaire \nDONNEES \nHauteur d'Etage Nord: 3.200 m \nHauteur d'Etage Sud : 3.200 m \n:Appui No : Bp : Hp \nI \n:5.250 :0.200 \n2 :0.500 \n:0.500 \n3 :0.500 :0.500 \n4 \n:0.500 \n:0.300 \nEpaisseur Daile: 0.250 m \nLargeur Traverses: \n5.250 m \nHauteur Utile: 0.230 m \nKn \nKs \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n:Travee ou: Portee: Ch.Penn: Ch.Var.: \n:Console :   m : kN/m2 : kN/m2 : \nI \n2 \n3 \n·-----------\n:5.400 \n:5.400 \n:5.400 \n7.63 \n7.63 \n7.63 \n2.50 \n2.50 \n2.50 \n··············································· \n• MOMENTS ENVELOPPE (kNm) • \n······················--······-·············",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 430,
+    "line_start": 15093,
+    "line_end": 15148,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

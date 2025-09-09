@@ -1,0 +1,17 @@
+{
+  "id": "chunk_625",
+  "text": "2630 \nREM ------\n2640 REM Ecriture des Reactions d'Appuis \n2650 LPRINT:LPRINT 'Appuis' :LPRINT\"-' \n2660 FOR JA•1 TO 4 \n2670 LPRINT:LPRINT USING'IIII ';JA; \n2680 IF JA•1 THEN NXY•NX:X$•'x\":U8-0:J7=0:J8•0:Y$•'y' \n2690 IF JA•2 TII£N NXY•NX:X$•'x':U8=LY:J7•0:J8•NX:Y$•'y' \n2700 IF JA•3 THEN NXY•NY:X$•'y\":U8•0:J7=NX:J8•2'NX:Y$-'x' \n2710 IF JA•4 TII£N NXY•NY:X$•'y\":U8•LX:J7=NX:J8•2'NX+NY:Y$•'x' \n2720 FOR J•l TO NXY:LPRINT USING' 1111 ';J;:NEXT:LPRINT \n2730 LPRJNT USING'f.IIIIII';U8;:LPRINT X$;:LPRINT\"•'; \n2740 FOR J•1 TO NXY \n2750 LPRINT USING' U.fiiii';LG(J7+J);:NEXT J:LPRINT \n2760 LPRINT\"(m) V\";Y$; \n2770 FOR J•1 TO NXY \n2780 Ul•VA(J8+J):GOSUB 3040 \n2790 \nLPRINT USING' IIIIII.IIIIf';U1;:NEXT J:LPRINT \n2800 LPRINT\" M';Y$; \n2810 FOR J•l TO NXY \n2820 U1•CA(J8+J):GOSUB 3060 \n2830 \nLPRINT USING' Ull.fiiii';Ul;:NEXT J:LPRINT \n2840 LPR!NT\" R';Y$; \n2850 FOR J•1 TO NXY \n2860 U1•RA(J8+J)/E:GOSUB 3080 \n2870 LPRJNT USING'IIIIf.fiiii';U1;:NEXT J:LPRINT \n2880NEXT JA \n2890RETURN \n2900REM------------------",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 625,
+    "line_start": 22222,
+    "line_end": 22252,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

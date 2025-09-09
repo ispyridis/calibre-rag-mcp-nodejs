@@ -1,0 +1,17 @@
+{
+  "id": "chunk_293",
+  "text": "Nodule d'Voung <NPa> =? 11000 \nCoeficienl de Poisson =? 0 \nSouhailez-Uous Eludier un autre Point? (0ui=1 \n1 \nNon=O>? 0 \nSouhailez-Uous Faire un Autre Calcul (oui=1 non=O> =? 0 \n4.2.4. Resultats sur imprimante \nDALLE REcrANGULAIRE \nLongueur suivant Ox -  a  -8.000 m \nLongueur \nsuivant OY -  b  -4.000 m \nLa Charge repartie p est p lane (trapezoidale dans Jes deux Directions) \nValeur d e \npen 0 -40.00 kN/m2 \nValeur de p en A  -40.00 kN/m2 \nValeur de pen B-0.00 kNjm2 \nConditions d'Appui des Cotes de Longueur a  : \nPour \ny-o (Cote OA) : Enoostre \nPour y-b (Cote BC) : Articule \nE!XIisseur de Ia Daile -0.250 m \nMoctuJe dYoung -11000.0 MPa \nCoeltcient de Poisson -0.00 \nAl:&:isseFJ. x •  4.000 m. Ordonnee y-4.000 m \neche -\n.0.00 mm \nRotation x-0.00 rd/ 1000 \nRotation \ny-1.38 rd/ 1000 \nMoment x  -0.00 KNm/ m \nMoment y  -0.00 KNm/ m \nMoment de Torsion -.0.00 KNm/ m \nEffort Tranchant x  -\n.0.00 KN/ m \nEffort Tranchant y --16.14 KN/ m \n487 \n\nReaction d'appui x  -0.00 KN/m \nReactiond'appui y--17.98 KN/ m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 293,
+    "line_start": 9741,
+    "line_end": 9779,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

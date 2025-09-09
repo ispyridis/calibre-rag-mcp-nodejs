@@ -1,0 +1,17 @@
+{
+  "id": "chunk_157",
+  "text": "Cisaillement \nPar application \nde ]'article A.5.1.2 du BAEL 91, les charges situees a une abscisse a< 1,5h \ndu nude l'appui peuvent: \n-etre negligees si a< 0,5 h, \n-  prises que pour une fraction 2 a I 3 h pour 0,5 h < a < 1,5 h. \nLa charge correspondant au pieu est une charge circulaire situee entre les abscisses (Fig.l6) \nA. etA.+ D. \nFig. 16 -Charges situees pres des appuis. \n417 \n\n4PP \nElle vaut p \n0 \n= -\n2 \navec \nFP = effort repris par le pieu. \nnD \nAI'abscissex,onap(x) = 2p\n0\n) D\n2\n/4-(x-D/2-}..)\n2 \net on integre pour obtenir I' effort tranchant V par : \nMin(l,5h; A.+ D) A.+D \nV = J (2x/ 3h) p (x) dx + ( J p dx) \nM a x (0,5h ; A.) l ,5h \nAinsi pour un poteau de 0,50 m de cote, une charge de 4 MN sur deux pieux de \nD = 0,60m, e = 3 D = 1,80 m, une hauteur minimum h = e I 2 -a I 4  + 0,05 = 0 ,825 m, \nA.= 0,5 (e-a-D)= 0,35 m, on trouve un effort tranchant \n0,95 \nV = J 11,432x)  1,3x -  x\n2\n-\n0,3325dx + 0 = 1,085 MN,soit54% delachargedupieu. \n0,4125",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 157,
+    "line_start": 5095,
+    "line_end": 5132,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_206",
+  "text": "1270 GOSUB 8490 ·Repetition des Donnees \n1280 GOTO 300 \n1290 \nEND \n1300 REM------------------\n1310 REM: Conversion Lecture Format Libre \n1320 FOR 1•0 TO 12 \n1330 U(I)• O \n1340 NEXT I \n1350 n-o \n1360 IF CL$·• OR CL$--THEN 1460 \n1370J• l \n1380 IF lNSTR(J,CL$.' ')•J THEN J•J+ 1:GOTO 1380 \n1390 CL$•RIGHT$(CL$.LEN(CL$)-J+ 1):1-INSTR(l.CL$.' ') \n1400 IF 1•0 THEN MOT$•CL$:GOTO 1420 \n1410 MOT$•LEFT$(CL$,1-l) \n1420 \nIF MOT$··-THEN 1450 \n1430 U(ll)• V AL(MOT$):11•11 + 1 :CL$-RIGHf$(CL$.LEN(CL$)-LEN(MOT$)) \n1440 GOTO 1360 \n1450 FOR 16•11 TO 12:U(I6)•UMY(I6):NEXT I6 \n1460 FOR 16•0 TO 12 \n1470 UMY(I6)•U(I6) \n1480 \nNEXTI6 \n1490 RETURN \n442 \n1S00 REMi-----\n1510 REM Semelle sur 1 Pieu \n1520AH0R•O \n!530 GOSUB 1940 · Dimensions \n1\n540 \nHMJN•TD(l)+ENRA:HCONS•.9'0(1)+ENRA \n1\n550 IF HLU•O THEN H·HCONS:D• H-ENRA \n1\n560 GQSUB 10090 'Verification H \n15\n70 \nppRO•A'B'H'PSPEC \n1\n580 \nGQSUB 3540 'Charges Maxi et Mini \n1\n590 \nGQSUB 3180 • Charges y Compris Po!ds Propre \n1\n600 GOSUB 2440 • Coflrage et Volume \n!610ZS•D \n16\n20 CP!EU•SQR(PI'D(1)112/4)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 206,
+    "line_start": 6772,
+    "line_end": 6823,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

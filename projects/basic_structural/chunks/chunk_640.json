@@ -1,0 +1,17 @@
+{
+  "id": "chunk_640",
+  "text": "= Q a= 91,49 x 2,8 = 256,17 KNm \nd'ou lfv ~ M 1 cr = 256,17 x 10\n3\n1235 = 1 090,1 cm\n3 \nque l'on peut satisfaire avec un IPE 400 lfv =  1 156,5 cm\n3 \nLe moment, y \ncom~ris le poids propre, vaut : \nM  = 256,17 + \npp L 18 = 256,17 + 0,868 X 8,4\n2\n/8 = 263,82 kNm \nLa contrainte de l'acier = M vI I  = 263,82 X 10\n3 \nI 1 156,3 = 228,2 MPa < 235 OK \nEt la fleche : \n! = 23 R' a\n3 \nI (24 E I) + 5 pp L \n4 \nI (384 E I) \n= (23 \nX 61,62 X 2,8\n3\n124.+ 5 X 0,651 X 8,4\n4\n1 384] 10\n8\n/ \n(210 000 X 23 130) \n= 26,69 + 0,87 = 27,56 mm, soit 11 305° de Ia portee OK \n6.4. Programme « PLANCM » \nCe programme determine les profiles d'un plancher en construction metallique a partir \nd'une liste de profiles normalises decrits en DATA en fin de programme. Cette liste peut \netre modifiee ou completee. \nLes charges exterieures peuvent etre des charges concentrees ou trapezoldales partielles \n(done egalement reparties uniformes totales \nou partielles). \nLes charges apportees par d'autres poutres du plancher sont calculees automatiquement.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 640,
+    "line_start": 22735,
+    "line_end": 22774,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

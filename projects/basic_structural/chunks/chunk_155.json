@@ -1,0 +1,17 @@
+{
+  "id": "chunk_155",
+  "text": "28 \n= 25 MPa, soit crb = 0,8fc\n28 \nI Yb = 13,33 MPa) \nz = I ,3 (e I 2 -a I 4) = I,OI m \nLe coefficient I,3 correspond a un angle de bielle de 52,4°, valeur comprise entre 52° et \n54°. Nous avons remplace 1,4 de Blevot par I,3 pour tenir compte du fait que Ia hauteur est \ncalculee avec z et non d. On trouve alors des hauteurs totales de semelles comparables a \ncelles obtenues par Ia methode BLEVOT-FREMY. \nEffort \nde traction du tirant : \nT \n-Pe( 1 !!__J -3 x 1,8 (1 0,5) = 1,151 MN \n-4z -2e -4 x 1,01 -  3,6 \no = T I (2bcrb) = I,1511 (2 x 0,50 x 13,33) = 0,09 m d'ou d = z + o = 1,10 m \nSi I' on adoptait Ia hauteur BLEVOT-FREMY de 1,085 m, ]'effort de traction deviendrait \n1,151 \nx 1,10 I 1,085 = I,167 MN, valeur voisine de celles trouvees par BLEVOT \n(1,232 MN) et FREMY (1,212 MN, soit a moins de 4% pres). \nVerification \nde Ia contrainte de compression de Ia bielle \nLa contrainte de compression, sous le poteau, dans Ia bielle relative au pieu i est egale a \nabc= Fp; 1 (a b sin\n2 \n8J",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 155,
+    "line_start": 5048,
+    "line_end": 5072,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

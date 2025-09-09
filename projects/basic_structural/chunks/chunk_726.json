@@ -1,0 +1,17 @@
+{
+  "id": "chunk_726",
+  "text": "Pour une travee isostatique et des charges reparttes urn. orm~! ~ ctsat . _ \n2 \n't \nIe double du cisaillement moyen (effort tranchant vartant.h~earr~m~~t). ~max-.m· en \nD 'a pres Ie BAEL 91, ce cisaillement maximum 'tmax dmt etre. ~eneur a 0,20 fc, I 'Yb \nfissuration peu prejudiciable (ce qui est tres souvent Ie cas en batunent). \n707 \n\nPour les batiments a charge d'exploitation moderee (Art. B.6.7.2), on verifiera que Ie \ncisaillement moyen 'tm ne depasse pas 0,10.fc\n28 \n(ou 0,05.fc\n28\nlorsqu'il y a reprise de beton-\nnage verticale). \nD \n'a pres I 'Eurocode 2, le cisaillement moyen 'tm do it etre inferieur a 0,20 fc~r. I 'Yc· \nDes aciers de liaison de beton arme horizontaux, perpendiculaires a l'axe de Ia poutre doi-\nvent \netre disposes dans Ia dalle pour reprendre ce cisaillement. \nPour le BAEL 91, la section par unite de longueur est donnee par As I s = 't h\n0 \n'Ys I fe. Leur \nsection varie selon l'effort tranchant.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 726,
+    "line_start": 25427,
+    "line_end": 25450,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

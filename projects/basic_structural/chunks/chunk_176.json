@@ -1,0 +1,17 @@
+{
+  "id": "chunk_176",
+  "text": "Pour une semelle carree, \non obtient Tci = 0,707 T;. \n• \nCerces et medianes (Fig.29b) \nUne partie notable des efforts des bielles (fraction ycomprise entre 50% et 65 %) peut etre \nreprise par Jes cerces, le complement (1 -y) etant a reprendre par les aciers en position \nmediane. \nLa section d'acier des cerces vaut alors Ac = y Max[Tc\n1 \n; \nTc2; Tc3; Tc4l I crs \nLa section des aciers en position mediane Amn = (1 -y) Max[T\n1 \n; \nT3] I crs \netAm24 = (1-y) Max[T2; T4] I crs. \nCas particulier. Pour des semelles carrees, soumises a une charge Pen pied de poteau, sans \nmoment, \non trouve Tc = 0,707 T et: \nAc = Y ~: ( 1 -;e J I cr s pour Jes aciers de cerces et \nA\n9 \n= 2,4 ( 1 -y) ~: ( 1 -;e J I cr s pour Jes aciers de quadriilage. \n429 \n\nHauteur o de Ia bielle horizontale superieure : \no =Max [T\n1\n; \nT\n2\n; \nT\n3\n; \nT\n4\n) \nI (2 crb J;;b) \nHauteur utile d = z + o et hauteur totale h = d + 0,05 m \nEXEMPLE: Soit une semelle sur quatre pieux de 0 60 m de diametre d' · \nd' · rtant . d ' ,   tsposes au sommet",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 176,
+    "line_start": 5890,
+    "line_end": 5931,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

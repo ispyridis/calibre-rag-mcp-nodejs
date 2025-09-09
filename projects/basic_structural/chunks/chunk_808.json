@@ -1,0 +1,17 @@
+{
+  "id": "chunk_808",
+  "text": "Complexe acoustique \n(en option, \nvo•r ci-dessus) \nFig. 56 -Procede Paris-Ouest de piancher mixte bois-beton \nLes portees sont de 2 m a 12 m. \nLa dalle beton est coulee sur des panneaux en bois qui peuvent comporter un complexe \nacoustique. \nLa s tabilite au feu est d'une derni-heure pour une epaisseur de poutre de 110 mm et de une \nheure pour 135 mm. \nLe calcul est effectue en considerant le beton comme resistant a Ia seule compression avec \nun coefficient d'equivalence dependant des modules d'Young des deux materiaux qui \nvarient tous les deux selon Ia duree de chargement. \n11. CALCUL DE LAFLECHE D'UN PLANCHER \nLe calcul d'un plancher est effectue pour chaque element du plancher. \nAinsi, Ia fleche totale au milieu d'une dalle appuyee sur deux cotes est egale a Ia fleche de \nIa dalle proprement dite, augmentee de Ia fleche des poutres qui Ia supportent. \nOn distingucra le cas des dalles ou poutres en materiau non fissure (acier, aluminium, beton",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 808,
+    "line_start": 29070,
+    "line_end": 29086,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

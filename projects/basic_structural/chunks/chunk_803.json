@@ -1,0 +1,17 @@
+{
+  "id": "chunk_803",
+  "text": "( ) Pour les bo1s mass1fs qUI sont poses ll une hum1d1te proche de Ia saturation, et sont dest1nes ll secher sur place \nIa valeur de kdef doit normalement litre augmentee de 1 ,0. ' \n( \n.. ) Ne peuvent litre utilises en classe de service 2. \n10.4.3. Verification de l'effort tranchant en ELU \nPour des poutres non entaillees, on verifiera : 'td = 1,5 VI (b h) 5,fv.d \n10.5. Exemple numerique \nSoit une poutre de couverture en lamelle co lie d'un ensemble commercial de 20m deportee \nentre axes d'appuis, recevant les charges suivantes: \n-\netancheite multicouche \n-  panneau de particules de bois \n-  solivage et pannes \n-  isolation thermique \n-  faux plafond \nTotal hors poids propre \n= \n742 \n0,12 kNim\n2 \n0,16 kNim\n2 \n0,22 kNim\n2 \n0,07 kNim\n2 \n0,07 kNim\n2 \n0,64 kNim\n2 \nPour un espacement de 6 m, on trouve une charge permanente hors poids propre au metre \nJineaire de 0,64 x  6 = 3,84 kNim, que nous arrondissons a 3,9 kNim pour tenir compte du \npoids propre de \nIa poutre.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 803,
+    "line_start": 28905,
+    "line_end": 28938,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

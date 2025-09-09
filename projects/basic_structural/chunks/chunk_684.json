@@ -1,0 +1,17 @@
+{
+  "id": "chunk_684",
+  "text": "28 \n= 30 MPa etAs = 5,86 cm\n2\n, les contraintes. \nsuiva?tes : . , . . \ncr'bt = 15,08 MPa et G'st = 320,45 MPa, ce qut convtent, car irtfen~~ a 0,6fc28 = 17 MPa. \nNous retiendrons done la valeur \nAs = 5,86 cm\n2 \navec un beton de reststance fc2s = 25 MPa \npour la predalle. \nPredalle seule sans charge de chantier \nM\n1 \n= (g\n1 \n+ 8\n2\n) \nL\n2\n18 = 7,68 kNmlm . . \nFibre neutre x\n1 \n= 0,017144 m, Ia me me valeur que precedemment car meme sectiOn d 'acter \nMoment d'inertie: \nII = 7,9774 w-\n6 \nm\n4 \ncrbl = M\n1 \nx\n1\n1 I\n1 \n= 16,50 MPa \n<rst = n\n1 \nM\n1 \n(d\n1 \n-\nx\n1\n) \nI I\n1 \n= 241,42 MPa \nDaile \nentiere avec charges d'exploitation q\n2 \nde courte duree \nM2 = q\n2 \nL\n2\n18 = 2,5 kNmflm \nn = 6,218 \n<rb\n2 \n= 2,69 Mpa \n<rs2 = 65,38 MPa \ncrs = <rst +<rs2 = 241,42 + 65,38 = 306,80 MPa \n691 \n\nDaile entiere avec charges d'exploitation q\n2 \nde longue dun!e \nM\n2 \n= q\n2 \nL\n2\n/8 = 2,5 kNm//m \nn \n= 3 x 6,218 = 18,654 \ncrb\n2 \n= 1,76 Mpa \ncrs2 = 68,34 MPa \ncrs = crs\n1 \n+crs2 = 241,42 + 68,34 = 309,76 MPa < 434,8 MPa OK \n8.4.4. Effet du fluage \nNous ferons les hypotheses suivantes :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 684,
+    "line_start": 24159,
+    "line_end": 24246,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

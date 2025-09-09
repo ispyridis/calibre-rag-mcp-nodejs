@@ -1,0 +1,17 @@
+{
+  "id": "chunk_429",
+  "text": "Aut~e Portlque <Oui=l Non=O>=? 0 \n566 \nb!J \n8.5.4. Resultats \nptancher haul rez<ie-chaussee \n....................................................................................................................................................... \n0 PLANCHER DAllE 0 \n0 MOMENTS ENVELOPPE . SECTIONS d'ACIER 0 \n(Vue en Plan :Portique Decoupe seton BAEL 91) \n1--Lx---1 \nI \nl---l1··--------------------rt------------l \nI -\nI I \nLy I \n1----l---+------------\n1 ! I \nI I \nI -- I \nI 1---l\"l••••·••l••••••••••••••l•t••!Bp•••• \nB -I -I \nI 1-1 \nI Ly2 Hp \nI I \nI I I \n1----+---1-----------\nATTENTION: Domaine d'Utillsation du Prograrrune. BAEL 91 \n................. --------------------\nArt. E.4.0.2.l.Piliers lnterieurs Iden tiques (Bp ·Hp). \n2. Piliers dAngle de Sections Iden tlques (>Bpi2.Hp12) \n3. Piliers de Riv e de Sections Id entlques (>Bpi2.Hp ou Bp•Hp12) \nArt.E.4.0.4 ... 1. Ly 12 <• Lx <• 2·Ly  (Pour tout panneau) \n2. Bpl2 <• Lxol5 ; Bp <• Lyol5 \n3. Hp <• Lxol 5 ; Bp <• Lyol5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 429,
+    "line_start": 15064,
+    "line_end": 15097,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

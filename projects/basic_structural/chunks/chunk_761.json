@@ -1,0 +1,17 @@
+{
+  "id": "chunk_761",
+  "text": "235 MPa. Bien que le DAN (document d'application nationale) de l'EC4 nous autorise a \nutiliser un coefficient (provisoirement) \"fa= 1,00 au lieu de 1,10, nous conserverons cette \nderniere valeur qui est celle \nde I'EC4, version europeenne. \nLa precontrainte Pest exercee par deux cables 3 T15 S situes de part et d'autre de !'arne de \nIa poutre. En admettant qu'apres pertes, Ia contrainte finale dans l'acier des cables est de \n1 \n200 MPa, pour une section de 6 x 150 mm\n2\n, \nI' effort P vaut: 1200 x 900 w-\n6 \n= 1,08 MN. \nLe cable sera excentre de (Fig.52) : \nea = + 0,23 m sur appuis, \ne\n1 \n=-0,23 m dans le tiers central des travees de rive, \ne\n2 \n=-0,19 m dans le tiers central de Ia travee centrale, \n0,23 0,23 \n14,500 \n;;I' \n14,500 \n14,500 \nFig. 52-Excentricites du cable de precontrainte \n8\n1 \net 8\n2 \nrepresentent les poids propre de Ia poutre et de Ia dalle \n8t = 156 cm\n2 \n10-\n4 \nX 77 kNfm\n3 \n= 1,201 kN/m \n8\n2 \n= 24,5 kN/m\n3 \nx 0,10 m x 3,50 m = 8,575 kN/m \n723 \n\nLa charge d'exploitation vaut: q = 10 kN/m2 X 3,5 = 35 kN/m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 761,
+    "line_start": 26623,
+    "line_end": 26669,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

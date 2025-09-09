@@ -1,0 +1,17 @@
+{
+  "id": "chunk_236",
+  "text": "8020 \nIF NP•4 THEN LPR!NT TAB(20);:LPR1NT USING\"##.#II\";Dl(KN.4);:LPR1NT TAB(67);:LPRINT \nUSING\"\nIIU# #U##\";SIGPIEU(4);PM(4) \n8030 \nIF NP•3 THEN LPRINT USING\" C•##.ll## Cl•##.##ll C2•##.### C3•##.#11# m';C;Cl;C2;C3 \n8040 AINFX(KN)•AINFX \n8050 A!NFY(KN)•A!NFY \n8060 ACERC(KN)• ACERC \n8070 ASUPX(KN)•ASUPX:ASUPY(KN)•ASUPY:AHOR(KN)· AHOR \n8080RETURN \n~REMI--------------\n8100 REM Titre Metre \n8110 LPRlNT:LPR!NT\"METRE\":LPR!NT\"••••=\":LPRlNT \"Nom des Nbre  Nbre SEMELLE (L UNITE)\" \n8120 LPRINT\"Semelles \nSem. Pieux BETON ACIER COFFRAGE DENSITF \n8130 LPR!NT\" \nm3 kg m2 kg/m3\" \n8140RETURN \n8150 \nREM---------------\n8160 REM Tableau des Aciers par Diametres \n8170 LPRINT:LPRINT\"TABLEAU DES DIAMETRES\":LPRINT\"·------\n8180 U2•0:LPRINT\"Diametre\"; \n8190 \nFOR I•! TO 10:LPRINT USING\" 11###11 \";D!O(I)\"IOOO; :NEXT I \n8200 LPRINT:LPRINT\"Longueur\"; \n8210 FOR I• \nI TO 10:LPRINT USING\" ####.#\";XL(l);:NEXT I \n8220 LPRINT:LPR!NT\" Poids\"; \n8230 \nFOR I• ! TO 10 \n8240 \nU1• Dl0(!)112\"PI/4\"7850\"XL(l):U2•U2+Ul \n8250 LPRINT USING\"  ####.II\";UI; :NEXT I",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 236,
+    "line_start": 7681,
+    "line_end": 7715,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

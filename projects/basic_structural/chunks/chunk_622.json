@@ -1,0 +1,17 @@
+{
+  "id": "chunk_622",
+  "text": "2070 FOR 1•1 TO NX'NY \n2080 IF P(I)• O THEN 2100 \n2090 LPRJNT USING'Noeud 1111, Charge • 111111.11111111 kN\";I;P(I) \n2100 \nNEXT I \n2110 LPRINT \n2120RETURN \n2130 REM-------------\n2140 REM Ecriture des Resultats \n2150 LPRJNT:LPRJN'I\"'RESULTATS':LPRJNT'--' \n2160 VMA•O:CMA=O:RMA• O:FMA• O \n2170 LPRINT'no \n-Numero du Noeud' \n2180 LPRINrvx-Effort Tranchant suivant Lx en leN' \n2190 LPRINT'Vy-Effort TrancJ:ant suivant Ly en leN\" \n2200 LPRINT'Mx -Moment suivant Lx en kNm' \n2210 LPRINT'My-Moment suivant Ly en kNm' \n2220 LPRIN'I\"'rx -  Rotation suivant Lx en milliemes de radian' \n2230 LPRJNT'ry -  Rotation suivant Ly en milliemes de radian' \n2240 LPRINT'fx -  Fleche suivant Lx en millimetres' \n2250 LPRJN'I\"'fy-Fleche suivant Ly en millimetres':LPRINT:LPRINT'Noeuds':LPRJN'I\"'-__!' \n2260LPR1N'I\"' ' ;:FORI•! TONX:LPRJNTUSING' 1111 ';!;:NEXT I \n2270 LPRINT:LPRINT' x•'· \n2280 Ul•O:U2=0 \n2290 FOR 1• 1 TO NX \n2300 LPRINT USING' II#.IIIIII';LG(I);:NEXT I \n2310 LPRINT \n2320 FOR 1• 1 TO NY \n2330 LPRINT:LPRINT' no•';",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 622,
+    "line_start": 22161,
+    "line_end": 22189,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_248",
+  "text": "10960 REM : T(l) et F(l) pour 2 Pieux \n10970 T(l)•ljTAN(Tii(I)):F(!)•T(I) \n10980 T(2)•1jTAN(Tii(2)):F(2)-T(2) \n10990 RETURN \n11000 REM Donnees de Base: Diametres des Barres. Diametres des Mandrins de Cinlrage \n11010 DATA .006 .. 008,.Dl0,.012,.014 .. 016 .. 020,.025 . . 032,.040 \n11020 DATA .07,.07,.10,.10,.15 .. 15,.20,.25,.30 . .40 \n11030 \nDATA .04,.05,.07,.07,.10,.15 \n11040REM··-------------·········-······----------------------------\n11050 REM -ECRIRE LES DONNEES CI-APRES-\n11060 DATA 500,25,0 \n11070 DATA Batiment A \n11080 DATA 2 \n11090 DATA 524 \n11100 DATA 4,0.5,0.5.0.6.0,0,0,0,0,0 \n11110 \nDATA 3,0,0 \nll120DATAO \n11130 DATA 0 \n11140 \nDATA 525 \n11150 DATA 1,0.5,0.5,0.6,0,0,0,0.0 ,0 \n11160 \nDATA 3,0.4.0 \nll170DATAO \n11180 DATA 0 \n11190 \nDATA F \n11200 DATA Batiment A \n11210DATA4 \n11220 DATA 544 \n11230 \nDATA 2.0.7.0.7.0.6,0.0,0,0,0,0.0,0 \n11240 \nDATA 7,0,0 \n11250DATAO \n11260DATAO \n11270DATAF \n11280 DATA FIN \n459 \n\n10. LONGRINES \nLes longrines sont des poutres, en general en beton arrne, qui sont coulees sur le sol et qui",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 248,
+    "line_start": 8093,
+    "line_end": 8136,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

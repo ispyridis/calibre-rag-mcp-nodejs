@@ -1,0 +1,17 @@
+{
+  "id": "chunk_270",
+  "text": "tant constant qui est fonction de Ia quantile d'acier traversant Ia fissure. \n2.2. Dalles rectangulaires portant \ndans nne seule direction(« dite dalles sur deux appuis >>) \nUne dalle rectangulaire est definie par son epaisseur h, sa longueur L, sa largeur b. \nUne dalle est dite « sur deux appuis » Jorsque le moment de flexion dans une direction est \npreponderant par rapport a celui de I' autre direction. Les anglo-saxons appellent ce type de \ndalles : \n« one-way slab ». \nPour une poutre rectangulaire b x h sur deux appuis simples, soumise a un chargement \nperpendiculaire \na Ia face superieure, Ia fibre superieure a rni-travee est comprimee dans le \nsens longitudinal; elle \nse raccourcit dee= crb 1 Eb sous l'action de Ia contrainte de com-\npression \ncrb. \nOn observe un gonflement transversal egal a v e (Fig.5), v represente le coefficient de Pois-\nson que \n!'on peut prendre ega! a 0,2 pour un beton non fissure. \n472 \nFig. 5 -Deformations de Ia section transversale d'une poutre",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 270,
+    "line_start": 8691,
+    "line_end": 8710,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

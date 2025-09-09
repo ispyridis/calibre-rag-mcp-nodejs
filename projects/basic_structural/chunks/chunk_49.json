@@ -1,0 +1,17 @@
+{
+  "id": "chunk_49",
+  "text": "8. PIEUX SOUMIS A UN EFFORT HORIZONTAL \nENTtTE \nLes pieux peuvent avoir a reprendre des efforts horizontaux dus au vent, aux actions sisrni-\nques \nou a des reactions horizontales en pied de poteau (par exemple l'action des charges \npermanentes sur Ia traverse d'un portique). \nOn considere le pieu comme une poutre sur sol elastique de largeur B (voir chapitre 4, \narticle 9). \nLe probleme se complique en general du fait que les ClJfacteristiques du sol sont variables \nsuivant les differentes couches de terrain (modules de \nreaction k variables). \nLes conditions en tete sont en general : \n- articule \nen tete lorsque le pieu est seul dans Ia direction de I' effort : semelle sur un pieu ou \nde deux pieux alignes dans le sens perpendiculaire a I' effort ; \n370 \n- encastre en tete pour les semelles sur trois ou quatre pieux, ou encore pour les semelles \nsur deux pieux dont I' axe d'alignement est parallele a I' effort.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 49,
+    "line_start": 1464,
+    "line_end": 1481,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

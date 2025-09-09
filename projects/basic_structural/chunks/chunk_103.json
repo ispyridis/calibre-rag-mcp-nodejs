@@ -1,0 +1,17 @@
+{
+  "id": "chunk_103",
+  "text": "4580 Kl=2 \n4590 IF SYM= 1 THEN 4860 \n4600 IZ-5 'Section Entierement Comprirne Pivot 3' \n4610 IF IMPR<3 AND SORTI-2 THEN PRlNT:PRINISection Entierement Comprirnee Pivot 3\" \n4620 IF IMPR> I AND SORTI=2 THEN LPRINT:LPRINT'Section Entierement Comprirnee Pivot 3\" \n4630 IF SORTI- 2 THEN GOSUB 9560' Ecriture Tableaux \n4640 AD1=0:AD2=D5 \n4650 \nGOSUB 5190 \n4660 IZ•6 ' Section Partiellement Tendue Pivot 2' \n4670 IF IMPR<3 AND SORTI•2 THEN PRINT:PRINISection Partiellement Tendue Pivot 2'\" \n4680 IF IMPR> I AND SORTI•2 THEN LPRINT:LPRINT'Section Partiellement Tendue Pivot 2\" \n4690 IF SORTI-2 THEN GOSUB 9560' Ecriture Tableaux \n4700 E2•D2 \n4710 ADI=Dl :AD2•D(I)/HT\"D2 \n4720 GOSUB 5270 \n4730 IZ•7 'Section Partiellement Tendue Pivot l'B \n4740 IF IMPR<3 AND SORTI•2 THEN PRINT:PRINISection Partiellement Tendue Pivot I'B' \n394 \n4750 \nIF IMPR> I AND SORTI-2 THEN LPRINT:LPRJNT\"Sect::on Partiellement Tendue Pivot I 'B' \n47\n60 IF SORTI•2 THEN GOSUB 9560 ' Ecriture Tableaux \n477\n0 \nADI•O:AD2•D2:E1-DI \n47",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 103,
+    "line_start": 3304,
+    "line_end": 3330,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

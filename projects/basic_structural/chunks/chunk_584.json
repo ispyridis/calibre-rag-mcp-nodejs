@@ -1,0 +1,17 @@
+{
+  "id": "chunk_584",
+  "text": "= 1,5 kNim \nPortee entre nus L = 7,44 m \nHauteur totale \nh = 0,54 m \nHauteur utile \nd = 0,54 -0,05 = 0,49 m. \nCe qui correspond a un enrobage de 15 mm, un cadre de 6 mm, deux lits d'aciers de 14 mm \nsepares de 20 mm, soit 45 mm arrondis a 50 mm). \nMoment isostatique \nM\n0 \n= (1,35 g + 1,5 q) L\n2\n18 = 67,8 kNm = 0,0678 MNm \nmoment reduit J..l = M\n0 \nI (b\n0 \ntf-crbu) = 0,06781 {0,20 X 0,49\n2 \nX 14,17) = 0,10 < 0,37 \ndone cr\" = 435 MPa \nbras de levier \nz = 0,5 d (1 + J  t -2j..l) = 0,464 m \nsection \nd'acier en travee As= M\n0 \nI (z cru) = 0,06781 (0,464 X 435) 10\n4 \n= 3,36 cm\n2\n• \nLa poutrelle sera done posee sans etai. \nFlexion ELS en construction \nNous ne verifierons que la contrainte de compression du beton du fait que la fissuration est \npeu prejudiciable. \nM \n= (g + q) L\n2 \nI 8 = (5,59 + 1,5) 7,44\n2\n18 = 49,1 kNm = 0,0491 MNm \nmoment reduit ~ = M 1 (b\n0 \nJl) = 0,04911 (0,2 x 0,49\n2\n) \n= 1,02 < 3 MPa OK \nEffort tranchant en phase de construction \nV\" = (1,35 g + 1,5 q) Ll 2 = 36,5 kN = 0,0365 MN \nCisaillement \n1:\" = V u I (b\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 584,
+    "line_start": 20689,
+    "line_end": 20741,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_459",
+  "text": "Type, Nbre, Coef., d, r <ou a , b ,   h> =? 1  2 -1 0 . 056 0 . 032 0 . 032 0.012 \nType,Nbre, Coef., d, r <ou a , b, h ) •? 1  2 -1 0 . 068 0.032 0 . 018 0.013 \nType,Nbre, Coef. , d, r (ou a, b , h )  =? 1  2 -1 0~81 0 .018 0 .018 0 . 091 \nType,\nNbre, Coef., d , r <ou a , b, h> =? 1  2 -  1 0 .172 0 .018 0 0 . 014 \nType,Nbre,   Coef. ,   d, r <ou a , b , h> =? 1  2 -1 0 . 186 0 0 . 01 0 . 014 \nUoulez-Uous Plus de Decimales : Oui• 1, Non•O •? 0 \nSui le ? \n581 \n\n0 \nCereMet \nSui le ? \nc \n9.5.4. Resultats \nP1ancher Alveo1e 200 rrun \nDONNEES \nTrapezes: \nNo a b \nh s \nm m m m2 \n1 1.196 1.196 \n0.200 0.2392 \nAciers \nou Vldes : \nNo \nType \nNbre CoeU Dis! a b c Alre \n(OUr) \nen metres m2 \n1 Cercle 6 \n-1.0 \n0. 1000 0.0725 0.016513 \n2 Trapeze 2 -1.0 0.0000 0.0340 0.0250 0 .0100 \n0 .000295 \n3 \nTrapeze \n2 -1.0 0.0100 0.0250 0.0250 0 .0330 0.000825 \n4 Trapeze \n2 -1.0 \n0.0430 \n0.0250 0 .0320 0.0130 0.000371 \n5 \nTrapeze \n2 -1.0 0.0560 0.0320 0.0320 0.0120 0 .000384 \n6 Trapeze \n2 -1.0 0.0680 0.0320 0.0180 0 .0130 0.000325 \n7 Trapeze",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 459,
+    "line_start": 16232,
+    "line_end": 16279,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

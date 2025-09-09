@@ -1,0 +1,17 @@
+{
+  "id": "chunk_408",
+  "text": "intermediaire \nPanneau \nde rive \nFig. 68 -Repartition des moments entre bandes sur appuis et bandes en travee \n0,40 O,l4 0,1.0 0,24 I \nO,.t.D r--O-to---,__0,..,..)8 _ _r--P-,J-O---,__O_,_JI.,....--cq \nRIVE SUPPORTEE \nFig. 69 -Rives en porte-a-faux -Repartition des moments \n553 \n\n8.3.5. Verification ti l'effort tranchant \nOn procede a une verification de !'effort tranchant au droit des poteaux et dans les deux \ndirections. \nOn admet de prendre Ia moitie de !'effort tranchant dans chaque direction. Ainsi, au \nnu du poteau suivant \nIa coupe II (Fig.70), !'effort tranchant, pour une charge repartie \nw~: ' \nV = 0,5 p (Lx I 2  -a I 2) (Lyt I 2 + Ly2 I 2) \nFig. 70-Ca/cu/ de /'effort tranchant \nLes Regles BAEL majorent legerement cette valeur, du fait du caractere approche de \nIa methode, en ajoutant Ia longueur b a l'interieur de Ia derniere parenthese pour don-\nner : \nV\"ou = (Lx-a) (Lyl + Ly2 + 2 b) I 8 \nLa verification est rea Iisee si V\"ou $ 0,05 fc\n2\ns (b + h) d I Yb",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 408,
+    "line_start": 14179,
+    "line_end": 14204,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

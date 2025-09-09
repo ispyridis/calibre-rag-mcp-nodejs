@@ -1,0 +1,17 @@
+{
+  "id": "chunk_606",
+  "text": "b I h (voir en 4-3-2 ci-dessus). \nLe module d'elasticite transversale: \nE \nG = \n2 \n( \n1 \n+ v) pour v = 0 \nsoit 2 G J = ~ E b h\n3 \n= 12 k\n2 \nE I et \naT aT \nro3 = 2GJ = 12k\n2\nEI · \nL'egalisation des rotations donne Ia relation suivante: \nro \n1 \n-\nro\n2 \n= ro\n3 \nso it \nPa\n2 \nTa Ta \n36EI -6EI = 12k\n2\nEI \n658 \n[ \nk \n. _ Pa __ \n2\n_ \net le moment maximum a  mi-travee vaut : \nso1t T -3 2k\n2 \n+ 1 \nP \n1 pa\n2 \n1 \nPa a __ ---soit M = p a\n2 \n128 8 pour k\n2 \n= 0,3 et le moment \nM == 6 -T = 6 2k\n2 \n+ 1 -18 2k\n2 \n+ 1 ' \n·t' de Jargeur en divisant par a I 3 et en rempla~t P par pa\n2 \nI 9 \nm par uru e ' \npa\n2 \n__ \n1\n_ oit \nm = p a2 128,8 pour k\n2 \n= 0,3 au lieu de p a\n2\n/18 si !'on ne tient pas \nm == 18 2~ + 1 s .  . , , . , , , . \nd \nI \n·  · tance ala torsion. Le moment est d1v1se par 1,6. C est lorn d  etre neghgea-\ncompte e  a reslS \nble. \nd, · teur de 28 8 valeur proche de 27 7 obtenu par Ia methode elastique. \nOn trouve un enomma •  • ' . \nRemarque \n'comparaison des \nDaile pleine Plancher-calsson \nmoments d'inertie de \ntorsion d'un plancher-\nepaisseur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 606,
+    "line_start": 21364,
+    "line_end": 21447,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

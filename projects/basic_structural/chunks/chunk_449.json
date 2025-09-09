@@ -1,0 +1,17 @@
+{
+  "id": "chunk_449",
+  "text": "1 \nP\n1\ne\n01 \n• • \n~-( \n11 \nv') \n1 \n~ cr ct = 2/3 fcj (en fibre mferteure) \navec: \nP\n1\n= 0,9 P\n0 \nfci = 30 MPa, resistance du beton obtenue lors de Ia de-tension \n.ft.= 0,06fcj + 0,6 = 2,4 MPa (valable pour/,i ~ 60 MPa) \ng. \nSOlt \n1 -1,5/,j -1,5 X 2,4 \np <-= \no -0,9 11 S\n1 \n+ e\n01 \n(1/ v) \n1 \n0,9 (1 I 0,013205 -0,06743 I 0,0063499) \nP\n0\n~ 1,360MN \n1 213 fcj 213 X 30 \np ~-I = = 1,23MN \no 0,9 1 IS \n1 \n-e ol (II v ) \n1 \n1 I 0,13205 + 0,067 43 I 0,0064873 \nEn exploitation \nLe diagramrne des contraintes est represent~ sur Ia figure 83 \nroc \nD + l+1 :f \n_P_ Peo ~ \n~ I/'IY l~ ~ \nFig.83-Dlagramme des contraintes en exploitation \nOn devra verifier Ies deux conditions en combinaisons rares : \np Pe\n0\n+Mg+Mq \nS + (Ifv) ~ crc = 0,6fc\n28 \n(en fibre superieure) \net \np \ns \nPe\n0\n+Mg+Mq ... \n-----:-:::-:--:.,---> cr = -!.\n28 \n(en zone d'enrobage, face infeneure) \n(1/ v') I -t t \n575 \n\navec: \nP = 0,8 P\n0 \nfc\n28 \n= 25 MPa, resistance minimum des betons de dalle prefabriquee et de beton coule en \nplace, \nlas = 0,06 fczs + 0,6 = 2,1 MPa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 449,
+    "line_start": 15804,
+    "line_end": 15876,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

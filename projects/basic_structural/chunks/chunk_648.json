@@ -1,0 +1,17 @@
+{
+  "id": "chunk_648",
+  "text": "pi , p2 , at , a2 , coef <kN/~ et ~> =? 0.56,0.56,0,2.8, 1.333 \nNo~,Nbre,Profi I (ou X,P,< ... ,> ... ,I ... ,H ... ) et Portee(~)=? P2,4,X,g.6 \nNb.Ch.Conc. ,   Nb.Ch .Trop. =? 5,0 \nCharge <kN> <ou Nu~ero da Poutre +G ou +D>, Abscisse <~>, Coef.Pond.=? P3G, 1.6,0 \nCharge <kN> <ou Nu~ero de Poutre +G ou +D), Abscisse (~), Coef.Pond.•? P3G,3.2,0 \nCharge (kN> (ou Nu~ero de Poutre +0 ou +D), Absclsse <~>, Coef.Pond.=? P3G,4.8,0 \nCharge <kN> <ou Nu~ero de Poutre +G ou +D), Abscisse <~>, Coef.Pond.=? P3G,6.4,0 \nCharge <kN) (ou Nu~ero de Poutre +G ou +D), Abscisse (~), Coef.Pond.•? P3G,8,0 \nPLRNCM \nNo~,Nbre,Profi I <ou X,P,< ... ,> ... ,I ... ,H ... ) et Portee<~>=? P1,2,P,8.4 \nNb.Ch.Conc. , Nb.Ch.Trap.   =? 2,0 \nCharge (kN) <ou Nu~ero de Poutre +G ou +D), Abscisse <~>, Coef.Pond. =? P2G,2.8,0 \nCharge <kN) <ou Nu~ero de Poutre +G ou +D), Abscisse (~), Coef.Pond.=? P2G,5.6,0 \n7777777777777777777777777777777777777777777777777777777777777777777777777777777 \nNbre Choix Long. Nc Nt \nNOM ... =P3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 648,
+    "line_start": 22970,
+    "line_end": 22985,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

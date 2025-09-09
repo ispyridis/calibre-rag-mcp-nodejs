@@ -1,0 +1,17 @@
+{
+  "id": "chunk_332",
+  "text": "Fig.38-Daile carree \n513 \n\nRemarque. Les armatures ne sont generalement pas \ndisposees perpendiculairement a Ia Jigne de rupture \n(Fig.39). \nPour des armatures unitaires Asx (cm\n2\n1m), paralleles \na I' axe des abscisses et faisant un angle a avec Ia fis-\nsure, Ia quantite d'acier, pour un metre de fissure, \nvaut : \nAsx sin <X • \nSa projection sur Ia perpendiculaire a Ia fissure est \negale a Asx sin\n2 \n<X. De meme pour les aciers paralleles \na I' axe des ordonnees. \nDes sections d'aciers orthogonaux Asx et Asy par uni-\ntes de longueur sont equivalents a une section d'acier \nperpendiculaire \na Ia fissure egale a : \nAsx sin\n2 \n<X + Asy cos\n2 \n<X \n&i.-e \nFig.39 \n6.4.3. Exemple 3.  Dalle rectangulaire appuyee \nsur trois cotes articulis, libre sur le quatrieme (Fig.40) \nSoit 1.1.Ie rapport des section des aciers, le rapport des moments de rupture est aussi ega! a I!· \nSoient : m = Je moment correspondant aux aciers paralleles a AD, \n1.1. m = Je moment correspondant aux aciers paralleles a AB. \nA.~~~~~~~~~~ \nFlg.40",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 332,
+    "line_start": 11615,
+    "line_end": 11650,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

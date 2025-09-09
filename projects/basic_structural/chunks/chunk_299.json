@@ -1,0 +1,17 @@
+{
+  "id": "chunk_299",
+  "text": "Les panneaux sont decoupes en bandes centrales et en bandes de poteaux de largeurs egales \na 0,25 Min [L\n1 \n; \n~] de chaque cote de I' axe des poteaux. \nL• et ~ designent les portees entre nus dans le sens de Ia portee de calcul et perpendiculai-\nrement a ce sens. \nLa bande centrale est \nIa partie restante comprise entre deux bandes de poteaux. \n490 \nconditions : \n_ minimum de trois travees \n_ panneaux rectangulaires de rapport de cotes Lmax l Lmin ~ 2 \n_ portees adjacentes ne differant pas plus de 113, soil 0,75 ~ LJL;._\n1 \n~ 1,33 . \n_ charges gravitaires unifonnement reparties sur toutle panneau, les charges vartables n' ex-\nedant pas trois fois les charges permanentes \n~ les raideurs des poutres d'appuis - si elles existent - doivent etre dans un rapport compris \nentre \n0,2 et 5 \n_ pas de redistribution des moments autorisee comme pour les poutres \n-ferrneture en travee egale a Mo = p L \n2 \nI 8 pour chaque combinaison de charges avec Ln = \nportee entre nus d'appuis;?: 0,65 fois Ia portee entre axes",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 299,
+    "line_start": 9926,
+    "line_end": 9951,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

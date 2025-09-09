@@ -1,0 +1,17 @@
+{
+  "id": "chunk_721",
+  "text": "espacements compris entre cinq fois le diametre \ndu goujon et six fois I' epaisseur de Ia dalle, \nsans depasser \n0,80 m (EC4,art. 6.4.1.5 et 6.4.2 (3)). \n9.5.3. Connecteurs dans les zones de moment negatif \nSi !'on veut prendre en compte Ies aciers de chapeaux dans Ie calcul du moment resistant \ndu plancher, ii convient de disposer des connecteurs pour reprendre un effort de glissement \nega! it Ia variation de traction dans !'ensemble des aciers de chapeaux. \n9.5.4. Connexion partielle avec goujons ductiles \nLes goujons de diametre compris entre 16 et 22 mm et de hauteur totale superieure it quatre \nfois leur diametre sont \nreputes ductiles. \nSi Ie moment \nresistant du plancher ne depasse pas 2,5  fois le moment resistant de la poutre \nseule, \non peut admettre une repartition uniforme des goujons. \nDans \nce cas, on peut prendre en compte un effort de glissement moyen constant sur Ia \nlongueur critique L,, definie ci-dessus (pour une travee isostatique, Ia longueur critique est",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 721,
+    "line_start": 25316,
+    "line_end": 25334,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

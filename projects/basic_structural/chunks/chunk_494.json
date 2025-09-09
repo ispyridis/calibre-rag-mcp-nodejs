@@ -1,0 +1,17 @@
+{
+  "id": "chunk_494",
+  "text": "(}pour les aciers Asx paralleles d  /'axe Ox \nmy = m cosl (}pour les aciers Asy paralleles 2 I 'axe Oy \nmxy = m sin (}cos (} comme moment de torsion \nDans notre exemple, e = 0, done mx = m, my= 0 et mxy = 0. . \nOn fera de meme pour chacun des quatre autres panneaux, en determinant les secttons \nd'aciers Asx et Asy necessaires et on en retiendra que les valeurs maximales dans chaque \ndirection. \n· \nEn conclusion \nOn constate que cette methode donne des resultats tout-a-fait comparables aux autres \nmethodes usuelles (methode elastique, methode des lignes \nde rupture). \n600 \nElle est empirique et, pour cela, il faudra Ia reserver aux dimensionnements et non aux \nverifications exactes. \nPour des dalles encastrees sur les cotes, on peut prendre, sur appuis et en travee, un \nmoment forfaitaire de 70 % du moment calcule sur appuis simples. \n12. DISPOSITIONS CONSTRUCTIVES \n12.1. 1)rpes d'armatures \nLes armatures de dalles sont realisees avec des barres a haute adherence (HA), mises en",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 494,
+    "line_start": 17467,
+    "line_end": 17486,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

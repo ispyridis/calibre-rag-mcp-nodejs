@@ -1,0 +1,17 @@
+{
+  "id": "chunk_708",
+  "text": "MRd = Fsl dt + Fs2 ~ + 0 ,5 Fa h-Ctw T + ~Aj)/y I 'Ya \nAcier minimum de chapeau sur appuis \nL'EC4, art. 5.3.1 (5) preconise de disposer, sur une longueur egale au quart de Ia travee de \npart et d'autre de l'appui, d'un minimum de 0,4 % de la section de beton si Ia poutre est \netayee et 0,2 % si Ia poutre n 'est pas etayee. \nMoment negatif avec armatures BA (section symetrique) \nDonnees \nAciers de beton arme: As1• d1, As2• d2, (fyk• Ys) \n(Fig.41) \nPoutre : aire \nAa, hauteur totale h, (fyo Ya) \nepaisseur ame tw, epaisseur aile t,, largeur aile b \nFs1 c As1 lk hs \nForces \nFs2=As2 rhs \nFa =Aa? Ya \nFa1 = 0, (Fa-Fs1 -Fsv \nSections \nAa1 = Fa1 Ya I i, \net axe neutre \nAt= 0,5 (Aa -fw) \ny = (Aa1 -A,) !tw \nsi y > t, si y < t\n1 \nMoment \n(axe neutre dans l'ame) (axe neutre dans !'aile) \nresistant \nMAd '\"' Fs1 d1 + Fs2 d2 + 0,5 Fa -\nMAd .. Fs1 d1 + Fs2 d2 + 0,5 Fa -\n(tw r +A, t,) fy I Ya \n0,5 b y2 fy ha \nRemarques \n1. La possibilite de prendre en compte Ies aciers de chapeaux est subordonnee a la presence",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 708,
+    "line_start": 25002,
+    "line_end": 25034,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

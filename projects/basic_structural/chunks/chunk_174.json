@@ -1,0 +1,17 @@
+{
+  "id": "chunk_174",
+  "text": "zonta e, on prendra un bras de levier : ur on \nzmini = A \nZcons = I ,3 A. \n!t ~omposante horizontale de chaque bielle inclinee vaut alors : \nI FP! cotg e = Fp; A./ z \nLes ettorts supportes par 1 · d , . \npoteau (ch P. es pteux sont onnes en fonctton des sollicitations en pied de \narge , moments \nMx et My) par : \nP \nMx My p M M \nFpl = - - -+ -F --_____!. y \n4 e \n1 \ne p2 -4 + + -\n2 e\n1 \ne\n2 \nFp3 = ~ + Mx-  My F p Mx My \n4 e I ez p4 = 4 -e;-e2 \n428 \n9.5.2. Ferraillage \nOn pourrait se contenter de disposer des armatures suivant les medianes, c'est-a-dire a \n]'aplomb des bielles pour reprendre les efforts de traction en pied de bielles. \nL'experience a  montre qu'il est plus judicieux de reprendre une partie ou Ia totalite des \nefforts de traction par des cerces passant par les pieds des quatre bielles. \nOn pourra adopter l'une ou !'autre des dispositions de ferraillage inferieur suivantes \n(Fig.\n29): \na \nb \nFig.29-Semelles sur 4 pieux-Types de ferraillage. \n• Cerces et quadrillage (Fig.29a)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 174,
+    "line_start": 5838,
+    "line_end": 5871,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

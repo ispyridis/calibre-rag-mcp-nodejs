@@ -1,0 +1,17 @@
+{
+  "id": "chunk_342",
+  "text": "sott \nau to.tal pour les ~eux directions: 1,25 x 28,16 = 35,2 au lieu de 2 x 21,33 = 43 66 kN \npar la methode des ltgnes de rupture. ' m \nComparaison des methodes \nDaile appuyee \nMethode NAVIER Methode des lignes \nsur4 c6tes \nSupplement \nv=O \nelastique de rupture (LdR) \nLdR I Elast. \nJ.1 \nJ.1N \nJ.L-1 \nJ.1N = \nM/Mx \nMx+ My Mx+ My 2Mx \n0,0 \n* 0,156 p b\n2 \n0,1560pb\n2 \n0,156p b\n2 \n0 \n0,4 \n* 0,139p b\n2 \n0,1241 p b\n2 \n0,160pb\n2 \nA.=~ \n11%a+15% \nb \n0,6 \n0,305 \n0,106pb\n2 \n0,1116 p b\n2 \n0,127 p b\n2 \n+5%a+20% \n0,8 \n0,595 \n0,089p b\n2 \n0,0992p b\n2 \n0,1024p b2 \n+11%a+15% \n1,0 \n1,000 0,074p b\n2 \n0,0833p b\n2 \n0,0834pb\n2 \n+ 13% \n(•) Nous prenons \n-o \n' . \n520 \n6.4.11. Exemple 1_1. Dalle rectangulaire simplement \nappuyee \nsur deux appuis adjacents et sur un poteau situe \ndans le quatrieme angle (Fi:;.48) \nf;paisseur = 0,20 m, dimensions 8 x 5 m, \ncharge ultimep\" = 14,25 kN/m\n2\n, \nsection d'acier parallele au petit cote \n,. 1J. X section d'acier parallele au grand cote \navec IJ. = 0,6. \nA~~~~~~B \n,~I \nc 0 \nFig.48 -Daile rectangulaire appuyee",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 342,
+    "line_start": 12050,
+    "line_end": 12128,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

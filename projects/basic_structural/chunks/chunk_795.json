@@ -1,0 +1,17 @@
+{
+  "id": "chunk_795",
+  "text": "volumiques \nd'Young volumique \nMPa kN/m\n3 \nProjet norme europeenne \nlamella colla Gl24 10 000 340 \nEN TC 124-207 (2819/92) \nGl28 \n11 000 360 \n(resistances caracteristiques) \nGL32 12 \n000 380 \nGL36 \n12 \n500 410 \nGL39 13 500 430 \nGL42 \n14500 460 \nNF B 52-001 \nsapin-epicea C30 \n12 000 460 \n(projet decembre 1992) \nC22 11 000 \n340 \nC18 10 000 \n320 \ndouglas \nC30 12 000 460 \nC22 \n11 000 400 \nC18 \n10000 380 \npin sylvestre C30 \n12 000 \n610 \nC22 \n11 000 400 \nC18 \n10000 400 \npin laricio \nC30 12 000 \n510 \nde corse \nC22 \n11 000 \n400 \nC18 10 000 400 \npin noir \nC22 \n11 000 400 \nC18 \n10000 \n400 \npin maritime C18 \n10000 \n400 \npeuplier \nC30 12 000 405 \nC18 \n10 000 \n320 \nchene \n1 12 000 \n800 \n2 \n11 200 750 \n738 \nContraintes en MPa \nReglement \nEssence \nCat. \nou \nCompr. \nFlexion \nTraction Clsall. \nclasse \naxlale \naxlale \nlonglt. \nNFB 52-001 (mars 1946) \nchAne \nI \n10 \n12 \n13 \n1,5 \n(contraint\nes admissibles) \nII \n10 \n11 \n12 1,5 \nIll \n8 \n8,5 \n9 \n1,2 \nreslneux \nI \n10 \n11 \n12 \n1,5 \nII \n9 \n10 \n11 \n1,5 \nIll \n7 \n7,5 \n8 \n. \nRegles CB 71 \nchene \nI \n13,6 \n14,7 \n16,4 \n2,2 \n(contraintes admissibles \nII \n10,9 \n12,5 \n9,8 \n1,6 \np",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 795,
+    "line_start": 28336,
+    "line_end": 28462,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

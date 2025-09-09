@@ -1,0 +1,17 @@
+{
+  "id": "chunk_418",
+  "text": ", \nrt' \n1 \n·  · pour es ac1ers sur appms: 0,1 %de 0 23m= 2 3 cm2/m \n-a 1c e A  8 2 41 po 1 · . . ' ' \nCes deux co~ditions s~~t ~:i~~~~.en travee : regie du quart des aciers perpendiculaires. \n560 \nJ..,es longueurs des chapeaux est determinee a partir des abscisses des points de moments \nnuls (voir \nIa fin du tableau ci-dessus). On calcule cettt: longueur en ajoutant 0,8 h = 0,20 m \nde chaque \ncote : \n0,34 \n+ 0,20 = 0,54 m, auquel on rajoute l'ancrage dans le voile au-deJa de I' axe, soit 0,61 m \npour l'appui de rive \n1,20 \n+ 0,20 = 1,40 m d'un cote et 2,34 + 0,20 = 2,54 m de J'autre cote \npour l'appui suivant (Fig.78). \nFig. 78 -Aciers superleurs en diametre et espacement-HA ou TS \nOn procedera de Ia meme maniere pour Jes aciers places dans I' autre direction. \n8.5. Programme ~ PLADA » \nLes calculs de planchers-dalles sont longs et fastidieux. On pourra utiliser le programme \n« POCO-PLADA »(voir Annates de l'ITBTP [57]). \n1° Ligne \n2° Ligne \n3° Ligne \n5° Ligne \n8.5.1. Mode d'emploi \nTitre \n11",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 418,
+    "line_start": 14619,
+    "line_end": 14648,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

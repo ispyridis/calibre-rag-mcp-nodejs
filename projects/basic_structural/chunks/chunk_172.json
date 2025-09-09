@@ -1,0 +1,17 @@
+{
+  "id": "chunk_172",
+  "text": "dormee par (BAEL, art. A.5.2.42) : 't = FP I (uc h) \navec le perimetre uc = D + 0,30 m + 1t (D +h) I 6 = 1,88 m \nsoit \n't = 1,671 1',8811,27 = 0,70 MPa < 0,045fc281 'Yb = 0,75 MPa. . . . . , \nSi \ncette condition n'etait pas verifiee, on pourrait prendre une contramte hmtte maJ~ree en \ntenant compte des aciers traversant Ia surface - aciers inferieurs de quadrillage et acters de \ncerce-conformement a !'article A.5.2.42 du BAEL. \nRemarque \nll n'a pas ete tenu compte du poids propre de Ia semelle dans cet exemple. \n9.5. Semelles sur quatre pieux \nCe type de semelle n'e8t a utiliser que lorsqu'on ne peut trouver de solution avec une \nsemelle sur trois pieux. \nEn general, Jes semelles sont realisees avec 4 pieux disposes au sommet d'un r:c~~m~le. Les \npieux peuvent avoir des diametres differents pour mieux \nresister aux sollicttattons du \npoteau (moments dans une ou dans deux directions) (Fig.28). \n427 \n\nB \nA \nFig. 28 -Semelle sur 4 pieux -Geometrie",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 172,
+    "line_start": 5777,
+    "line_end": 5798,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

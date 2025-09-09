@@ -1,0 +1,17 @@
+{
+  "id": "chunk_655",
+  "text": "730 \nFOR I• I TO NP \n740 IF IDON• 2 mEN READ NOM$(1),NOMB(I),PROF$(1),L(l),NC(I),NT(I):G0TO 770 \n750 PRINT:INPUT'Nom.Nbre.Profil (ou X.P.< ... ,> .... I...,H ... ) et Portee (m) •\";NOM$(1),NOMB(l),PROF$(1),L(l) \n760 INPUT \n'Nb.Ch.Conc., Nb.Ch.Trap. •\";NC(I).NT(I) \n770 IF NC(J)• O mEN 820 \n780 FORJ•ITONC(I) \n790 IF IDON•2 THEN READ NPOU$(1,J),AQ(I.J),KPC(I,J):GOTO 810 \n680 \nINPUT'Charge (leN) (ou Numero de Poutre +G ou +D), Abscisse (m). \n~t.Pond.•';NPOU$(I.J).AQ(J.J),KPC(I.J) \nIO NEXTJ \n8 O IF NT(I)•O THEN 870 \n82 OR J·l TO NT(!) \n830 ~ JOON-\n2 \nTHEN READ Ql(I.J),Q2(J.J).Al(I,J).A2(l ,J),KPT(I,J):GOTO 860 \n840 \nUT' l p2 al a2 coef (kN/ m et m) •';QI(I,J),Q2(1.J).Al(I,J).A2(1.J).KPT(I.J) \n850 \nJNP P ' . . ' \n860 NEXT J \n870NEXT\n1 \n880 PRINT \nSTRING$(79.55) . \n890 \npRINT:PRINT' \nNbre Ch01x Long. Nc Nt Charges \n900 FOR I• I TO NP. \n910 PRINT \"NOM .;.·  ;  • . \n920 PRINT USING \\    \\  ; NOM$(1). \n30 \nPRINT US\nING' ililii\";NOMB(I); \n~\n40 \nPRINT USING' \\ \\ **.II## !Ill #II';PROF$(1);L(I);N C(I);NT(I) \n950",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 655,
+    "line_start": 23223,
+    "line_end": 23262,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

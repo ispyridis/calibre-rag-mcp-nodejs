@@ -1,0 +1,17 @@
+{
+  "id": "chunk_642",
+  "text": "= P pour un profile de hauteur au moins egale a celle du profile precedernment \ncalcute \n= < ... pour un profile de hauteur au plus egale it Ia valeur indiquee en mm \n(ex: < 450 le programme recherchera un profile de hauteur inferieure ou \negale a 450 mm) \n= \n> ... pour un profile de hauteur au moins egale a Ia valeur indiquee en mm \n(ex: > 450 le programme recherchera un profile de hauteur superieure ou \negale a 450 rnm) \n= \n1 ... ou H ... pour imposer un profile (ex: HEA360 ou IPE200) \nNc,Nt \nNc = nombre de charges concentrees appliquees sur Ia poutre (Nc $ Nmc) \nNt = nombre de charges trapezolda1es (Nt $ Nmt) \nQ,a, Coef \nQ  = valeur de Ia charge concentree non ponderee {kN) \nPour une charge apportee par une reaction d'appui d'une poutre decrite pre-\ncedemment, \nQ = nom de Ia poutre suivi de Ia lettre G ou D pour Ia reaction \ngauche \nou droite. (Ex: Pl05D, Ia charge correspond a Ia reaction de l'appui \ndroit \nde Ia poutre Pl05 deja decrite) \na= abscisse (m) de Ia charge a partir de l'appui gauche",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 642,
+    "line_start": 22805,
+    "line_end": 22828,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

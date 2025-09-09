@@ -1,0 +1,17 @@
+{
+  "id": "chunk_153",
+  "text": "2 \n9) $ 0,8fc\n28 \nI Yb (BAEL-article A.5.1.313). \nSi Ia contrainte de Ia bielle est depassee, on pourra avoir recours a !'article A.8.4.12 du \nBAEL sur les efforts localises, en prenant un rapport d'homothetie (b 1 B)\n2\n• \nA defaut de pouvoir verifier Ia contrainte avec cet article, on disposera alors d'un frettage \nen application \nde !'article A.8.4.2 du BAEL. \nCisaillement \nPar application de !'article A.5.1.2 du BAEL 91, les charges situees a une abscisse a< 1,5h \ndu \nnude l'appui peuvent: \n-etre negligees si a < 0,5 h, \n- prises que pour une fraction 2 a 1 3 h pour 0,5 h <a< 1,5 h. \n~charge correspondant au pieu est une charge circulaire situee entre les abscisses (Fig.l6) \n11. etA.+ D. \nFig. 16 -Charges situees pres des appuis. \n417 \n\n' '\\ \n'\\ \n'\\ \n\\ \n\\ \n'\\ \nI \nFig. 15-Bie/le superieure d'epaisseur 2 o \nRemarque \nEn realite, Ia charge apportee par le poteau n 'est pas decomposee en deux charges concen-\ntrees PI 2 aux abscisses -a I 4 et + a I 4, mais en une charge repartie P 1 b sur Ia longueur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 153,
+    "line_start": 4992,
+    "line_end": 5024,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

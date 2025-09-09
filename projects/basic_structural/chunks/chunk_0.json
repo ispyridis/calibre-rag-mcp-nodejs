@@ -1,0 +1,17 @@
+{
+  "id": "chunk_0",
+  "text": "CONTINUOUS BEAM ANALYSIS - QBASIC / FREEBASIC - \nSTRUCTURAL ANALYSIS / CIVIL ENGINEERING  \n \n \n \n \n \n \n \n \n \n\n \n \n \n \n \n \n \n \n \nREM SHEAR AND MOMENT ENVELOPES FOR A CONTINUOUS BEAM \nREM ************************************************ \nDIM VS(10, 11), VE(10, 11), MS(10, 21), MN(10, 21), MP(10, 21) \nDIM Length(20),MomentArea(20),NumberOfLoads(20),LoadWeight(20,20) \nDIM LoadStart(20,20),LoadCover(20,20),DeadOrImposedLoad$(20,20) \nDIM CantileverLeft(20),CantileverRight(20),MM(20),SM(20),K2(20) \nDIM DVar(20),E(20),FLeft(20),FRight(20),WD(20,20),FVar(20),R(200) \nDIM ML(200),MR(200) \nREM *************************************** Input of data \nPRINT \"ENTER TITLE\" \nINPUT T$ \nREM *************************** Partial factors of safety \nPRINT \"ENTER PARTIAL FACTOR OF SAFETY FOR DEAD LOAD,GK\" \nINPUT GK \nPRINT \"ENTER PARTIAL FACTOR OF SAFETY FOR IMPOSED LOAD,QK\" \nINPUT QK \nREM *********************************** Beam information \nPRINT \"ENTER NO. OF SPANS\" \nINPUT NumberOfSpan \nFOR I = 1 TO NumberOfSpan \nPRINT \"SPAN NO\"; I",
+  "metadata": {
+    "book_id": 34887,
+    "title": "BASIC-STRUCTURAL-227171226-Casio-Fx-880p-Continuous-Beam-Analysis-Qbasic-Freebasic-Structural-Analysis-Civil-Engineering",
+    "authors": "user",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 11261,
+    "chunk_index": 0,
+    "line_start": 3,
+    "line_end": 44,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

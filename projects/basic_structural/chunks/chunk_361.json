@@ -1,0 +1,17 @@
+{
+  "id": "chunk_361",
+  "text": "trainte par : \n- une charge repartie uniforme \np = P 1 r pour un cable de trace parabolique de courbure 1/ r \n-  une compression uniforme egale a !'effort de precontrainte applique. \nRemarque \nPour que I' effort de pn!contrainte so it entierement repris par Ia dalle, il faut que les elements \nporteurs aient une souplesse infinie, ou bien que Ia dalle soit sur appuis glissants. Dans le \ncas contraire, une fraction de cet effort passe dans les poteaux. Seule \nIa deuxieme action de \nla precontrainte citee ci-dessus est diminuee, Ia premiere due a la courbure est inchangee, \ncar ni Ia courbure, ni l'effort de traction dans le cable ne sont changes par cet \n(( evanouissement )) de la precontrainte dans les elements verticaux. \nOn peut s'arranger, en choisissant des portees et des efforts de precontrainte adequats, pour \nreprendre une partie ou l'ensemble du poids propre de la dalle  par \n!'action de Ia precon-\ntrainte ; \nce qui reduit considerablement les fleches dues aux charges permanentes et specia-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 361,
+    "line_start": 12745,
+    "line_end": 12761,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

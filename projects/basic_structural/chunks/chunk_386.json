@@ -1,0 +1,17 @@
+{
+  "id": "chunk_386",
+  "text": "coefficient \n1 \n;1,35;1,5     1 ;1,35;1,5 1 ;1,35;1,5 \n1 ;1,\n35;1 ,5 \nmoment \nkNm \n106,1 \n4,3 95,2 -39,5 \nMoment\" min/ ELU cas \n1+2+4 1+2+5 1+2+3 \n1+2+8 \ncoefficient \n1 \n;1 ;1,5 \n1 \n;1 ;1,5 1 ;1 ;1,5 \n1 ;1 ;1,5 \nmoment \nkNm \n-16,1 -151,4 -28,6 \n-93,5 \nContrainte ELS -P/S ± 6 M/h\n2 \nfibre superieure maxi MPa 5,64 \n-0,65 \n5,59 \n3 ,50 \nmini \nMPa \n2,35 \n3,00 1,86 -0,81 \nfibre inferieure maxi MPa 3,50 2,86 4,00 \n6,67 \nmini MPa \n0 ,22 6,50 \n0,27 \n2,35 \nLors de la mise en tension, Ia resistance caracteristique de traction du beton vaut : \nftJ = 0,06 X 23 + 0,6 = 1,98 MPa \nOn verifie bien: crbrnax = 6,67 MPa < 0,6fci = 13,8 MPa OK \ncrbmin = -0,81 MPa > -1,5 fti = -1,5 X 1,98 = -2,97 MPa \nLa verification de la contrainte de traction avant mise en tension n' est pas \nnecessaire, du fait \nque l'on ne decoffre pas avant cette mise en tension. \nLes \nfleches extremes sont 10,5 mm vers le bas et de 5,2 nun vers Ie haut. \nL'amplitude de variation maximum de fleche est de 15,7 rnm, soit pres",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 386,
+    "line_start": 13456,
+    "line_end": 13503,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

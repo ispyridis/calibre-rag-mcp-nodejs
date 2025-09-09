@@ -1,0 +1,17 @@
+{
+  "id": "chunk_250",
+  "text": "Fig.35-Longrines de liaison en zone sismique. \nPour les constructions en zone non-sismique, on peut se contenter de bloquer Ies fondations \ndans \nun seul sens pour une direction donnee (Fig. 36). \nRemarque \nEn cas de traction, il ne faut pas oublier de faire recouvrir a travers Ia semelle Ies aciers \ndes deux longrines. ' ' \n460 \nFig.36-Longrines de liaison en zone non-sismique \nS'il existe un dallage avec unjoint sec autour des poteaux, il peutjouer de role de buton et \nlimite Ia necessite de disposer des longrines que lorsque les efforts horizontaux sont impor-\ntants. \nPour Ies fondations sur pieux, les efforts de traction ou de compression dans les longrines, \npeuvent \netre determines comme indique en 8.2 ci-dessus. \nPour les fondations superficielles, Ia butee autour des semelles est en general suffisante sans \nqu'il soit necessaire \nde transmettre un complement d'effort aux semelles voisines et il est \nrarement necessaire de disposer de longrines de liaison (en zone non-sisrnique).",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 250,
+    "line_start": 8151,
+    "line_end": 8169,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

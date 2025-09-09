@@ -1,0 +1,17 @@
+{
+  "id": "chunk_369",
+  "text": "faible et peut se justifier par une redistribution des moments (voir (58]). \nOn est ramene ainsi a des cas de charge plus commodes a calculer. \nD 'autre p~rt, l_'effort axial se traduit par une contrainte constante sur la section: cr = p 1 s. \nEn tout pomt Sltue a Ia cote y par rapport a l'axe de Ia da11e situe ami-hauteur, Ia contrainte \nvaut: \ncr = ~ + ~y ou Set I sont les aire et moment d'inertie bruts. \n7.3.5. Verification globale en ELS \nLa contrainte est supposee constante sur toute Ia largeur b de Ia bande. \nSi Ia contrainte de traction maximum est inferieure \na -I ,5 1,\n1 \n, \ncrtractio n = PI S ± 6 M I (b h\n2\n) \n<  -1,5 ftJ , le calcul est a effectuer en section fissuree de \nclasse \nIII, comme une section en beton arme en flexion composee. ~ection d'acier tendu \neventuellement necessaire est calcule avec as~ Min (2.fe 1 3; 110 .jrif,;], ce qui correspond \nau cas de fissuration prejudiciable \ndu beton arme. J",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 369,
+    "line_start": 12910,
+    "line_end": 12930,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

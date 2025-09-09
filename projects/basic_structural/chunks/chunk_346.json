@@ -1,0 +1,17 @@
+{
+  "id": "chunk_346",
+  "text": "\\x ISSUr~ \n~ \nX \nFig. 53 \nCette formule est a appliquer pour les deux panneaux situes de part et d'autre de Ia fissure. \nPour une fissure d'encastrement (situee sur une ligne \nd'2ppui), un seul cote est a prendre en \ncompte. • \n1° Ligne. \n6.5.2. Mode d'emploi du Programme« DALLRUPT » \nNPA, NPF, NPP, NPI, NTR, NFI, MU \nNPA = nornbre de parametres A. (1 a 6), \nNPF \n== nornbre de points fixes, \nNPP \n== nornbre de points parametres, \nNPI = nornbre de points determines par des intersections de droites, \n523 \n\n2° Ligne. \n(NPF lignes) \n3° Ligne. \n(NPP !ignes) \nExemples: \nNTR = nombre de triangles, \nNFI = nombre de fissures, \nMU =rapport de Ia section d'acier d'acier paralleles a Oy sur Ia section d'acie \nparalleles \na Ox. r \nI, X(l), Y(l) \nI = numero du point fixe decrit, \nX(l) = abscisse du point I, \nY (I) = ordonnee du point \nI. \nI, X(l), Y(l), PX, PY \nI = numero du point parametre decrit, \nX(l) = abscisse du point \nI,(= 0 si PX i: 0) \nY(l) = ordonnee du point I,(= 0 si PY i: 0) \nPX",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 346,
+    "line_start": 12240,
+    "line_end": 12279,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

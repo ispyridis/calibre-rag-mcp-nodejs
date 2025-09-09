@@ -1,0 +1,17 @@
+{
+  "id": "chunk_757",
+  "text": "= P e\n0\n, \ne\n0 \nrepresentant l'excentricite du cable par rapport au \ncentre de gravite de Ia section de Ia poutre· acier, · \n-d'un moment hyperstatique de precontrainte dii aux reactions d'appuis apparaissant Iors \nde \nIa mise en tension. \nLe ca!cul des moments hyperstatiques peut etre effectue au moyen de !'equation des trois \nmoments, \nen considerant les rotations sur appuis rendus isostatiques dues au moment isos-\ntatique de \nprecontrainte. \nPhases de chargement \nlsostatique ou \nCal cui \nMoment \nen continuite \nPose des poutres metalli-\nisostatique Poids propre de Ia poutre \nMg1 \nques rendues continues \n2 \nMise en precontrainte \nen continuite \nAction de Ia precontrainte \nMp \n3 \nCoulage de Ia dalle en continuite Poids propre de Ia dalle \nMg2 \n4 \nApplication \ndes \nd'exploitation \ncharges \nen continuite Charges d'exploitation \nMq \nCalcul en flexion composee \nOn suppose que l'axe neutre est dans I'ame. Nous distinguerons deux cas: \n-  calcul avec Ia poutre seule sous moment positif avant durcissement du beton de Ia dalle",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 757,
+    "line_start": 26508,
+    "line_end": 26549,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

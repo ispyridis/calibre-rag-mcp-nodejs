@@ -1,0 +1,17 @@
+{
+  "id": "chunk_177",
+  "text": ") \nI (2 crb J;;b) \nHauteur utile d = z + o et hauteur totale h = d + 0,05 m \nEXEMPLE: Soit une semelle sur quatre pieux de 0 60 m de diametre d' · \nd' · rtant . d ' ,   tsposes au sommet \nun carre, suppo un poteau carre e 0, 70 m de cote avec une charge p = 7 MN en ELU. \nDimensions. Entre axe des pieux e = 3 D  = 1 80 m \nDimensions \nen plan : A = B = 4  D + 0,30 = 2:10 m \nLongueur \nA: \nA = Ji (e I 2 -a I 4) = 1,025m \nBras de levier: z = 1,3 x 1,025 = 1,333 m \nEffort dans un pi\neu : FP =PI 4 = 1,75 MN \nComposantes horizontales des bielles inclinees : \nT = T \n1 = T 2 = T 3 =T \n4 \n= Fl' cotg 9 = F P A 1 z = P A 1 ( 4 z) \n= 7 X 1,025 I (4 X 1,333) = 1,346 MN \nAnnatures par cerces et quadrillage : \ncpa!= cpbl = 45o cpl = cpa I + cpbl = 90° \nTf ~ 'Y 1,346 sin 45°1\n4 \nsin 90° = 0,761 MN avec y = 0,80 (80 %) \nd  ou Ac = 0,761 X 10 X 1,15/500 = 17,50 cm\n2 \nsoit 6 HA20 \nAq = 2,.4 ~1 -Y) X 17,50 = 8,4 cm\n2 \nsoit 8,4 I 2,7 = 3,11 cm\n2\n1m, valeur inferieure au pourcen-\ntage \nmtrumum de 4 cm\n2\n/m (Voir en 9.1 ci-dessus). \nHauteur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 177,
+    "line_start": 5927,
+    "line_end": 5965,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

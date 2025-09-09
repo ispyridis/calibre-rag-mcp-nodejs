@@ -1,0 +1,17 @@
+{
+  "id": "chunk_719",
+  "text": "poutre. \nV/= Min [Aa/yl Ya; 0,85 Acfc~c!Ycl \navec: \nAa = aire de Ia poutre \n/y =limite elastique de l'acier de Ia poutre \n'Ya =coefficient de l'acier en combinaisons fondamentales (voir remarque) \nAc = aire de Ia section de beton de table= beffho \nfck =resistance caracteristique du beton (lefczs du BAEL) \nYc (le 'Yb du BAEL) = 1,5 en combinaisons fondamentales \nRemarque \nCe coefficient \nYa vaut 1,10 d'apres les Eurocodes 3 et 4. Cependant, suivant le document \nd'application nationale \nDAN de I'EC3 et de I'EC4, pour des produits en acier figurant sur \nIa liste d'agrement arretee par Ia Commission de Normalisation de Ia Construction Metal-\nlique (CNCM), ou titulaires de Ia Marque NF, ce coefficient peut etre pris egal a 1,00. \nCette valeur v\n1\nrepresente l'integrale de I' effort de glissement entre le point de moment nul \net le point de moment maximal. \nPour une charge repartie uniforme \nd'une travee sur deux appuis, Ia variation de !'effort \ntranchant est lineaire, maximum",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 719,
+    "line_start": 25279,
+    "line_end": 25301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

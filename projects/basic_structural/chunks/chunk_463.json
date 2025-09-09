@@ -1,0 +1,17 @@
+{
+  "id": "chunk_463",
+  "text": "IIII.IIIIII\";H;SEC;V;VP;IG;N;NP;RO;GIR;Z \n700 \nPRINT \n710 PRINT USING\"La Largeur au Centre de Gravite est ltll.llllll m\";LAG \n720 PRINT USING\"La Largeur Minimum vaut 1111.111111 m\";LAMI \n730 PRINT:INPUT\"Voulez-Vous Plus de Decimales: Oul-1. Non•O •\";IN1 \n740 IF IN1•0 THEN 820 \n750 PRINT: PRINT USING\"Section S •llltll.llllllllllllltllll m2\";SEC \n760 \nPRINT USING\"Inertle I •llltll.llltllltllllllllll m4\";IG \n770 PRINT USING\"Module Ijv -111111.111111111111111111 m3\";N \n780 PRINT USING\"Module 1/v'•llllll.llllllllllllllllll m3\";IVP \n790 PRINT USING'Hauteur v •111111.111111111111111111 m ';V \n800 \nPRINT USING\"Hauteur v'•llllll.llllllllllllllllll m';VP \n810 PRINT USING\"Bras Lev. z •111111.111111111111111111 m\";Z \n820 PRINT:PRINT \n830 IF IMPR<2 THEN 1020 \n840 LPRINT:LPRINT\"RESULTATS\":LPRIN!--\" \n850 LPR!Nl h S v v' I Ijv 1/v' rho r z\" \n860 !.PRINT\" m m2 m m m4 m3 m3 m m' \n870 !.PRINT",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 463,
+    "line_start": 16376,
+    "line_end": 16397,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_512",
+  "text": "[7) Calcul \nde Hourdis de Ponts-Bull. Tech. n° l du SETRA-mai 1972-Paris. \n[8] Memoire \nsur le Probleme d'Analyse Relatif a l'Equilibre de Ia Plaque Elastique Encas-\ntree -  J.  HADAMARD -Mem. Acad. Sc., t. XXXIII n°4 -1908. \n[9] Tables for the Analysis of Plates, Slabs and Diaphragms based on the Elastic Theory -\nR. \nBARES -  Bauverlag GmbH -  1979 -  676 p. -  Wiesbaden. \n[ 10] Theory of E lasticity-A.E.H. LOVE-Dover-1944. \n[11] \nSquare Plates Fixed at Points-C.J. THORNE-Jour. Appl. Mech.-mar.1948. \n[12] Lastra Rettangolare Appoggiata \nsu Due Oppositi e  Soggetta a  Condizioni Statiche \nVarie \nsugli Altri Due -0. ZANABONI -Giomale del Genio Civile -  mar. avr. I 948. \n[13]  Neuere Verfahren \nin der Festigkeitslehre-H. HENCKY-Oldenbourg-1951. \n[14] Elastische \nPlatten-A. NADAl-SPRINGER-1925. \n[15] Theory \nof Plates and Shells-S. TIMENSHENKO-Me Graw Hill-1940. \n[16] Pladeformier-K.W. JOHANSEN-Polyteknish Forening-1949-Copenhagen. \n[17] Pladeformier, \nFonnelsamling-K.W. JOHANSEN-Polyteknjsh Forening-1954-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 512,
+    "line_start": 17911,
+    "line_end": 17934,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

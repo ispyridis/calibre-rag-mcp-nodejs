@@ -1,0 +1,17 @@
+{
+  "id": "chunk_788",
+  "text": "un coeffictent Ya -1,10 pour I  acter de poutre. Le Document d'Application Nationale \n(DA~ de l'Eurocode ~· norme.europeenne provisoire, permet de prendre un coefficient \negal a 1,00 pour des acters agrees par Ia Commission de Normalisation fran~aise. Cepen-\ndant \nen attendant Ia publication de l'Eurocode 4  en  norme europeenne harmonisee par \nprudence, nous avons fait l'exercice avec Ia valeur 1,10. ' \n2. Les e~ que no~ avons ut~li~es sont du type actif, car nous avons impose une contre-\nflec~e, grace aux etats, pour dtmmuer Ia fleche finale. Ainsi, si l'on avait dispoe des etais \npasstfs, sans contrefleche, done avecfo = ~\n1 \n=-2,~8 mm, nous aurions eu une fleche totale \nde \n44,06 mm (1/272°), soit 14,3 mm de plus. \n3. N?us.avons suppose, ~ans notre exemple, que les charges d'exploitation pouvaient etre \n~ppltquees ~n ~~n?ue duree. C'est ~urqu?i, nous avons utilise le moment d'inertie de Ia sec-\ntto~ h~mogenetse~ avec un coeffictent d'equivalence egal a 3 n = 20,66. Si les charges d'ex-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 788,
+    "line_start": 28202,
+    "line_end": 28217,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

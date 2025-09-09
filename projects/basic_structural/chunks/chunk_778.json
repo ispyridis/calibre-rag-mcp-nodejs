@@ -1,0 +1,17 @@
+{
+  "id": "chunk_778",
+  "text": "9.13.3. Calcul des cas de charges \nLe calcul de ce plancher com porte sept phases de construction et de chargemen~. Pour les \ntrois premieres, seule la resistance de Ia poutre est prise en compte ; pour les sutvantes, Ia \nresistance est assuree par !'ensemble poutre + dalle. \n731 \n\nNotations: \nL = portee de Ia travee isostatique \nb = largeur reelle de Ia dalle \nbet= largeur effective de la dalle = Min (b ; L 1 4) \nh\n0 \n= epaisseur de Ia dalle \nE, =valeur du retrait final (3,25 I0-\n4 \npour environnement sec suivant l'Eurocode 4) \nvh = distance du centre de gravite de 1 'ensemble poutre + dalle a Ia fibre superieure de la dalle \nAc = aire de Ia dalle beton = b h\n0 \nIa =moment d'inertie de Ia poutre seule \nEa \n=module d'Young de l'acier de Ia poutre \nEi \n=module d'Young instantane du beton \nn = Ea I Bi =coefficient d'equivalence beton-acier pour des charges de courte duree \nAh\n1 \n= aire de Ia section homogeneisee poutre + dalle avec 3 n (long terme)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 778,
+    "line_start": 27631,
+    "line_end": 27658,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

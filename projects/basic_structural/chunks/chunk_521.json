@@ -1,0 +1,17 @@
+{
+  "id": "chunk_521",
+  "text": "[72] \nFlat-Slabs prestressed in Support Strips with Long Spans and Heavy Loads -G.M. \nRAPIN \n& G.V. ZENOBI-FIP-Notes-1987/1 \n[73] Tips for Post-Tensioning \n-D. W. FALCONER -Concrete International -Feb. 1988 \n[74] Resolutions \nof Fields Problems with Unbonded Single-Strand Tendons-G.P. CHA-\nCOS-Concrete International-Feb. 1988 \n[75] Inspection \nof Unbonded Tendons-D.W. FALCONER & P.W. WILSON-Concrete \nInternational-Feb. 1988 \n612 \n7. POUTRESETPLANCHERS \n1. CALCULDESPLANCHERS \n1.1. Methode \ngeneral~ \nMETHODE \nTrois moments \nLagrange \nLignes de rupture \nFlexion dans 1 \nou 2 directions \n2 \n2 \nDomaine d'application \nGeneral \nDalles \nrectangulaires. \nMethode de Lagrange: 4 \nc6tes articules. \nMethode de M. \nLevy: 2 cotes articules, les 2 \nautres encastres, \nIibras ou articules. \nDalles de forme quelconque \n1.2. Reglement fran~ais BAEL \nMETHODE \nArticle \nFlexion dans 1 \nDomaine d'application \nno \nou 2 directions \nAnnexe E2 1 \nPlancher a charge d'exploitation n3partie \nCaquot \nuniforme ou concentree \nForfaitaire Annexe \nE1 1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 521,
+    "line_start": 18088,
+    "line_end": 18136,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

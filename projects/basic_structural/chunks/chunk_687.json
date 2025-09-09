@@ -1,0 +1,17 @@
+{
+  "id": "chunk_687",
+  "text": "crsla = Esla Es \nfibre neutre : x\n1 \n= d\n1 \nEbla I (Ebla + Es1J \neffort de compression du beton de Ia predaJle: F\n1 \n= 0,5 x\n1 \ncrbla \nbras de levier de cet effort: z\n1 \n= d\n1 \n-x\n1 \nI 3 \nmoment resistant predalle : M I = F I z I \ndeformation en partie inferieure du beton CSP : Eb2a = Ebla -Eb\n1 \ndeformation en partie superieure du beton CSP : \nEb2b = ~ ld1 (Ebla + Esla) + Ebla-~I dl (Ebl + Esl) + Ebl \ncontrainte du beton CSP : \n-en partie superieure: crb\n2\nb = Eb\n2\nb ~ \n-en partie inferieure : cr b2a = Eb2a ~ \nLa contrainte trapezoldale est decomposee en une contrainte constante et une contrainte \ntriangulaire. \n692 \n... eb2b I( \nI( \" \nBETONCSP \n.,...-PREOAU.£ \n.....-\n' Aprils fluage \nsans baton CSP Acier A  s \nApresfluage \navec \nbaton CSP \nd2 = d2. d1 = 80 \n140 \nd1 =60 \n20 \nEst \nFig.\n35 \n_ Etat des deformations apres fluage \nF21 = crb2a (d2-dl) pour la partie constante \nZ21 = (dl + d2) I 2 \nM21 = F21 Z21 \nF \n_ \n0 \n5 \n(<T _ cr .  , (A _ d \n1\n) pour la partie triangulaire \n22 -t Vb2b b2aJ 0..V.Z \nZ22 = (2 dl + d2) I 3 \nM22 = F22 Z22",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 687,
+    "line_start": 24297,
+    "line_end": 24360,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

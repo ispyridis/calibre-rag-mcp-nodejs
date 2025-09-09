@@ -1,0 +1,17 @@
+{
+  "id": "chunk_575",
+  "text": "370 \n380 END·-------··---\n390 REM F1 :-\n400 REM Aire et Inertie de eXlon \n410 \nlF BO'HO>O THEN 450 \n420AIR-B' H \n430 \nXIN-s·HA3/12 \n4\n4oGOT0490 \n450 \nAIR-BO\"H+(B-BO)'HO \n460 STAT•B<YHA2/2+(B-B0)\"HOA2/2 \n470 \nV•STAT/ AIR \n480 \nXIN•BO'HA3/3+(B-BO)\"H0A3/3-VA2' AIR \n490RETURN \n500 \nREM----. \n5!0 REM: Conversion Lecture Format Ubre \n520 FOR I6•0 TO 12 \n530 U(I6)•0 \n540NEXTI6 \n550 n-o \n560 IF CL$•\" OR CL$--THEN 660 \n570J-1 \n580 IF INSTR(J.CL$.' ')-J THEN J•J + 1 :GOTO 580 \n590 CL$-RIGHT$(CL$,LEN(CL$)-J+ 1):1-INSTR(l.CL$.' \") \n600 IF 1•0 1HEN MOT$=CL$:GOTO 620 \n610 MOT$•LEFT$(CL$.1-l) \n620 IF MOT$•\"\"' rnEN 650 \n630 U(ll )•V AL(MOT$):11•11 + 1 :CL$-RIGHT$(CL$.LEN(CL$)-LEN(MOT$)) \n640GOT0560 \n650 FOR I6•11 TO 12:U(I6)•UMY(l 6):NEXT 16 \n660 FOR 16•0 TO 12 \n670 UMY(!6)•U(l6) \n680NEXTI6 \n690RETURN \n700REM<------------------\n710 REM Ecriture des Resultats \n720 PRINT:PRINT'no b h bo ho Aire Moments d'lnertie (m4)\" \n730 PRINT' (m)    (m)    (m)    (m) (rn2) Flexion Torsion\" \n740 FOR 1•1 TO NJ \n750 IF BO(I)'HO(!)•O rnEN 780",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 575,
+    "line_start": 20367,
+    "line_end": 20412,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_464",
+  "text": "830 IF IMPR<2 THEN 1020 \n840 LPRINT:LPRINT\"RESULTATS\":LPRIN!--\" \n850 LPR!Nl h S v v' I Ijv 1/v' rho r z\" \n860 !.PRINT\" m m2 m m m4 m3 m3 m m' \n870 !.PRINT \n880 !.PRINT USING\"IIII.IIIIII 1111.11111111 1111.111111 1111.111111 1111.111111111111 1111.1111111111 1111.1111111111 11.111111 1111.111111 \nIIII.IIIIII';H;SEC;V;VP;IG;N;NP;RO;GIR;Z \n890 !.PRINT \n900 !.PRINT USING\"La Largeur au Centre de Gravite est 1111.111111 m';LAG \n910 !.PRINT USING'La Largeur Minimum vaut 1111.111111 m ';LAMI \n920 LPRINT:INPUT\"Voulez-Vous Plus de Decimales: Oul-1. Non-0 •\";IN1 \n930 IF !Nl• O THEN 1010 \n940 LPRINT:LPRINT USING'Section S •111111.111111111111111111 m2';SEC \n950 !.PRINT USING\"Inertie I •111111.111111111111111111 m4';IG \n960 !.PRINT USING'Module Ijv •111111.111111111111111111 m3';N \n970 !.PRINT USING\"Module 1/v'•llllll.llllllllllllllllll m3';NP \n980 !.PRINT USING\"Hauteur v ·111111.111111111111111111 m';V \n990 !.PRINT USING'Hauteur v'•llllll.llllllll#llllllll m\";VP",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 464,
+    "line_start": 16393,
+    "line_end": 16410,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

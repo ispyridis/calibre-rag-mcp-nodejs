@@ -1,0 +1,17 @@
+{
+  "id": "chunk_501",
+  "text": "verticaux (etriers ou epingles) dans Ia zone \nou le cisaillement depasse 0,045 fc\n28 \n1 'Yb (BAE~ \n§ A.5.2.42). Pour ce faire, Ia dalle doit avoir une epaisseur minimum de 0,22 a 0,25 m. \nCalculer le  maximum des moments sous le poteau dans les deux directions (Progranune \n« NAVIER »). \n• Charges mobiles \nSi Ia valeur de Ia charge est inferieure a une certaine valeur, elle peut etre consideree conune \nune charge statique (BAEL § B7.2.1 et Ie « Projet de Beton Arme », p. 134 (43]. \nSinon les dispositions ci-dessus \nsont a appliquer dans toute Ia zone d'evolution de Ia charge \ncompte-tenu d'un coefficient de majoration dynarnique. ' \n12.9. Predalles \nLorsque l'on utilise des predalles, le cisaillement a Ia jonction predalle-dalle coulee en \nplace, ne doit pas depasser une certaine valeur (0,35 MPa, BAEL § A.5.3), sous peine de \nprovoquer \nun decollement. On aurait alors deux plaques independantes. Voir Le Projet de \nBetonArme, p.138 [43]. \n12.10. Dalles epaisses",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 501,
+    "line_start": 17621,
+    "line_end": 17640,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

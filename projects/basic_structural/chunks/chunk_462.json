@@ -1,0 +1,17 @@
+{
+  "id": "chunk_462",
+  "text": "360 GOSUB 3 120 \n370 GOSUB 630 \n380 GOSUB 3380 \n390GOTO 210 \n400END \n' Largeur Minimum \n' Ecriture des Resultats \n• Dessin \n410 REM-----\n420 REM: Conversion Lecture Format Ubre \n430 FOR 16•0 TO 12 \n440 U(l6)•0 \n4SONEXT16 \n460 n-o \n470 IF CL$•\" OR CL$--TilEN 570 \n480 J-1 \n490 IF INSTR(J.CL$.\" /•J TilEN J•J+ l:GOTO 490 \n500 CL$•RIGHT$(CL$.LEN(CL$)-J+ l):l-INSTRO.CL$.\" ') \n510 IF I•O ntEN MOT$·CL$:GOTO 530 \n520 \nMOT$•!.EFT$(CL$,I-l) \n530 IF MOT$·-· TilEN 560 \n540 U(ll)•V AL(MOT$):11•11 + l:CL$•RJGHT$(CL$.!.EN(CL$)·!.EN(M0T$)) \n550 GOTO 470 • \n560 FOR 16•11 TO 12:U(l6)•UMY(l6):NEXT 16 \n570 FOR 16•0 TO 12 \n580 UMY(l6)•U(l6) \n590\nNEXTI6 \n600RETURN \n610REM-------------\n620 REM Ecrlture des Resultats \n630 IF lMPR>2 TilEN 830 \n640PRINT \n583 \n\n650 PRINT\"RESULTATS\":PRINT\"--\" \n660 PRINT\" h S v v' I 1/V 1/v' rho .Z: \n670 PRINT\" m m2 m m m4 m3 m3 m m· \n680 PRINT \n690 PRINT USING\"Itll.llltll tlll.ltllllll IIIUIIIII 1111.111111 llll.ltllllllllll 1111.1111111111 llll.llltllllll ll.llltll llll.ltllll",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 462,
+    "line_start": 16335,
+    "line_end": 16375,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

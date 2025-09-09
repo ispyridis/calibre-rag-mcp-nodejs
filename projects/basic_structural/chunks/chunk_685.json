@@ -1,0 +1,17 @@
+{
+  "id": "chunk_685",
+  "text": "crs = crs\n1 \n+crs2 = 241,42 + 68,34 = 309,76 MPa < 434,8 MPa OK \n8.4.4. Effet du fluage \nNous ferons les hypotheses suivantes : \n-  une section plane reste plane \napres deformation (Navier-Bemoulli) \n-  les contraintes sont proportionnelles aux deformations (Loi \nde Hooke) \n-  Ie coefficient \nde fluage K\n11 \nest pris ega I a 2. \nLors du coulage du beton de deuxieme phase et pour les charges permanentes g\n1 \n+ g\n2 \npour \nune courte duree, les deformations se deduisent des contraintes calculees avec \nE\n1 \n= 34 180 MPa par: \nEb\n1 \n= crb\n1 \nI E\n1 \n= 16,50 I 34 180 = 0,482879 o/oo \nEsl = crsl I Es = 241,42 I 200 000 = 1,207119 %o \nLe beton comprime de Ia partie superieure de Ia predalle se raccourcit par fluage ;  il est \ncependant \ngene par la presence de Ia partie de beton CSP qui n'etait soumis a aucune con-\ntrainte \nau debut du fluage. \nUne partie de I' effort de compression passe dans Ia partie de beton CSP par cisaillement le \nlong",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 685,
+    "line_start": 24242,
+    "line_end": 24278,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

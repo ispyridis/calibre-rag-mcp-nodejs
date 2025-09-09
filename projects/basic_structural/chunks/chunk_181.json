@@ -1,0 +1,17 @@
+{
+  "id": "chunk_181",
+  "text": "est superieure a h -0,06 m, il convient alors de retourner les attentes de \npoteau et de pieu par des crochets en equerre. \nRemarque \nll deconseille de transmettre des moments en tete de semelle sur un pieu. \n· 9.6.2. Semelle sur deux pieux \nPour un moment M le probleme est ramene au cas de Ia semelle sur un pieu. \nPour \nun moment M:, l'acier de poteau est a retoumer en equerre e~ bas de semelle sur une \nlongueur Ld pour assurer une continuite avec les aciers de tirant (Ftg.31 -  pour un moment \nMx positif) \n431 \n\n. . Fig.31 -Semelle sur 2 pieux-\nContmulte du ferraillage en cas de traction dans /e poteau-Sous moment M \nX \n9.6.3. Semelle sur trois pieux \nNous' considererons trois cas : \n-  moment \nMx positif: figure 32a, \n-  moment \nMx negatif : figure 32b, \n-  moment \nMy positif: figure 32c (le cas d'un moment My negatif est symetrique), \n_J_ \na \nc \nFig.32 -Semel/e sur 3 pieux-Continuite du ferraillage en cas de traction dans te poteau",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 181,
+    "line_start": 6028,
+    "line_end": 6054,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

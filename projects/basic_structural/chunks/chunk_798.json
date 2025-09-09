@@ -1,0 +1,17 @@
+{
+  "id": "chunk_798",
+  "text": "35 40 \n45 50 \n650 \na55o \n550a470 \n14 \n12 \n10 \n2,5 \n2 \nj1,5 \nOn admet un comportement elastique du materiau jusqu'a Ia rupture, meme en ELU \n(§3.1.4). \nLes combinaisons d'actions sont celles de tousles Eurocodes: \n-  combinaisons fondamentales et accidentelles \nen ELU \n-  combinaisons rares, frequentes et quasi permanentes ~nELS. \nLes verifications portent sur les sollicitations des elements : moment effort tranchant effort \nnonnal, ainsi \nque sur les assemblages. ' ' \n10.4.1. Contrainte de calculfd en ELU \nLa verification, en flexion simple dans un seul plan, est Ia suivante cr Sfd . \nPour.des pou~es non raidies au deversement, ou bien pour des poutres a ames minces, i1 \nconv1ent d~ farre des verifications particulieres (voir I'Eurocode 5). \n<J ~ contramte maximum de calcul en flexion en supposant un diagrarnme lineaire des con-\ntramtes \nfd = kmodfr I 'Ym avec : \n~od = facteur de modification, fonction de Ia duree des sollicitations et de l'hurnidite, voir \nc1-dessous",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 798,
+    "line_start": 28693,
+    "line_end": 28721,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

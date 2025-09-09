@@ -1,0 +1,17 @@
+{
+  "id": "chunk_195",
+  "text": "Resistance Caraclerislique du Beton de Semel le<NPa> fc28=? 25 \nFissuration peu Prejud.=O, Prejud.=l, Tres Prej .=2 :  ? 0 \nTitre de I 'Elude=? Balimenl A \nHombre de Pieux sous Ia Semel le (I ,2, 3 ou 4 ) a? 2 \nNom de Ia Semel le=? S24 \nEcrire:  Nombre , Di~ensions du Poteau m>, Oiamelres des Pieux (~) \nEnlraxe des Pieux el Dimensions de Ia Semel leA, B, H , dl < 0 pour chaque Valeur \nNbre , a , b , Dl , D2 , E , A , B , H , dl? 4 0.5 0.5 0.6 \nE.L. U. \nN<NN> , Ma<NN~) Nb(MNm) =? 3 \nN<MN> , Ma<MN~> Mb<MNm> =? 0 \nE. L.S. \nN<NN> , Na<NNm) , Nb(NNm)=? 0 \nNom de Ia Semel le=? S25 \nSEMPIEUH \nEcrire:   Hombre , Dimensions du Poteau ( m) Diamelres des Pieux (m) \nEnlraxe des Pieux el Dimensions de Ia Semel le A, B, H , dl ( 0 pour chaque Valeur \nNbre , a , b , Dl , D2 , E , A , B , H , dt? t 0.5 0.5 0 . 6 \nE. L.U. \nN<NN> , Na<NNm) , Nb<NNm) =? 3 0 . 4 \nN<MN> , Ma<MNm> , Mb<NNm) =? 0 \nE .L.S. \nN<MN> , Ma<NNm) , Mb(MNm>=? 0 \nNom de Ia Semel le=? F \nTitre de I 'Elude=? FIN \n438 \nb1i \n9.8.5. Resultats",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 195,
+    "line_start": 6469,
+    "line_end": 6496,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

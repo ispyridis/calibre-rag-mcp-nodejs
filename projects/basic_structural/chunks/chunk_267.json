@@ -1,0 +1,17 @@
+{
+  "id": "chunk_267",
+  "text": "-   les dalles portant dans deux directions, improprement appelees \n« dalles sur quatre \nappuis », \n-\nles dalles portant sur des appuis ponctuels, tels les planchers-dalles. \nOn appelle plancher nervure ou dalle nervuree, !'ensemble d'une dalle de faible epaisseur \net de nervures paralleles et \nrapprochees, de I' ordre de 0,50 m a 2 m d 'entre axes de nervures. \nOn appelle plancher-caisson, !'ensemble d'une dalle de faible epaisseur et de nervures croi-\nsees \nperpendiculaires et peu espacees, de 0,50 m a 1,50 m d'entre axes de nervures. \nLes dalles sur sol elastique soot etudiees a Ia fin du chapitre 4. \n2.1. Generalites -  Deux methodes de calcul \n2.1.1. Dans le domaine elastique \nLa relation entre Ia deformee w(x,y) et Ia charge appliquee p(x,y) a ete etablie par \nLAGRANGE: \n471 \n\np (x, y) \nD \naz az \nou .1 represente l'operateur laplacien ;----2 + -\n2 \noX oy \nCJ\n4\nw 2CJ\n4\nw o\n4\nw p (x, y) \nsoit ox4 + ox\n2\noi + ol = -  -D--\nEh3 \nD  = raideur de \nIa dalle = \n2 \n2 \n1 (1-v  )",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 267,
+    "line_start": 8626,
+    "line_end": 8665,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

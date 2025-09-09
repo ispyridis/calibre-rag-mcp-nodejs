@@ -1,0 +1,17 @@
+{
+  "id": "chunk_507",
+  "text": "charge repartie \nL -  portee entre \netais en m \nPlanchers \na poutrelles \nP -L par poutrelle \n(\"\" 0,60 m d'entre axes) \net entrevous \nP~2kN p = 2 kN/m\n2 \nPlanchers a predalles \nP .. a L pour une largeur a \nP~2 kN \nOn va montrer cependant, par un exemple simple, que ces valeurs peuvent etre insuffisantes \n[66]. \nLes volumes des bennes a beton varie de 600 a 3 500 litres ; les valeurs courantes sont dans \nIa gamme 1 200 a 1 500 litres. \nPrenons \nle cas d'un plancher a corps creux (entrevous) de 0,60 m d'entre axes et deportee \nL; le beton etant coule avec une benne de 750 litres remplie a 90 % (675 litres a 23 kN/m\n3 \nrepresentent un poids de 1,55 kN). Pour un beton courant, supposons que le tas de beton \nforme, avant etalement, un parallepipede de 1,20 x 1,20 x 0,27 m. \nLa surepaisseur de beton est done de 0,27 -0,04 = 0,23 m pour une table de compression \nde 4 em (partie de beton coule sur les entrevous). \nPour une portee L, on peut admettre Ia disposition de charges de Ia figure 99",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 507,
+    "line_start": 17723,
+    "line_end": 17748,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_478",
+  "text": "L'epaisseur des bacs varie \nde 0,75 a 1,2 millimetre (0,75 -0,88 -1,00 et 1,20 mm), Ia \nhauteur des ondes \nde 40 mm a 200 mm, suivant l'epaisseur finale du plancber. \nCes planchers font l'objet \nd'avis techniques qui indiquent les particularites des procedes et \nles limites d'emploi. \n10.2. Exemple \nNous etudierons une poutre continue de deux travees de 6,40 m deportee entre axes d'ap-\npui, avec une charge d'exploitation de 4  kN/m\n2 \net un poids de chape et revetements de \n1 kN/m\n2\n. Le beton coule en place a une resistance .de 25 MPa. \nLa documentation du fabricant indique (Fig.85), pour une charge de 5 kN/m\n2 \n(on prend \nen \ncompte toutes les charges autres que le poids propre de Ia dalle et du hac), une epaisseur de \ndalle de 0,22 m avec me tole nervuree ayant les caracteristiques suivantes : \n-  epaisseur : \n0,75 mm, \n-  hauteur hors tout du hac : 73 mm, \n590 \n-section d'acier: S = 11,95 cm\n2\n/m, • , . . \n_ distance du centre \nde gravite des aciers du bac par rapport a  Ia fibre infeneure : 31,4 mm,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 478,
+    "line_start": 16837,
+    "line_end": 16866,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_596",
+  "text": "a/3 \n* a/3 * a/3 * a/3 .r \na \nFig 23 -Deux nervures \ndans chaque direction \nPrenons maintenant deux poutres dans cha3ue direction. (Fig.23). La charge uniforme est \np et I'inertie de chaque poutre vaut : I = a h I 36. \n655 \n\nOn con:>id~re q'ue Ia c~arge P\n1 \nappliquee sur chaque nreud i se decompose en . \n= une reactton R\n1 \nrepnse par Ia poutre passant par Je nreud i et parallele a 1 'ax~ Ox, \n~e ~harge P;-R; repnse par la poutre passant par Je nreud i et parallele a l'axe Oy. \nOn ec~t alor:' q~e Ia fleche du point i est Ia meme pour les deux poutres passant par ce nreud \nOn obttent amst un systeme de n equations a n inconnues. . \n5.2. Plancher nervure ou plancher a poutres croisees ? \nConsiderons Ie plancher rectangulaire de Ia figure 21, constitue de: \n-  deux poutres de longueur Lx et d'inertie Ix \n-deux poutres de longueur Ly et d'inertie I  avec L < L \ny y X\" \nLes extremites sont supposees articulees, et Ia charge uniforme p est supposee concentree \naux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 596,
+    "line_start": 21015,
+    "line_end": 21039,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

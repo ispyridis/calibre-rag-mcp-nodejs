@@ -1,0 +1,17 @@
+{
+  "id": "chunk_366",
+  "text": "axes pour les ban des de dalles de largeur L~, et hauteur de dessus de plancher \na dessus de plancher pour les poteaux. Le calcul est a ettectuer independamment dans les \ndeux directions. \nPlanchers sur voiles, murs ou poutres : calcul en portique dans une seule direction. \nOn peut negliger les effets de portique et calculer Ia dalle comme une poutre continue sur \nappuis simples, si les supports sont normalement flexibles (cette simplification ne s'appli-\nque pas aux bandes de poteaux des planchers-dalles). \nOn peut egalement negliger les effets de la temperature et du retrait sous reserve que Ia \ncontrainte moyenne \nPIS ne depasse pas 3 MPa (ce qui est tres souvent le cas). \n7.3.4. Effets de la precontrainte \nOn peut considerer l'effet de Ia precontrainte comme constant le long de son trace. \n• \nAction radiale p = PI r (Fig.57) \nLe trace peut etre constitue de trois arcs de parabole, ainsi : \n-\nde A alA : PA = PI r A = 2 o A PI LA \n2 \n-de 1\n8 \n~ B :_ps: PI r\n8 \n~ 2 8\n8 \nPI L~\n2 \n-de lA a Is. Po-P I r\n0\n-\n2 0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 366,
+    "line_start": 12835,
+    "line_end": 12864,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

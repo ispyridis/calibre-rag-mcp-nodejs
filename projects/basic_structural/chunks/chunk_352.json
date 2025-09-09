@@ -1,0 +1,17 @@
+{
+  "id": "chunk_352",
+  "text": "1, 11, 12, 13, 14=? 7 3  4 5 6 \nI I \n1, 12, 13, 14=? a 4 5 1  2 \nI ' I 1 , 12, 13, 14=? g a 6 1  4 \nV~l idez-Vous les Donnees: Oui=1 , Non=O? 1 \nseme Ligne: Description des Triangles: 6 Lignes de a valeurs \n1: Numero du Triangle, \n2, 3 et 4 : Trois Numeros des Points des Sommets, \n5 et 6 : Deux Numeros de Points definissant I 'Axe d'Appui, \n7: Numero du Point de Deformee Haxi, \na: Charge en kN/m2. \nI, \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? \n1 \n1  2 \n6 \n1  2 6 \n14.25 \nI, \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? 2 2 6 3 2  3 * \nI, \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? 3  3 6 7 * \nI , \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? 4 7 6 4 5 8 * \nI, \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? 5 g 4 6 * \nI 9 6 \n1 \n2 \n• \nI, \n11, \n12, \n13, \nlA, \nIB, \nIG, \nP=? 6 \nVa I i dez-Vous \nles Donnees: \nOui=l \nNon=O? \n1 \n4DALLRUPT \n6eme Ligne: Description des Fissures: 3 Lignes de a valeurs \n1: Numero de Fissure, \n2 et 3: Deux Numeros des Points definissant Ia Fissure, \n4 et 5: Deux Numeros des Points definissant le 1er Axe, \n6 et 7 :  Deux Numeros des Points definissant le 2eme Axe,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 352,
+    "line_start": 12451,
+    "line_end": 12529,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

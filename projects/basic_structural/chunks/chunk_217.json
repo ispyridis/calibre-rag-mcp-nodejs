@@ -1,0 +1,17 @@
+{
+  "id": "chunk_217",
+  "text": "4090 GOSUB 4170 ' Calcul de ACERC \n4100 AINFX•.2\"ACERCIB:AINFY•AINFX\"BI A \n'\nQuadrillage \n4110 GOSUB 4660 • Torsion \n4120 GOSUB 1790 · Aciers Minimum et Transversaux \n4130 GOSUB 4460 · Poinconnement \n4140 GOSUB 10320 • Verification Contraintes dans les Bielles \n4150 GOSUB 7910 • Ferraillage et Resultats \n4160RETURN \n4170 R8M \n--------------\n4180 R8M Calcul ACERC pour 3 et 4  Pieux \n4190 Ul-0 \n4200 FOR 15•1 TO NP \n4210 U2•PM(!5)\"F(I5) \n4220 \nIF U2>UI THEN UI•U2 \n4230 NEXT 15 \n4240 ACERC•UIISU \n4250 \nUI•O \n4260 FOR 15•1 TO NP \n4270 U2•PMAS(I5)\"F(l5) \n4280 \nIF U2>UI THEN UI•U2 \n4290 NEXTI5 \n4300 U3•UIISLS \n'ELU \n'ELS \n4310 IF U3>ACERC TIIEN ACERC•U3 'Aciers de Cerces \n4320RETURN \n4330 \nREMl----------------\n4340 REM Semelle sur 4 Pieux \n4350 GOSUB 3010 • Dimensions et Charges \n4360 GOSUB 4170 ' Calcul de ACERC \n4370 ACERC•.8\"ACERC \n4380 AINFX•.2\"2.4\"ACERC:AINFY-AINFX 'Quadrillage \n4390 GOSUB 10320 ·Verification Contraintes dans les Bielles \n4400 GOSUB 4660 ' Torsion \n447 \n\n4410 GOSUB I 790 ' Aciers Minimum et Transversaux",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 217,
+    "line_start": 7135,
+    "line_end": 7178,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

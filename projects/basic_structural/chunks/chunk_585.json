@@ -1,0 +1,17 @@
+{
+  "id": "chunk_585",
+  "text": "Effort tranchant en phase de construction \nV\" = (1,35 g + 1,5 q) Ll 2 = 36,5 kN = 0,0365 MN \nCisaillement \n1:\" = V u I (b\n0 \nd) = 0,0365 I {0,20 X 0,49) = 0,37 MPa \n651 \n\nFlexion en phase d'exploitation \nCharges permanentes g = 5,59 kN/m \nCharges d'exploitation \nq =  1,5 m x 5 kN/m\n3 \n= 7,5 kN/m \nPortee entre nus L  = 7,44 m \nHauteur totale \nh = 0,62 m \nHauteur utile d = 0 ,62 -0,05 = 0,57 m \nDu fait que l'on a deux travees seulement, Ie moment sur appui est important: \n• (1,35 g + 1,5 q) L \n2\n18 par les trois moments, \n• (1,35 g + 1,5 q) L\n2\n18,5 par Caquot, \n• (1,35 x 213 g + 1,5 q) L 18,5 par Caquot minore, \n• 0,6 (1,35 g + 1,5 q) L\n2\n18 par les Regles forfaitaires. \nNous retiendrons \nIa methode de Caquot minore qui est Ia plus satisfaisante dans ce cas. \nMoment isostatique \nM\n0 \n= (1,35 g + 1,5 q) L\n2\n18 = 130 kNm = 0,13 MNm \nmoment \nsur appui = Mua =-(1,35 X 213 g + 1,5 q) L\n2\n18,5 = 106 kNm = 0,106 MNm \nmoment reduit J.l = Mua I (b\n0 \nJ2 crbu) = 0,1061 (0,20 X 0,57\n2 \nx 14,17) = 0,115 < 0,37, \ndone cru = 435 MPa.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 585,
+    "line_start": 20737,
+    "line_end": 20783,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

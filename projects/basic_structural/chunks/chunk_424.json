@@ -1,0 +1,17 @@
+{
+  "id": "chunk_424",
+  "text": "2\n). Ecrire Na !ignes de ce type. \nfc28 \nResistance caracteristique du beton (MPa) \nCa \n= 1 si !'on veut le calcul des aciers \n= \n0 dans Ie cas contraire. AIIer alors en ligne 47 \nfe \nLimite elastique des aciers (MPa) \nPir \n= 1 pour un portique de rive. Aller alors en ligne 44. \n= \n2 pour un portique intermediaire \nL2 \ny \nLargeur (m) du demi-panneau inferieur de Ia traverse du portique \nqui a une largeur B  = Ly\n1 \n+ Ly2 \nsg \n= 1 si le portique est supporte Je long de sa rive gauche \n= \n0 dans Je cas contraire \nsd \n=  1 si le portique est supporte le long de sa rive droite \n= \n0 dans le cas contraire \nSL \n= 1 si le portique est supporte longitudinalement \n= \n0 dans le cas contraire \nAutre \n= 1 pour effectuer un autre calcul de portique. Aller alors en ligne 3. \n= \n0 dans le cas contraire. Fin de calcul. \n8.5.2. Donnees de l'exemple \nPlanchet rez-de-chaussee \nTravee intermediaire \n'  titre plancher \n'  nom du portique \ncalcule \n'  nombre d'appuis \n4 \n0 \n5.25 \n0.2 \n0.5 \n0.5 \n0.5 \n0.3 \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n0.5 \n564",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 424,
+    "line_start": 14841,
+    "line_end": 14898,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

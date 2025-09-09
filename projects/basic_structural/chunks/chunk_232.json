@@ -1,0 +1,17 @@
+{
+  "id": "chunk_232",
+  "text": "7460 \nREM Titre de Semelle sur 4 Pieux \n7470 LPR!NT'SEMELLES SUR QUATRE PIEUX' \n7480 LPRINT'·····-···-------····--···· \n7\n490 LPRINT:LPRINT'Nom Nb A/B H Diam. Ecart. Quadsup Ainter At/s Tau SigPo SigPie SigB!e Angle \nEtt.Pieux' \n7500 LPRINT' \nm m m m Quadinf Cerces cm2/ m MPa MPa Mpa % Bielle MN' \n7510 LPRINT TAB<37);'cm2 cm2';TAB(58);'%';TAB(81);'Mini' \n7520RETURN \n7530 \nREM-----------\n7540 REM Message pour Aciers de Moments \n7550 UO• O:U1• 0 \n7560 FOR 14• 1 TO NCH \n7570 U2• (CAR(KN.I4)+WVA(KN.I4)'H(KN))/ PABR(KN.l4)/ PA(KN) \n7580 U3• (CBR(KN.14)+WVB(KN.l4)'H(KN))/ PABR(KN.I4)/ PB(KN) \n7590 IF ABS(U2)>UO THEN UO•ABS(U2) \n7600 IF ABS(U3)>U1 THEN Ul=ABS<U3) \n76i0 NEXTI4 \n7620 ON NP GOTO 7630,7640.7670,7670 \n7630 IF UO>.l OR U1>.1 THEN GOSUB 7690 ELSE 7680 \n7640IFU1>.1 THENGOSUB7690 \n7650 IF U0>. 1 THEN GOSUB 7700 \n7660 GOTO 7680 \n7670 IF UO>.l OR Ul > .l THEN GOSUB 7700 \n7680 RETURN \n7690 LPRINT' ATTENTION: Verifier que 1es Aciers d e Poteau reoouvrent les Aciers de Pieux plus (Diametre-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 232,
+    "line_start": 7604,
+    "line_end": 7632,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

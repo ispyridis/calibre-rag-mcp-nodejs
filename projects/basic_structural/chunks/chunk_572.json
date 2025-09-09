@@ -1,0 +1,17 @@
+{
+  "id": "chunk_572",
+  "text": "2330 ROT•X\"X/ 21/ ElL+ROTA \n2340 FL- X\"X\"X/611/ ElL+ROTA\"X \n2350 GOTO 2380 \n2360 ROT-(A\"L-L\"X+X\"X/ 21\n)/ElL+ROTA \n2370 FL- (X-L)\"(L\"A·L\"X/311-L\"L/311+X\"X/611)/ ElL+ROTA\"(X·L) \n2380RETURN \n2390 REM DONNEES \n2400 • NR -Nombre de Ressorts. NC -Nombre de Charges. L -  Portee \n2410 DATA 3.1.23 \n2420 ' NR Fois : \n2430 • Absclsse. Coef. sous Charges Concentree. Coeff. sous Couple Concentre \n2440 DATA 10.18.79,12.3 \n2450 DATA 11.5.18.79.12.3 \n2460DATA 13.18.79,12.3 \n2470' NC Fois: \n2480' Abscisse. Charge Concentree. Couple Concentre \n2490 DATA 11.5,0.12,0 \n2500 \n·Module d'Young et Moment d'Inertie de la Poutre \n2510 DATA 30000.0.000422 \n645 \n\n4.3.6. Programme« INERTORS » \nProgramme de calcul des moments d'inertie de flexion et de torsion de sections rectangu-\nlaires \net en Te. \nDonnees et resultats sur ecran \n0 \nINERTORS \nUoulez-Uous Enlrer les Donnas au Clavier=! , en DATA=2 =? I \nEcrilure des Donnees en For~al Libre : les Zeros en Fin de Ligne \npeuvenl elre oubl ies \nb, h bo ho <Fin=O>=? 1.50 0.65 0.30 0. IS \nb h \nbo",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 572,
+    "line_start": 20266,
+    "line_end": 20301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

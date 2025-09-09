@@ -1,0 +1,17 @@
+{
+  "id": "chunk_779",
+  "text": "=module d'Young instantane du beton \nn = Ea I Bi =coefficient d'equivalence beton-acier pour des charges de courte duree \nAh\n1 \n= aire de Ia section homogeneisee poutre + dalle avec 3 n (long terme) \nIho =moment d'inertie homogeneise de !'ensemble poutre-dalle a court terme (avec n) \nIh\n1 \n=moment d'inertie homogeneise de !'ensemble poutre-dalle a long terme (avec 3 n) \n8\n1 \n= poids de Ia poutre seule \n82 = poids propre de Ia dalle \nq =charge d'exploitation \n/.\n1 \n= fieche due au poids de Ia poutre (negative vers Ie bas) \nfo = contrefleche a mi-portee que l'on s'impose lors de Ia mise en place de I'etai (positive \nvers \nle haut) \nP = reaction de l'etai lors de sa pose= 648 (fo-.[g\n1\n) \nEa 1\n1 \nI (23 L\n3\n) (negative vers le haut) \nR \n=reaction de l'etai lors de sa depose = 11 8\n2 \nL 1 30-P (positive vers le bas) \nF, = effort de retrait du beton de la dalle = E, Ea I [ 1 I Ah\n1 \n+ n I Ac + (vh -0,5 h\n0\n)\n2 \nI lht1 \nCas de \nPHASE \nCourbe des \nSection \nMoment et fleche \nMoment et tleche \ncharge \nmoments \nresistante \nax=L13 \nax= Ll2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 779,
+    "line_start": 27654,
+    "line_end": 27703,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_541",
+  "text": "0,6 lc28 \n1,58 \n-3,60 \n6 \n+3 \nd'exploitation \nlc28 • 25 • 15 fib.sup. \n2,20 \n-0,97 \n+5 \nplancher \nimmediate \n6,51 \n- 4,26 \n+ \nm\naximum \n1128-2,1 \n0,6 lcj t \n-1 MPa \n22,88 \n4,97 \n6max \n• 24 fib. inf. \n624 \nContr. lim. de traction Contr. \nContr. \nCom Cas Resis· \n(MPa) maxi mini \nSection a \ncantrainte limite \nbi· \nde \nEtape \nlance \nde compression \n-haut plancher \nnai-char-\nprendre en \ndu baton \n-haul poutr. (+) \ncompte \n(MPa) \n(MPa) \n-haut poutr. H \nson ges \n-bas pl. et poutr. \n(Mpa) \n(Mpa) \n1 \n0,6 fc28 \n1,58 \n-3,60 \n+2 dito et charge \nlc28 • 25 \n• 15 fib.sup. \n+3 \nd'exploitation \n2,20 \n-0,97 \n7 \n+5 \nplancher \nimmediate \n0,61cj1 \n6,51 \n-4,26 \n+ \nminimum \n'128•2,1 \n• \n24 fib. inf. \n-1 MPa \n22,88 \n4,97 \n6min \n1 En service apres \n0,5fc28 \n2,01 \n-2,18 \n+2 partes finales sous \nfc28 • 25 \n•12,5 f.s. \n1.15 -1,42 \n8 \n+3 \nplancher \ncharges \n5,94 \n-4,71 \n+5 penmanentes \n,128 •2,1 0,5fcj1 \n-1 MPa \n18,36 \n3,68 \n+7 seules • 20 fib. inf. \n1 \n+2 \ndito avec \n0.6fc28 \n3,00 \n-2,18 \n+3 \ncharges \nfc26 • 25 \n• 15 fib.sup. \n1,15 \n-2,02 \n9 +5 plancher \nd'exploitation 5,73 \n-5,32 \n+ \nmaximum \n,128 •2,1 \n0.6fq1 \n-1 MPa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 541,
+    "line_start": 19050,
+    "line_end": 19165,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

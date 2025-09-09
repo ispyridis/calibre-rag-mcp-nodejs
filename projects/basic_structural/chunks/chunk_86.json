@@ -1,0 +1,17 @@
+{
+  "id": "chunk_86",
+  "text": "700 FOR ICM• l  TO NMP \n710 IF BP>O AND ELU<l.l THEN GOSUB 1090:GOTO 730' Beton Preoontraint en ELS \n720 GOSUB 5950 'Calcul des Moments et Eft. Normaux Resistants \n730 NEXTICM \n740 PRINT:INPUT'Voulez-Vous Recalculer avec Meme Geometrte et d'Autres Aciers : Oul•l, Non•O \n•';Ul:PRINT \n387 \n\n750 IF Ul•O TI-I£N 790 \n7 60 TOUR•! :IECR• l :GOSUB 3580 ' Lecture des Aciers \n770 IF E( 1)>0 THEN GOSUB 10950 ' Repetition des Donnees Aciers \n780GOT0690 \n790GOT0980 \n800 ICB• l \n810 GOSUB 4280 'Colcul deN, M , x. eo \n820 PRlNT:INPUT'Voulez-Vous la Courbe d 'lnteraction  : Oui• l . Non -o :\";Ul \n830 IF Ul>O TI-I£N GOSUB 11520 'Dessin de la Courbe d1nteraction \n840GOT0980 \n850ICB•  l \n860 GOSUB 4280 'Colcul deN, M , x. eo \n870 GOSUB 11520 ' Dessin de la Courbe d1nteraction \n880 PRlNT:INPUT'Voulez-Vous Recalculer avec M eme Geometrie et d 'Autres Aciers Oui•  l . Non• O \n• \";U1:\nPR1NT \n890 IF U1>0 TIIEN TOUR•  l :IECR•  1:GOTO 570 \n900GOT0980 \n910 FOR ICB• l  TO IPCT \n920 PCENT•PCEN(ICB) \n930 GOSUB 3430 ' Colcul d e As et d",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 86,
+    "line_start": 2763,
+    "line_end": 2791,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

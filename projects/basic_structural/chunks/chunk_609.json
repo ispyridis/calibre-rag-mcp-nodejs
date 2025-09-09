@@ -1,0 +1,17 @@
+{
+  "id": "chunk_609",
+  "text": "i,j, e, I \nde Ia poutre i a Ia poutre j : \ne: ecartemen~.entr~ Ia p~utre et Ia.precedente (ou l'appui) \nI  -moment d  mertte \n(m ) de flexiOn de Ia poutre, en commen~ant par Ies \npoutres paralleles \na Oy, puis celles paralleles a Ox \nRetour a la ligne 4 ou bien fin = 0 \n5° Ligne kb k\n2\n, \nk\n3\n, \nk\n4 \nki = coefficient d 'encastrement de I' appui i \nki =  1 pour un encastrement parfait \nki = 0 pour une articulation \n0 < ki < 1 pour un encastrement partie! \n6° Ligne i, P\n1 \nPi= valeur de Ia charge concentree (kN) sur le nreud i \ni \n= 0 pour fin de description des charges concentrees \nLes nreuds sont numerotes de gauche a droite en descendant. \nP4 \nAppui 3 \nAt =appui 1 \nP1 =poutre 1 \nN1 = noeud 1 \nPs \nI \nP1 \nllllt \n1111£ \n91 \n• \nAppui 1 \nP2 \nIM> \nIM< \nAppu12 \ne2 : e3 \nLx \nf.n \nf\"p \n~ \n.. \npui4 \nFig.27 bis-Poutres croisees \n660 \nI \n[ \n5.4.2. Exemple -Donnees \ntres encastrees a une extremite et articulees a l'autre. \npou · artie de 12 kNfm\n2 \net une charge concentree de 18 kN sur le nreud 11 (Fig.27 ter) \nChargerep .. \n4,80= \n4x 1,20",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 609,
+    "line_start": 21533,
+    "line_end": 21594,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_842",
+  "text": "1 -  Rechercher \nle plus grand cercle inscrit dans Ia section etudiee : diametre o \n2  -Paroi creuse equivalents d'epaisseur e -D 1 6  (non superieure a l'epaisseur de Ia \nparoi creuse rt~elle) \n3 -  L -perimetre de Ia ligne moyenne de Ia section creuse equivalents \n4-Q -aire comprise a l'interieur du peri metre L \nT \n't = 2en \nRectangle a $ b \nSection en Te \nh \n762 \nb \nb \nd9 T \ndx = -GK \n4en\n2 \nK =  -L-\ne =a /6 \nL=2b+4a/3 \nn = 5a (6b-a) /36 \nSomme des rectangles avec Ia meme rotation \ne\n1 \n= h\n0\n1 6 L\n1 \n= b-b\n0\n+4h\n0\n/ 3 \n0\n1 \n= 5h\n0\n(3b-3b\n0\n-h\n0\n) /\n36 \ne\n2 \n= b\n0\n1 6 L\n2 \n= 2h + 4b\n0\n/ 3 \n0\n2 \n= 5b\n0 \n(6h-b\n0\n) \n/36 \n2h\n0\n-\nQ~ \nK1 2 \n3L\n1 \nK\n1\nT \nT 1 = :::-:-::---:-:-\n2K1 + K\n2 \n3T\n1 \n't1 = h Q \n0 1 \n3T\n2 \n't2 = b0Q2 \nd9 T\n1 \nT\n2 \ndx = -GK\n1 \n= -GK\n2 \nBIBLIOGRAPHIE \nVoir aussi Ia bibliographie du Chapitre 6 -DALLES \n[1] \nCPT« Planchers » - Titre I-Cahier des Prescriptions Techniques communes aux pro-\ncedes de planchers -  Planchers nervures a poutrelles prefabriquees associees a du beton \ncoule",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 842,
+    "line_start": 30620,
+    "line_end": 30714,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

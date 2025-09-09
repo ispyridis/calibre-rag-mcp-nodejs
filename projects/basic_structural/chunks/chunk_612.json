@@ -1,0 +1,17 @@
+{
+  "id": "chunk_612",
+  "text": "Noeud 7. Charge -21.6000 leN \nNoeud 8. Charge-21.6000 leN \nNoeud 9, Charge-21.6000 leN \nNoeud 10. Charge-21.6000 leN \nNoeud II. Charge  -39.6000 leN \nNoeud 12. Charge-21.6000 leN \nRESULTATS \nno -  Numero du Noeud \nVx -Effort Tranchant suivant Lx en kN \nVy -Effort Tranchant suivant Ly en leN \nMx -Moment sulvant Lx en kNm \nMy • Moment suivant Ly en kNm \nrx -  Rotation sulvant Lx en mill1emes de radian \nry -Rotation suivant Ly en mill1emes de radian \nfx -  Fleche sulvant Lx en mill1metres \nty-Fleche suJvant Ly en mill1metres \nNoeucts \nI 2 \n1.500 3.000 \n3 4 \n4.500 6 .000 \nx• \nno• \nI \n2 \n3 \n4 \nI \nVx• 0.940 \n.0.296 \n0.311 \n.0.115 \n1.200 \nVy-22.918 \n34.955 \n37.677 \n29.951 \n(m) \nMx-1.231 \n0 .006 \n0.344 \n0 .940 \nMy• 2.662 \n2.218 \n0 .471 \n2.317 \nrx• \n.0.030 \n.0.007 \n0 .000 \n0.025 \nry-\n-0.051 \n.O.D78 \n.0.088 \n.0.067 \ntx-\n.0.042 \n.0.064 \n.0.071 \n.0.055 \nty-\n-0.042 \n.0.064 \n.0.071 \n.0.055 \n662 \nno• \n5 \n6 \n7 \n8 \nvx-\n1.903 \n-0.468 \n0.625 \n-0.369 \n2 \nvy-6.735 \n11.545 \n16.188 \n9 .659 \n2.400 \nMx-2.509 \n.0.126 1.106 \n1.747 \n(rN \nMy-19.311 \n30.580 32.620 25.913 \nrx• \n.0.064 \n{).Ql8 \n0.001",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 612,
+    "line_start": 21682,
+    "line_end": 21774,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

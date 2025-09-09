@@ -1,0 +1,17 @@
+{
+  "id": "chunk_821",
+  "text": "6fleche2 \n2  =  a I 'Ecran el sur I' lmprimanle \n3  = sur I· lmprimanle seulemenl, ' \n=? 3 \nCALCUL DE FLECHE suivanl le BAEL \nLes Donnees sur une meme Ligne sonl a Separer par un Blanc \nPortee L<m>, Lorgeur b<m>,Houleur Tolale h<m> Hauteur Uli le d(m) \n+ Largeur Ame bo<m>, Epaisseur Table ho( m) : ' \nL,b,h,d,bo,ho=? 6 I 0.26 0.23 \nHygrometrie Ambianle en • ( 55 l/4 Sud-Esl, 70 Ai I leurs=? 70 \nAge du Beton a Ia Premiere Elope de Chargemenl (jours> a? 15 \nfc28 <HPo> el fe<HPa> =? 25 400 \nNb Total de Charg. Tropezoidales Porliel les ( Perm. et Uor. )<21=? 2 \nUn Cas de Charge esl conslilue de I  ou plusieurs Charges lrapez. parliel les \nNo Cas de Charge, Absc.Debul(m),Longueur,Charge a Gauche(kN/m) Charge 0 Droile· \nNo,o,b,pl,p2•? I  0 6 9.5 9.5 ' · \nNo,a,b,pl,p2=? 2 0 6 55 \nElope de Chargement 2   : Dale(jours>=? 60 \nNo Cas Charge<Fin=O>, Fraction Charge=? 1 0.2 \nNo Cas Charge<Fin=O>, Fraction Charge=? 2 0.2 \nNo Cas Charge(Fin=O>, Fraction Charge=? 0 \nElope de Chargemenl 3   : Oale(jours>=? 720",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 821,
+    "line_start": 29478,
+    "line_end": 29499,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

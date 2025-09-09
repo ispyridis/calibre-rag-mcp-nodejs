@@ -1,0 +1,17 @@
+{
+  "id": "chunk_671",
+  "text": "DATA P3G.4.8.0 \n4020 \nDATA P3G.6.4.0 \n4030 \nDATA P3G.8,0 \n4040 DATA PI.2,P,8.4,2,0 \n4050 \nDATA P2G.2.8,0 \n4060 \nDATA P2G.5.6,0 \n7. LIAISONS ELEMENTS PREFABRIQUES \nBETON COULE SUR PLACE \n-\nLa transmission des efforts entre deux elemen d .   . \ntrelle en acier et une dalle en \nbet I. ts e nature dlfferente, par exemple une pou-\nbetons d'ages differents est f, o: co~ ee sur place,,ou bien encore entre deux elements en \nnomenes de fluage et \nd; retra?t~c on es modules d  Young des deux materiau.x et des phe-\nOn se referera, pour les assembl . \n-  une predall CPT ages \nent_re un beton coule sur place et : \n_ e, au. \n~ « Planchers »-Tttre n [2], \n-\n:: ~aoluletreallle.prl~fabr~que~, au CPT-« Planchers »-Titre I [1] \nveo \nee prefabnque · · ' \n0 e precontramte, au CPT-« Planchers »-Titre Ill [3] \nn remarquera que les Titres I \nII , , . . \nCCBA 68 et n'ont pas encore \ne'tee~ .so~~ conformes a I ancten reglement de beton arme \nmts a JOur avec Ie BAEL. \n686 \nTrois points \nson~ a e~ami?er ~~~ particulierement :",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 671,
+    "line_start": 23715,
+    "line_end": 23751,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

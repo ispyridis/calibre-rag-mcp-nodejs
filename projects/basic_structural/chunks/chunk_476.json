@@ -1,0 +1,17 @@
+{
+  "id": "chunk_476",
+  "text": "3930 \nDATA FIN \n10. DALLES MIXTES BETON \nA BACS COLLABORANTS \n10.1. Generalites \nCes dalles sont realisees en beton coule sur un cofrage metallique qui tient egalement lieu \nd'armatures de traction (Fig.84). \n589 \n\nA \nb \nFlg.84-Dalles beton a bacs metalllques collaborants \nA vantages \n-Economie de Ia peau du coffrage et de !'operation de decoffrage, de l'etaiement pour les \nportees moyennes \nou petites ou le hac est autoporteur (2 a 3 m suivant les profils). \n- Rapidite \nde mise en reuvre, proprete du chantier, acces presque immediat sous le plancher, \nplate-forme circulable, mise \nen place manuelle des bacs par une equipe restreinte. \nlnconvenients \n-Section d'acier mise en reuvre en general superieure a Ia section necessite par le calcul, \nmais plus grande raideur des planchers \net done fleche plus reduite. \n-\nSensibilite au feu, au-dela d'un degre coupe-feu de 30 minutes (CF30), necessitant alors \nIa mise \nen reuvre d'une protection de Iaine de roche par exemple ou d'un faux-plafond",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 476,
+    "line_start": 16801,
+    "line_end": 16828,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

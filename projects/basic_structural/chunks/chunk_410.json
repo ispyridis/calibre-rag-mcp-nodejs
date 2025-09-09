@@ -1,0 +1,17 @@
+{
+  "id": "chunk_410",
+  "text": "-  calcul \nen poutres continues, sans tenir compte des poteaux, \n-\nferrailler les poteaux de rive pour reprendre 0,2 M\n0 \nsib< 2 h, 0,4 M\n0 \ndans le cas con-\ntraire, \n-  porte-a-faux autorises, \n-\nelements porteurs filants en rive autorises. \n554 \n8.4. E xemple \n8.4.1. Donnees \nPlancher-dalle d'un immeuble de bureaux represente sur Ia figure 71. \nCharges d'exploitation q \n= 2,5 kN/m\n2\n. \nEpa is· eur = L f 22 pour une dalle recevant des revetements fragiles (L/30 dans le cas con-\ntraire), (Art. E.4.8.5). \nsoit 5,4 \nI 22 = 0,245 m. Nous retiendrons h = 0,25 m. \nPoids des revetements, chapes et cloisons legeres = 1,5 kN/m\n2\n. \nBeton : fc\n28 \n= 25 MPa et acier : !~ = 500 MPa (HA ouTS). \n8.4.2. Verification des conditions \nOn verifie que toutes les conditions du tableau ci-dessus (voir§ 8.3.5) sont bien remplies. \n8.4.3.  Calcul des moments pour les bandes paralleles ti Ox \n(Fig.72) \nCharges: \ng = 24,5 kNfm\n3 \nX \n0,25 m + 1,50 kNim\n2 \n= 7,62 kN/m\n2 \nq = 2,5 kN/m\n2 \nPu = 1,35 g + 1,5 q = 14,04 kN/m\n2 \n2 \n3 \nA \nB \nc",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 410,
+    "line_start": 14225,
+    "line_end": 14275,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_433",
+  "text": "0.000 \n1.395 0.000 \n3 1.750 1.250 1.750 1.500 2.540 1.500 2.000 \n1.460 \n2.000 \n0.00 30.82 0.00 0.00 46.22 0.00 0.00 \n30.82 \n0.00 \n0.000 2.507 0.000 0.000 3.733 1.852 0.000 2.141 \n0.000 \n-----------------------------------------------------------------------------\n569 \n\nMetre Approche (par exces): 192.428 kg \nSoil 2.263 kgjm2 \nACIERS SUPERIEUR$ \nNOTA: !ere Ligne -:Largeur (m). \n2eme Ligne -:Moment (kNm). \n3eme Ligne -:Aciers (cm2jm). \n---------------------------------\n: : Demi-Bande Centrale : ---~~:·;~~;;~---------~~~;;;·Ce·----------\nSuperteure e ntrale \n-----------------------------: lnferteure . \n:   Trav. : Appul : Mi : Appui -~-~~~:-~·-;:;;·--~~;;~--:-~~~:-~·-;:;;·--~~-----~ \n: No :Gauche : Trav. : Droit :Gauche . Trav . Droit Gau h Tr . PPul : \n--------------------------· · · : c   e   : av. : Droit . \n---------------------------------------------. \n: 1 : \\~~1 : 1.250 : 1.750 : 1.500 : 2.540 1.500 2.000 1.460 ::---\n. 0.00 22.77 18.62 0.00 72.09 12.41 0.00 22.77 \n1.380 0.000 1.380",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 433,
+    "line_start": 15249,
+    "line_end": 15278,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

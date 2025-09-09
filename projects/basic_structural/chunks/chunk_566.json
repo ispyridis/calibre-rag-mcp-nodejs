@@ -1,0 +1,17 @@
+{
+  "id": "chunk_566",
+  "text": "660 A•XC(I3) \n670 GOSUB 2210:A(J1,Nil)• A(J1,NI1)+FL'P(I3):A(J2,Nil)• A(J2,Nil)+ROT'P(I3) \n680 GOSUB 2310:A(Jl ,Nll)•A(J I ,Nil)+FL 'T(I3):A(J2,NI1)•A(J2,Nil)+ROT'T(I3) \n690NEXTI3 \n700 IF KR(J)<>Oil TIIEN 720 \n710 FOR 133•1 TO Nll:A(Jl,I33)• 0ii:NEXT 133:A(Jl,J)•lil \n720 IF KT(J)<>OillllEN 740 \n730 \nFOR 133•1 TO Nll:A(J2,133)•0ii:NEXT 133:A(J2,NR+J)•lil \n740 \nNEXT J \n750 RETURN \n760REM \n770 REM Repetition des Donnees \n780 PRINT\"OONNEES':PRINT'-' \n790 PRINT USING'Portee-ilil.ililil m';L \n800 PRINT USING'Module dYoung de Ia Poutre • ilililililil MPa\";E \n810 \nPRINT USING'Moment d'Inertie de Ia Poutre-ilil.ilililllllilil m4';XIN \n820 PRINT:PRINT\"Ressorts':PRINT\"--' \n830 PRINT\"no Abscisse Coef. sous p Coef. sous C' \n840 PRINT\" m MN/ m MNm/m' \n850 FOR 1• 1 TO NR \n860 PRINT USING'ilil illl.ililil ilililllll.ililililil ililililll.ililililii';I;XR(I);KR(I);KT(I) \n870 IF KR(I)•O lllEN 900 ELSE KR(I)•lll / KR(I) \n880 IF ICT(I)• O lllEN 900 ELSE KT(I)•lii/ KT(I) \n890 KT(I)•-KT(I) \n900NEXTI \n910PRINT",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 566,
+    "line_start": 20053,
+    "line_end": 20081,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

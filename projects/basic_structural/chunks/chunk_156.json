@@ -1,0 +1,17 @@
+{
+  "id": "chunk_156",
+  "text": "de Ia contrainte de compression de Ia bielle \nLa contrainte de compression, sous le poteau, dans Ia bielle relative au pieu i est egale a \nabc= Fp; 1 (a b sin\n2 \n8J \nCette contrainte doit etre inferieure a Ia contrainte limite qui sera prise egale a 0,8 fc\n28 \nI Yb \nconformement l'articleA.5.1.315 du BAEL. De plus, on verifiera, suivant l'articleA.5.322, \nque: \nr. Fp;/ (a b sin\n2 \n8;) < 1,3 fc28 I Yb· \nLa contrainte en pied de bielle, au contact du pieu, vaut : \ncrbp = 2 PI (1t0\n2 \nsin\n2 \n8) ~ 0,8 fc\n28 \nI Yb (BAEL-article A.5.1.313). \nSi Ia contrainte de Ia bielle est depassee, on pourra avoir recours a J'article A.8.4.12 du \nBAEL \nsur les efforts localises, en prenant un rapport d'homothetie (b I Bl \nA defaut de pouvoir verifier la  contrainte avec cet article, on disposera alors d'un frettage \nen application \nde I' article A.8.4.2 du BAEL. \nCisaillement \nPar application \nde ]'article A.5.1.2 du BAEL 91, les charges situees a une abscisse a< 1,5h \ndu nude l'appui peuvent: \n-etre negligees si a< 0,5 h,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 156,
+    "line_start": 5068,
+    "line_end": 5099,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

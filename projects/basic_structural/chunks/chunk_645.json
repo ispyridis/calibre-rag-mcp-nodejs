@@ -1,0 +1,17 @@
+{
+  "id": "chunk_645",
+  "text": "2 \net constitue (Fig.28) : \nSmt un P an . · k 2 d   1 60 d rtee \n• \naillebotis de masse egale a 35 g/m et e    , m   e po , \n= ~eW:sc poutrelles denommees P3 de 2,80 m deportee reprenant une largeur de 1,60 de \n·nebotis soit 16 kN/m, 11 \ncat \n4 \n't ndaires P2 de 9 60 m de portee ( = 6 x 1,6 m) et recevant 5 poutre es \n_ de pou res seco ' \n· ulierement espacees de 1,60 m . \nreg \n· · 1 p 1 de 8 40 m deportee (3 x 2 8 m) recevant 2 poutres secondaues \n_ \nde 2 poutres prmctpa es , ' \naux abscisses 2,8 m \net 5,6 m. \nLes calculs sont \na effectuer suivant les CM 66. \n6.4.3. Donnees \n1 \n235 \n3 \n5 \n2 \nP3,15,X,2.8 \n0,2 \n16, 16,0,2.8, 1.5 \n0.56,0.56,0,2.8, 1.333 \nP2,4,X,9.6 \n5,0 \nP3G,l.6,0 \nP3G,3.2,0 \nP3G,4.8,0 \nP3G,6.4,0 \nP3G,8,0 \nP1,2,P,8.4 \n2,0 \nP2G,2.8,0 \nP2G,5.6,0 \n• \ncalcul suivant les CM 66 \n'limite elastique de l'acier (MPa) \n• \n3 'types de poutres calcules . \n• 5 charges concentrees par poutre au maxtmum . \n• 1 charge trapezoldale partielle par poutre au maxtmu~ \n• nom, 15 poutres identiques, profile a dete~~er, portee .= 2.8 m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 645,
+    "line_start": 22886,
+    "line_end": 22934,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

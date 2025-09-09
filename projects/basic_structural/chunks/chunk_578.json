@@ -1,0 +1,17 @@
+{
+  "id": "chunk_578",
+  "text": "Fig. 18 -Plancher nervure -Coupe sur nervures et predalles \nPredalles a pose manuelle : epaisseur de 4 em ( ce qui correspond a 1' epaisseur minimum \nsuivant \nBAEL 91 § B.7.6.1 pour les predalles de petites dimensions), largeur 0,40 m, lon-\ngueur 1,29 m , \nsoit un poids de 0,04 x 0,40 x 1,29 x 23,5 = 0,485 kN (50 kg a poser par deux \nouvriers). \nDaile: epaisseur minimum= deux fois l'epaisseur de Ia predalle (BAEL 91, § 8.7.6.0), soit \n8 em. \nCequipouruneporteede 1,29mcorresponda unelancementde 129/8 = 16 < 30 OK \nNervures : pour des raisons de resistance aux moments sur appuis, nous retiendrons une \nJargeur \nde 0,20 met une hauteur totale de 1/12 de Ia portee = 0,62 met une hauteur de \nnervure de 0,62 -0,08 = 0,54 m. \n4.4.3.  Predalle sans etai \nL'avantage des predalles (type PEREA) de petites dimensions est Ia pose sans etai et a Ia \nmain. \nHauteur totale \nh = 0,04 m; \nhauteur utile \nd = 0,02 m (aciers a mi-epaisseur), \nportee L \n= 1 ,25 m entre nus, \ncharges permanentes \nde chantier g\n0 \n= 0,04 m x 24,5 kNfm",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 578,
+    "line_start": 20499,
+    "line_end": 20525,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_664",
+  "text": "U1 \n2630 IF X>U1 THEN 2680 \n2640 \nVJ-Q'U2/L(l) \n2650 MJ=Q'U2'X/L(I) \n2660 FJ=Q\"U2' X/6/L(I)\"(X'X-U1'L(I)-U1\"U2) \n2670 \nGOTO 2710 \n2680 \nVJ=-Q'Ul/L(I) \n2690 MJ=Q'Ul /L(I)'(L(I)-X) \n2700 FJ=Q'U1'(L(I)-X)/6/L(I)\"(UI'U1-2'L(I)'X+X'X) \n2710 V=V+KPC(l,JI)'VJ:V1=VI +VJ \n2720 M-M+KPC(I,J1)'MJ:MI =MI +MJ \n2730 F=F+KPC(I,J1)'FJ:FI-FI +FJ \n2740REM \n2750RETURN \n2760 \nREM: Calculs de V.M.l: Charges Trapezoidale Partielle \n2770 P=(QJa,J1)+Q2(l.J1))/2'A2(I,JI ) \n2780 \nU1=3'L(!)-3'AI(l.J1)-A2(I,JI) \n2790 VA=A2(I,J1)/6/L(I)'(QI(I,J1)'U1 +Q2(I,JI)'(U1-A2(I,J1))) \n2800 VB=VA-P \n2810 C=L(I)-A1(l.Jl)-A2(I,JI) \n2820 UO= A2(1,J1 )\"3/120/L(I)'(Q l(I,J1 )'( 4 'A2(I,J 1)+ 15'C)+Q2(1,J 1)'(A2(l,J I )+5' C))+ VB'CA3/3/L(I)-V A / 6/ \nL(I)'(A 1(1,J I)+ A2(1.J 1))A2'(L(l)+2'C) \n2830 IF X>AI(I,J1) THEN 2880 \n2840VJ=VA \n2850 MJ=VA\"X \n2860 FJ-VA'XA3/6+UO'X \n2870 GOTO 3020 \n2880 \nIF X>AI(I,J1)+A2(l.J1) THEN 2960 \n2890 \nU1=X-A1(I,Jl) \n2900 U2- Q1(l,J1)'U1 \n2910 U31 =(Q2(l.J1)-Q1(I,JI))'U1'U1/2/ A2(l,Jl) \n2920 VJ=-U2-U31+VA \n2930 MJ=-U2\"U1/2-U31\"Ul/3+VA\"X",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 664,
+    "line_start": 23491,
+    "line_end": 23530,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_717",
+  "text": "k = M \nI M     d , Rd e n~n. e effort maximum applique qui est Ia fraction \nSdmax Rd e I effort resistant FRd· · \n704 \nL' effort resistant FRd est ega I a : \nF = 0,85 beffhofck I Yc pour un moment positif avec axe neutre dans Ia poutre, \nFRc = A J, 1 Ya pour un moment positif avec axe neutre dans Ia dalle, \nRa a Y (I 'axe neutre est dans Ia dalle si FRa < PRJ \nFRn = (Ast + Asz) /y~c I Ys pour un moment negatif. \nEn effet, \na !'exception des connecteurs ductiles qui permettent uncertain glissement du \nb6ton, Ia rupture des connecteurs est du type fragile. Si tous Ies connecteurs cedent, cela \nentraine \nIa ruine immediate de l'ouvrage, ce qui n ' est pas Ie cas d'une rupture par flexion. \nLeur espac\nement doit suivre Ia loi de variation de !'effort de glissement,  done celle de \n1 \n• effort tranchant. \nLes connecteurs sont \nconsideres comme ductiles ;;'ils permettent un glissement relatif d'au \nmoins 6 riun sous l'effort de glissement correspondant a leur resistance caracteristique. \nSections",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 717,
+    "line_start": 25238,
+    "line_end": 25259,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

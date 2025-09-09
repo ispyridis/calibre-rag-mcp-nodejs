@@ -1,0 +1,17 @@
+{
+  "id": "chunk_422",
+  "text": "23° Ligne Cons \n=  1 s'il y a des consoles en extremites gauche ou droite \n= 0 s'il n'y en a pas. Dans ce dernier cas, aller en ligne 30 \n24° \nLigne Lg \n(si Cons= 1) Portee a partir de l'axe de Ia console gauche (m) \n25° Ligne Kg \n(si Cons= 1) Charges permanentes de Ia console gauche (kN/m\n2\n) \n26° Ligne qg \n(si Cons= 1) Charges variables de Ia console gauche (kN/m\n2\n) \n27° Ligne Ld \n(si Cons= 1) Portee a partir de I' axe de Ia console droite (m) \n28° Ligne g\n4 \n(si Cons = 1) Charges permanentes de Ia console droite (kN/m\n2\n) \n29° Ligne q\n4 \n(si Cons= 1) Charges variables de Ia console droite (kNfm\n2\n) \n30° Ligne Tid \n31 o Ligne \n(si \nTid= 1) \n32° Ligne \n(si \nTid= 0) \nCNa fois) \n33° Ligne \n= 1 pour des \ntravees de memes portees \n= \n0 pour des travees de portees differentes. Aller alors a Ia ligne 32 \nL \nPortee pour des travees deportees identiques (m). Aller en ligne 33. \n~ -\nPortees entres axes de chaque travee i (m). Ecrire Na !ignes de ce type. \nc A \n= ~ si les charges permanentes des travees sont identiques, \n=",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 422,
+    "line_start": 14740,
+    "line_end": 14785,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

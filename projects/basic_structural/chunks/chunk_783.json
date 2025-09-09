@@ -1,0 +1,17 @@
+{
+  "id": "chunk_783",
+  "text": "1,00 \n1,00 \n1,35 1,35 1,35 \n1,00 1,00 \n1,00 \nbeff = largeur effective de Ia dalle =Min (b; L 14) = 2,20 m \nCas Cas Cas   Cas \n4 5 6 7 \n1,35· \n1,00 \n1,35 1,50 \n1,00 1,00 \n1,35 \n1,00 \n1,00 \n1,00 \n1,35 \n1,50 \n1,00 \n1,00 \n1,00 1,00 \n733 \n\nh\n0 \n= epaisseur de Ia dalle = 0,08 m \nEr =valeur du retrait final= 3,25 10-\n4 \n(environnement sec) \n~=limite elastique de l'acier de poutre = 235 MPa \nfck = resistance caracteristique du beton = 25 MPa \nAa = aire de Ia poutre acier =  116 cm\n2 \nAc = aire de Ia dalle beton = belfho =  1 760 cm\n2 \nIa =moment d'inertie de Ia poutre seule = 48 200 cm\n4 \nS =  moment statique de Ia moitie superieure de Ia poutre par rapport a son centre = \n1 \n100 cm\n3 \n(valeur lue sur le catalogue des aciers (10] \nEa =module d'Young de l'acier de Ia poutre 210 000 MPa \nE; =module d'Young instantanne du beton = 30 500 MPa (Eurocodes 2 et 4) \nn = Eaf E; = 6,885 \n8\n1 \n= poids de la poutre seule = 0,893 kN/m \n82 = poids de Ia dalle = 24,5 b h\n0 \n= 24,5 X 2,20 X 0,08 = 4,31 kN/m \nq =charge d'exploitation = 10 kN/m\n2 \n= 22 kN/m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 783,
+    "line_start": 27933,
+    "line_end": 27986,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

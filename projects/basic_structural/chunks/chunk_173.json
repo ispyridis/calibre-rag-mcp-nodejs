@@ -1,0 +1,17 @@
+{
+  "id": "chunk_173",
+  "text": "427 \n\nB \nA \nFig. 28 -Semelle sur 4 pieux -Geometrie \nLes entre axes des pieux doivent satisfaire les inequations · \ne1 ~ 1,5 (D\n1 \n+ D\n2\n) \net e\n1 \n~ 1,5 (D\n3 \n+ D\n4\n) \n· \ne2 ~ 1,5 (D\n1 \n+ D\n4\n) et e\n2 \n~ 1,5 (D\n2 \n+ D\n3\n) \n9.5.1. Dimensionnement et efforts dans les bielles \n~a transmi~ion de !'effort du ~o~eau aux quatre pieux s'effectue au moyen de quatre biel-\nr~rk:ap~r c~a~~~~~~.e gravlte des quatre aires du poteau, proportionnelles aux charges \n~:-souci de simpl.ification et sans changer les resultats de fa~on significative on peut con \n:~ :~~r \n0\n;~~~e;:;~s/ ~nt au milieu des quatre quadrants du poteau, aux ab~cisses ± a 1 4 \nOn peut alors determiner les longueurs horizontales des bielles qui sont toutes egales a : \nA. = 0,5 J ei + ei -0,25 J a\n2 \n+ b\n2\n• \nPour cl onserver a Ia bielle Ia pente minimum de 45o, ou conseillee de 52o a 54o s l'h ._ \nzonta e, on prendra un bras de levier : ur on \nzmini = A \nZcons = I ,3 A. \n!t ~omposante horizontale de chaque bielle inclinee vaut alors : \nI FP! cotg e = Fp; A./ z",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 173,
+    "line_start": 5794,
+    "line_end": 5842,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

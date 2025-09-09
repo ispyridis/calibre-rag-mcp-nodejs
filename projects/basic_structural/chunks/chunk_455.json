@@ -1,0 +1,17 @@
+{
+  "id": "chunk_455",
+  "text": "kj fcj-crbo Mrbt 0,86x50-6,78 0,01952 \nv BA = f. -C1 X 50-6 78 1 8 = 0,00909 MN \ncj bo • • \nYul(2) =Mer/ X+ VBA = 0,0738/1,8 + 0,00909 = 0,05 MN \nLa rupture par cisaillement-compression est preponderante car Vu\n1\n(\n2\n) \n< Vul(l)· \nPour Ia zone non-fissuree par flexion, pres des appuis : \n't = Cv J,j [\n1 \n+ ~ L\n0 \n+ h/2 Fpm] O,S \nu2 yb 3 Le BJ,j \n0,85 X 3,6 [ 2 0,02 + 0,2/2 0,469 J O,S \n't\"\n2 \n= 2 \n1 \n+ J 1,152 0, 13025 x  3,6 = \n1\n•\n582 \nMPa \nVu2 = 'tu2 h\n11 \nz = 1,582 X 0,29 X 0,1402 = 0,064 MN \nOn veri fie bien que 1 'effort tranchant ultime V u = 0,0438 MN est inferieur a Ia fois a I' effort \ntranchant \nresistant a 1 'abscisse x = 0 (0,064 MN) eta celui de 1' abscisse 1,80 m (0,050 MN) \n9.5. Programme« CARAMEC » \nProgramme de calcul des caracteristiques mecaniques d 'une section quelconque, definie par \ndes \ntrapezes, cercles ou derni-cercles, avec vides ou aciers. \n1° Ligne \n2° Ligne \n3° Ligne \n(N fois) \n4° Ligne \n<Nv fois) \n580 \n9.5.1. Mode d'emploi \nTitre \nTitre(= FIN pour terminer le passage) \nN,N.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 455,
+    "line_start": 16103,
+    "line_end": 16151,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

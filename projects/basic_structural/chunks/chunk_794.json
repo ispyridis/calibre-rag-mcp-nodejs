@@ -1,0 +1,17 @@
+{
+  "id": "chunk_794",
+  "text": "a venir : \n-l'Eurocode 5, qui sera repris comme norme fran~aise (contraintes caracteristiques, etats-\nlimites ultime et etats-limites de service) ; \n-Ia norme NF B 52-001 a paraitre en 1993 ( contraintes caracteristiques et contraintes \nadmissibles) ; \n-Ia norme europeenne EN TC 124-207 pour le lamelle colle qui sera une future norme \nfran~aise. \nLes fleches admissibles en ELS sont (CB71): \n-  1/300° de la portee sous ]'action des seules charges permanentes; \n-  1/150° de Ia portee sous l'action de }'ensemble des charges. \n737 \n\n10.3. Caracteristiques mecaniques \nOn peut admettre les relations suivantes pour determiner la contrainte admissible · \n-contra!nte admissible= resistance moyenne 1 2,75; . \n-  contramte admissible = \nresistance caracteristique 1 2,275. \nDe \nmeme, resistance caracteristique = 0,83 x resistance moyetule (0,83 = 2,2751 2,75). \n10.3.1. Bois massifs \nModules d'Young \nEssence \nCia sse \nModule \nPoids \net poids \nvolumiques \nd'Young volumique \nMPa kN/m\n3 \nProjet norme europeenne",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 794,
+    "line_start": 28310,
+    "line_end": 28340,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

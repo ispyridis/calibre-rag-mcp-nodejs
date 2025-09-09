@@ -1,0 +1,17 @@
+{
+  "id": "chunk_641",
+  "text": "6.4.1. Mode d'emploi \nLes donnees entrees au clavier sur une meme ligne doivent etre separees par one virgule. \n1 \no Ligne Code \n1 \n= CM 66 et 2 = Eurocode 3 \n(Je \n=limite elastique de l'acier (MPa) \n675 \n\n3° Ligne \n5° Ligne \n7° Ligne \ngo Ligne \n(Nc fois) \n9° Ligne \n(Nt fois) \nNP \n= nombre de poutres calculees. Les poutres idenliques et identiquement char-\ngees ne sont a decrire qu 'une fois \nNmc \n= nombre maximum de charges concentrees sur une poutre \nNmt \n= nombre maximum de charges trapezoldales partieUes sur une poutre \nNom, Nb, Choix, L \nNom = nom \nde Ia poutre (par exemple P 105) \nNb = nombre de poutres identiques \nChoix = X pour un profile de dimension it determiner (recherche du profile \nle plus Ieger satisfaisant aux conditions de contraintes et de fleche) \n= P pour un profile de hauteur au moins egale a celle du profile precedernment \ncalcute \n= < ... pour un profile de hauteur au plus egale it Ia valeur indiquee en mm \n(ex: < 450 le programme recherchera un profile de hauteur inferieure ou \negale a 450 mm)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 641,
+    "line_start": 22775,
+    "line_end": 22809,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

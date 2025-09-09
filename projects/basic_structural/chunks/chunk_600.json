@@ -1,0 +1,17 @@
+{
+  "id": "chunk_600",
+  "text": "deportee Lx I 3 avec des aciers ce chapeaux sur appuis pour reprendre les moments negatifs, \naloes \nque le ferraillage des poutres de longueur Ly est celui d'une poutre sur appuis simples \ndeportee Ly avec deux charges concentrees P aux tiers et aux deux-tiers de Ia portee. \n5.3. Daile rectangulaire \nOn peut considerer une dalle rectangulaire comme constituee de nombreuses poutres paral-\nleles dans les deux directions Ox et Oy. On est done ramener au calcul d'un plancher a \npoutres croisees. \nPour commencer, prenons l'exemple d'une dalle cam~e de cote a, d'epaisseur h, que l'on \nva assimiler, en premiere approximation, a un plancher de deux poutres croisees (Fig.22) . \nPar raison de symetrie, la charge reprise par chaque nervure, en leur milieu, vaut 0,5 P, avec \nP = p a\n2 \nI 4, (partie hachuree), le moment est egal a: M = 0,5 (pa\n2 \n1 4) x a 1 4 = p a\n3 \n1 32 \npour une largeur reprise par Ia nervure de 0,5 a, soit par unite de largeur : \nm = M I (0,5 a)= p a\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 600,
+    "line_start": 21109,
+    "line_end": 21129,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

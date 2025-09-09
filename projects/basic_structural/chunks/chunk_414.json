@@ -1,0 +1,17 @@
+{
+  "id": "chunk_414",
+  "text": "Fig. 7 4 -Largeurs des panneaux et bandes \n~ ~epartition des ~o~en~ globaux calcules ci-dessus s' effectue suivant les coefficients de \na gure 68 et sont tndtques sur Ia \nfigure 75 d ' apres les calculs ci-apres. \n44,66 \nI \n---·~----\nFig. 75-Moments en kNrnjm \n558 \nAppui 0: \n- pannwu de rive : Mtotal = -10,24 kNm/m X 5,20 rc{ = -53,24 kNm a repartir en \n0,3 en bande de rive : 15,97 kNm sur 1,025 m, soit 15,58 kNm/m \n0,4 en bande centrale: 21,30 kNm sur 3,350 m, soit 6,36 kNm/m \n0,3 en demi-bande d'appui : 15,97 kNm \n-panneau intermediaire : M\n1018\n1 = -10,24 kNm/m X 5,50 m = 56,32 kNm a repartir en \n0,3 en demi-bande d'appui: 16,90 kNm, soit au total sur appui \n15,97 \n+ 16,90 = 32,87 kNm sur 1,65 m, soit 19,92 kNm/m \n0,4 en bande centrale : 22,53 kNm sur 3,850 m, soit 5,85 kNm/m \nValeurs symetriques pour le reste. \nTravee 1: \n-panneau de rive: Mtotal = 34,43 kNm/m X 5,20 m = 179,04 kNm a repartir en \n0,3 en bande de rive: 53,71 kNm sur 1,45 m, soit 37,04 kNm/m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 414,
+    "line_start": 14521,
+    "line_end": 14545,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_294",
+  "text": "A.bocisse x  -0.000 m. Ordonnee y-2.000 m \nFleche -\n0.00 rrun \nRotation x--0.88 rd/1000 \nRotation y-0.00 rd/1000 \nMoment x  -0.00 KNmjm \nMoment y  -0.00 KNmjm \nMoment de Torsion --1.03 KNmjm \nEffort Tranchant x-16.36 KN/m \nEffort Tranchant y  -0.00 KNjm \nReaction d'appui x-25.73 KN/m \nReaction d'appui y  -0.00 KN/m \nA.bocisse x  -4.000 m. Ordonnee y-2.000 m \nFleche -  -1.58 \nrrun \nRotation x  -0.00 rd/1000 \nRotation y--0.24 rd/1000 \nMoment x  -1. 99 KNmjm \nMoment y-17.55 KNmjm \nMoment de Torsion -0.00 KNmjm \nEffort Tranchant x  -0.00 KN/m \nEffort Tranchant y-3.18 KN/m \nA.bocisse x-8.000 m. Ordonnee y-2.000 m \nFleche \n•  0.00 rrun \nRotation x-0.88 rd/1000 \nRotation y • 0.00 rd/1000 \nMoment x •  -0.00 KNmjm \nMoment y  --0.00 KNmjm \nMoment de Torsion -1.03 KNmjm \nEffort Tranchant x  --16.36 KN/m \nEffort Tranchant y-0.00 KN/m \nReaction d'appui x--25.73 KNjm \nReaction d'appui y  -0.00 KN/m \nAl:::6cisse x  -4.000 m. Ordonnee y-0.000 m \nFleche -\n0.00 rrun \nRotation x-0.00 rd/1000 \nRotation y • -0.00 rd/ 1000",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 294,
+    "line_start": 9780,
+    "line_end": 9818,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

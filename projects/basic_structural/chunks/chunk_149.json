@@ -1,0 +1,17 @@
+{
+  "id": "chunk_149",
+  "text": "x dx \n(3) \nFig. 14-Semelle sur deux pleux. Methode des blelles suivant FREMY \nConsiderons maintenant que Ia bielle horizontale superieure a sa ligne moyenne a une dis-\ntan~ d de Ia face superieure de la semelle (Fig.l5). Appelons z la distance entre cette bielle \nhonzontale et le tirant inferieur. On a alors : z = d -o. \nLe meme raisonnement que pour la methode BLEVOT amene a rem placer d par z dans Ia \nformule (1) : \nPe ( a) \nT = 4z \n1\n-\n2e (\n4\n) \nI;-e probleme est de determiner la hauteur 20 de la bielle horizontale superieure. Une solu-\n~n peut consister a prendre Ia hauteur minimum necessaire en ELU eta considerer que le \nton de cette bielle travaille a la contrainte crb = 0,8 lc28/ 'Yb· \n~'effort de compression de Ia bielle horizontale vaut C = T = 2 0 b crb d'ou Ia valeur de 0: \nd: '!I (2 b crb) avec b = Iargeur transversale du poteau \n0 \n+ z et h = d + 0,05 m. \n415 \n\n\\ \n\\ \n\\ \n\\ \nI \nFig. 15 -Bielle superieure d'epaisseur 2 s \nRemarque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 149,
+    "line_start": 4867,
+    "line_end": 4897,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

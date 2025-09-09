@@ -1,0 +1,17 @@
+{
+  "id": "chunk_768",
+  "text": "moment a mi-travee 1 = 0,5 x 2,102 = 1,051 \nOn calcule les moments dus aux differents cas de charges et a leurs combinaisons aux \ndifferentes abscisses, que nous avons volontairement \nlimites dans cet exemple pour ne pas \nalourdir \nI' expose. Un decoupage en 10 tron~ons donne une precision suffisante. \nPar exemple, le moment maximum au milieu de Ia travee 1 est obtenu par chargement des \ntravees 1 \net 3 : \nM = M\n8\n1 \n+ Miso + Mhyper + M\n8\n2 \n+ Mq \navec \nM\n81 \n= 1,35 g\n1 \nL\n2 \nI 8 = 42,61 kNm \nM82 = 1,35 X 3 g\n2 \nL\n2 \nI 40 = 182,54 kNm \nMiso = P e\n0 \n=  -1 080 X 0,23 =  -248,40 kNm \nMhyper = 0,5 x 87,60 = 43,80 kNm (0,5 car a mi-travee), \nsoit \nMp = Miso + Mhyper =  -204,60 kNm \nMq = (22,076 + 1,051) 1,5 q = 23,127 X 1,5 X 35 = 1 214,17 kNm \nd'ou M = 1 234,71 kNm \n726 \n,...-\ncas \n1 \n2a \n2b \n2 \n3 \n4 \n5 \n' \nCalcul du \nCourbes des moments Extrema \nmoment \nPoids propre de Ia \nDIY\\ \n42,61 kNm \nOkNm \npoutre g1 : Mg1 \nMoment \nisostati-\n~\\~ \n248,4 kNm \nque \nde \nprecon-\n-248,4 kNm \ntrainte : \nMiso \nMoment hypersta-\n~ \n87,60 kNm \nA \ntique de precon-\nOkNm",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 768,
+    "line_start": 27017,
+    "line_end": 27088,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_496",
+  "text": "Si l'on met en place a Ia fois des aciers HA et des TS dans une meme section (pour reprendre \nun meme moment), Ia limite elastique a prendre en compte est Ia plus faible des deux. \n12.2. Aciers sur appuis et en travee \nLa moitie (Ia totalite en presence de charges mobiles) des aciers de travee doivent etre \nprolonges \njusque dans les appuis (BAEL § A.8.2.44). Deux solutions : · \n• \nPanneaux de TS en tiroir (Fig.93) \n1 \nt \nI I \no i o o [I I I o I <:.:: .. ,,.,,:,.7'' \nl \n~~ ~L. -----4 \nI L1 ~ \nf • \nFig. 93 -Panneaux de treillis soudes en tlrolr \nLes deux panneaux sont de meme section et de meme longueur L\n1\n. \nLa longueur de recou-\nvrement \n~ correspond a Ia zone de moment flechissant superieur au moment resistant de \nIa section d'un panneau, majoree de 1,6 h pour tenir compte du decalage d'arret des barres. \nLes deux panneaux sont ancres dans Ies appuis par : \n-\nune soudure sur appui intermediaire car en general V + M f z est negatif, \n601",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 496,
+    "line_start": 17494,
+    "line_end": 17522,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

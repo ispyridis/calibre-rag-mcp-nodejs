@@ -1,0 +1,17 @@
+{
+  "id": "chunk_388",
+  "text": "-12,22 \n-9,29 -12,3S \n-S,73 \nAcier passif retenu cm\n2 \n0,00 1,9S 0,00 0 ,00 \nSoit par metre \n-\nHAS s = 250 \n--\n(*) On prendra Ia surtension forfaitaire du BPEL(annexe 9, art.4.2) de 100 MPa, soil P'-P + 100 Ap -0,937 + 100 x \n750 x 1 o.s-1,012 MN -1012 kN. D'autre part h -0,32 met d' -0,03 m \navec <Jbu = 0,85 fc\n28\n11,5 =  17 MPa \n<Jsu = fe 11,15 = 50011,15 = 434.8 MPa en ELU \ncrs= 110 JT\\[\n128 \n= 110 JI,6x2,4 =215,6MPaenELS. \nOn constate que Ia contrainte minimum de - 0,81 MPa est superieure a -0,5 .ftj = - 0,99 MPa, \nainsi nous sommes \nautorises de ne pas mettre d'armatures de traction dans les zones tendut:S \nsauf si elles sont exigees en ELU. \nNous ne disposerons d'acier qu'au droit du premier appui intermediaire: HAS, espaces de \n250mm. \n7.4. 7. Armatures transversales \nLes armatures transversales, paralleles aux !ignes d'appui sont a calculer suivant les regles \ndu beton arme. Celles-ci, en !'absence de charges locaJisees et pour une dalle portant dans",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 388,
+    "line_start": 13566,
+    "line_end": 13593,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

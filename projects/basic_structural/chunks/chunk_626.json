@@ -1,0 +1,17 @@
+{
+  "id": "chunk_626",
+  "text": "2860 U1•RA(J8+J)/E:GOSUB 3080 \n2870 LPRJNT USING'IIIIf.fiiii';U1;:NEXT J:LPRINT \n2880NEXT JA \n2890RETURN \n2900REM------------------\n2910 REM Fleche F en X 1 due a Charge Unite en X2 Module E•l \n2920 IF XI <X2 THEN F•Q'Xl'(L-X2)'(X l'X 1 + X2'X2-211'X2'L)/611/L/XI:GOTO 2940 \n2930 f•Q'X2'(L-Xl)'(Xl'X1 + X2'X2-2f'Xl'L)/611 /L/XI \n2940B·L-X2 \n2950 UCI•-B'(L'L-B'B)/L/L/2* ·Moments d'Encastrement d'un Cote \n2960 UC2•-X2'(L'L-X2'X2)/L/L/2* \n2970 UC3•-X2'B'B/ L/ L · Moments d'Encastrement des deux Cotes \n2980 UC4•-X2'X2'B/L/L \n2990 C!•(UC!'XK! +(UC3-UCl)'XK2'XKI)'Q \n3000 C2•(UC2'XK2+(UC4-UC2)'XK1'XK2)'Q \n3010 f•F+Cl/XI'(X l'Xl/211-X1'Xl'X1/6# /L-Xl'L/3#)+C2'Xl'(X 1'X 1-L'L)/611/L/XI \n3020RETURN \n3030 \nREM-----\n668 \nA}lS(U\n1\n)>VMA THEN VMA•ABS(Ul) \n3040if \n3050 ~l)>CMA THEN CMA•ABS(Ul) \n3060 lF \n3070 RE'fll~l)>RMA THEN RMA•ABS<Ul) \n3080 \nIf ASS< \n3090 ~l)>FMA THEN FMA•ABS(Ul) \n3100lF-\"\"\"\" \n3J10 RE'fllRN ________ _ \n3120 ~ Calcul en Xl de v. c. R. F pour une Charge Q en X2 \n3130 lF X1>X2 THEN 3210 \n3140 \n3150 \ns-L-X2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 626,
+    "line_start": 22248,
+    "line_end": 22284,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

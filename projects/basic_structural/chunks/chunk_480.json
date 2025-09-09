@@ -1,0 +1,17 @@
+{
+  "id": "chunk_480",
+  "text": "Ma \nDesignons par : \n2 \n2 \ng = poids propre du bac = 10,05 kg/m = 0,099 kN/m . d ~ . \ng \n1 \n= poids du be ton pour une hauteur to tale de 0,22 m a pres deduction du volume des on e:' • \nc! dernier correspond a une epaisseur moyenne de 26 ~-. \nLe volume \nde beton est done de: 0,22-0,026 = 0,194 m fm et le pmds \ng\n2 \n= 0,194 x 24,5 kN/m\n3 \n= 4,75 kN/m\n2 \n. \ng\n3 \n= chape et revetements de s~l = 1 kN/m\n2 \nsott \ng = g\n1 \n+ g\n2 \n+ g\n3 \n= 5,852 kN/m \n591 \n\n•  Necessite ou non d'etayer. En phase de construction, avec une charge de chantier \nq = 1 kNfm\n2\n, \nles charges valent: \np = 1,33 (g, + g2) + 1,5 q = 1,33 (0,099 + 4,75) + 1,5 = 7,95 kNfm\n2 \npour la verification des \ncontraintes et \np = g + q pour Ia verification des fleches. \nOn verifiera pour Ies cas sans etai, avec un etai et avec deux etais, si les conditions de \ncontraintes < \n330 MPa et les conditions de fleche < L I 240 soot verifiees. \nDonnees \nInertia \ncm\n4 \n92,50 \nv' \nem \n3,14 \nv \nem \n3,86 \n1/V \ncm\n3 \n23,96 \n1/V' \ncm\n3 \n29,46 \ng = 91 +g2 \nkN/m \n4,85 \nq \nkN/m \n1,00 \np+g kN/m \n5,85 \n1,33p+1,5g",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 480,
+    "line_start": 16912,
+    "line_end": 16984,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

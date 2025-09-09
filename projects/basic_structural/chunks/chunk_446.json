@@ -1,0 +1,17 @@
+{
+  "id": "chunk_446",
+  "text": "de charge d'exploitation \net 1 ~/m d~ clots~n; n: nous n 'aurons pas a nous en preoccup-\nLa securite au feu etant assuree par un .aux. -p a 0 ' \nper. \n9.4.1. Giomitrie de Ia dalle \nNous prendrons une hauteur d'environ 1/~0o de Ia port~e .• soiet ~h= ~·g ~ci~= 0,188 m. Nous \nd 1 \nimmedtatement supeneur · • · \nretiendrons la valeur u cata ogudim~ . nt indiquees sur Ia figure 81. \nPour une largeur de 1 \n,20 m, les enstons so \n573 \n\nL'enrobage des torons est de 25 mm pour des Tl3. Ce qui conduit a des distances du cen.re \nde gravite des annatures a Ia face inferieure de Ia dalle egales a : \nd' = 25 mm + 13/2 = 31,5 mm pour du Tl3 \nL'excentricite est donnee par e\n0 \n=-(d'-v') \nLes caracteristiques mecaniques peuvent etre calculees par le programme « CARAMEC » \n(voir ci-apres) et sont indiquees dans le tableau suivant. \nUnites Section avant clavage Section apres clavage \nSection \nm2 \nSj a 0,13025 \ns-0,14092 \nMoment d'inertie \nm4 \n,, .. 0,00064179 \nI •  0,00066980 \nv \nm v\n1\n-\n0,10107 \nV a 0,1000 \nv' \nm \nv'\n1 \n= 0,09893",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 446,
+    "line_start": 15676,
+    "line_end": 15716,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

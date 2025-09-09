@@ -1,0 +1,17 @@
+{
+  "id": "chunk_380",
+  "text": "+ 2 ~ + 4 a3 = 9,2 x 0,261 13 + 16 x 0,26 I 15 = 0,461 radian \n• Perte par frottement (Art.3.3.11 et annexe 3 du BPEL) : \nflat = 0,8/,, (fa+ <px) = 1488 X (0,05 X 0,461 rd: 0,001 X 28m)= 76 MPa \ncar \ncrpo =OJ .{piX= 0,8 X 1860 = 1488 MPa, contrainte sous verin lors de Ia mise en tension. \n• Perte par non-simultaneite de mise en tension des torons et raccourcissement elastique \ndu \nbeton \n..1crn = 0,5 Ep crbco I Ebi \navec EP = I90 000 MPa pour les torons (BPEL, art.2.2.5) \ncrbco = contrainte moyenne du beton au niveau du cable sous charge permanente. \nCom me nous avons choisi d'equilibrer les charges permanentes par \nIa precontrainte \ncette contrainte est constante, quelle que soit Ia position du \ncable et vaut ' \np 0 I s = (J 0 Ap I s = I 488 X 750 X 10\"\n6 \nI 0,32 = 3,49 MPa \nEbi =module d'Young du beton le jour de Ia mise en tension, lorsque celui-ci aura \nune resistance \nd'au moins 23 MPa (resistance du beton sous l'ancrage), soit a \nIO jours pour un beton de 30 MPa de resistancefc\n28",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 380,
+    "line_start": 13186,
+    "line_end": 13208,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

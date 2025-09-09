@@ -1,0 +1,17 @@
+{
+  "id": "chunk_652",
+  "text": "679 \n\n220 INPUT UU$ \n230END \n240RruM----------------------\n250 RruM Lecture des Profils Nonnalises \n260 NFT-100 Nombre Maximum de Profiles Normalises \n270 DIM NOPR$(NFT),ZZB(NFT),ZZH(NFT),ZZS(NFT),ZZI(NFT),ZZIY(NFT),STA(NFT),AV(NFT) \n280 FOR \nIK 1•0 TO NFT \n290 \nREAD NOPR$(IK1) \n300 IF NOPR$(IK1)• 'FIN\" THEN NFT•IKI-I:GOTO 330 \n310 \nREAD ZZB(IKI),ZZH(IKI),ZZS(IKI),ZZI(IKI),:lZIY(IKI),STA(IKI).AV(IKI) \n320 NEXT IKI \n330 INPUT'Voulez-Vous Repeter les Donnees des Profiles Normalises:Oul•I,Non-O';UI \n340 IF U 1•0 mEN 420 \n350 LPRJNT:LPRINT' No Type Ep.Ame Hauteur Section Inertie Ij v Iy Giration M .Stat. Av\" \n360 LPRINT' mm mm cm2 cm4 cm3 cm4 em cm3 cm2' \n370 FOR IKI•O TO NFT \n380 IF NOPR$(IK1)•'FIN\" mEN 420 \n390 LPRINT USING'ililll \\ \\ ilil.il illlil# ililil#il.# ##il#illl#il.il  ililllil*ll#.# il#il###.# il##.illl #il#il#il.# \nil##.ilii';IK1 + I;NOPR$(IKI);ZZB(IKI);ZZH(IKl);ZZS(IK1);ZZI(IKl);ZZI(lKl)/ ZZH(IK1)'20;ZZIY(IKl);SQR(ZZI(lK1)/ \nZZS(IKI));STA(IK1);AV(IK1) \n400 NEXT IKl \n410 LPRINT \n420",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 652,
+    "line_start": 23160,
+    "line_end": 23187,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

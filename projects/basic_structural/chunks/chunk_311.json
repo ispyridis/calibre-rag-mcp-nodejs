@@ -1,0 +1,17 @@
+{
+  "id": "chunk_311",
+  "text": "M, ~\\j-22.68 \nd) \nFig.25-Methode des bandes \n;es moments sont calcules d'abord pour  chaque bande « x » (n° I, 2 et 3) et pour chaque \nande \n« Y » (n°4, 5 et 6) (Fig.25b). Les charges sont definies sur les figure 25-c et 25-d. Les \n~o~ents sont calcules comme pour une travee sur appuis simples entre les points d'in-\nha\nexton puis en console portant les reactions de cette travee sur appuis simples et ses propres \nc rges (Fig.25c \net d). \n499 \n\nBande 1-1 : pas de charge \nBande2-2: \nBande3-3: \nBande4-4: \nBandeS-5: \nBande 6-6: \nSoit x\n1 \nIa longueur chargee de chaque cote de Ia grande portee de 6 m de Ia \ndalle. \nPour \nle premier palier, x\n1 \nvaut 1 m (Fig.25a). Le moment positif \nM = \np (0,5x1)\n2 \n12 = 14x0,5\n2 \n12 = 1,75 kNm/m, carla Iongueurchargeeestde \n0,50 m de chaque cote de Ia travee de portee comprise entre points d'in-\nflexion, soit \n6 m -2 X 0,5 m = 5 m \nAu point d'inflexion, la reaction R vaut 14 X 0,50 m = 7 kN. \nLe moment negatif est \ndonne par : \nM  = -  R",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 311,
+    "line_start": 10637,
+    "line_end": 10676,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

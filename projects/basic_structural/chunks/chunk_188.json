@@ -1,0 +1,17 @@
+{
+  "id": "chunk_188",
+  "text": "rectangle dont le centre est le centre du poteau rectangulaire. \ne Les charges peuvent etre donnees en ELU et ELS. On peut entrer plusieurs cas de charges \npar semelle. \n•  Pour les notations, voir les figures 11 ( 1 pieu), 20 (2 pieux), 22 (3 pieux), 28 ( 4 pieux). \n9.8.2. Donnees \nDormees generales \nLigne 1 fe,fc, Fiss \nf e = limite elastique des aciers (MPa) \nfc = contrainte caracteristique du beton (MPa) \nFiss = 0 en fissuration peu prejudiciable \n=  1 \nen fissuration prejudiciable \n= 2 \nen fissuration tres prejudiciable \nLigne 2 \nTitre \n= titre du passage \nLigne 3 \nNP \n= nombre de pieux. On regroupera les semelles en fonction de leur nombre de \npieux \nLigne4 Nom \n= nom de Ia semelle ( 4 caracteres au maximum) \n= F pour fin \nde description des semelles de meme nombre de pieux, puis aller en \nligne 3. On obtient alors Ie metre et Ia repetition des dormees de !'ensemble des \nsemelles ayant un meme nombre de pieux \n= FIN pour fin \nde calcul \nLigne 5 \nN\n11\n, a, b, D, A, B, H pour sem. sur 1 pieu \nN\n11\n, a, b, D\n1\n, \nD\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 188,
+    "line_start": 6193,
+    "line_end": 6232,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

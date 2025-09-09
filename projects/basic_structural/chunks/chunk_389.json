@@ -1,0 +1,17 @@
+{
+  "id": "chunk_389",
+  "text": "Nous ne disposerons d'acier qu'au droit du premier appui intermediaire: HAS, espaces de \n250mm. \n7.4. 7. Armatures transversales \nLes armatures transversales, paralleles aux !ignes d'appui sont a calculer suivant les regles \ndu beton arme. Celles-ci, en !'absence de charges locaJisees et pour une dalle portant dans \nune seule direction, preconisent de disposer une section \nd'acier transversal d'au moins le \nquart de celle des aciers principaux. Cette \nregie est difficile d'application en !'absence \nd'aciers principaux. Cependant, i1 est necessaire d'avqir un minimum d'armatures transver-\nsalement pour reprendre des moments transversaux dus a des chargements autres qu'uni-\nformes sur !'ensemble de Ia largeur de la dalle. De plus, ces armatures limitent les conse-\nquences du retrait. \n544 \nNous Ies determinerons comme egales au quart de Ia spction d'acier longitudinal qui serait \nnecessaire en ELU, en !'absence de precontrainte. \nELU \nTravee 1 \nAppui2 \nMi-travee 2 Appui 3 \n(absc. \n0,4 L)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 389,
+    "line_start": 13589,
+    "line_end": 13610,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

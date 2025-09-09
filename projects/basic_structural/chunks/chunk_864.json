@@ -1,0 +1,17 @@
+{
+  "id": "chunk_864",
+  "text": "-  en \nbeton, 359 \n-  groupe de, 367 \nPigeaud, 477 \nPlanchers (floors) \n-a entrevous (hollow core slabs), 616 \n-  bois (timber), 736 \n-  caissons (waffle) (voir planchers \na poutres \ncroisees) \n-  dalles (flat slabs), \n470, 549 \n-inverses, 605 \n-  metalliques, 670 \n-  mixtes acier-beton (steel-concrete compo-\nsite floors), 695 \n-  mixtes \nbois-beton, 744 \n-\nnervures (ribbed floors), 471, 633 \n-a poutres croisees, 470, 653 \n-  precontraints, 531 \n-  types \nde planchers, 760 \nPoids volumique, Ill \nPortee de cal cui (design span), 7 \nPoutre (beam, girder, joist) \n-continue (continuous beam), 26, 610, 722 \n-sur sol elastique (on elastic soil), 296 \n-sur appuis ponctuels e lastiques, 637 \nPredalle (shuttering floor s lab, preslab), 604, 687 \nPre-dimensionnement (pre-dimensionning), 174 \nProgrammes \n-\n« CARAMEC » (caracteristiques mecani-\nques des sections), 580 \n-« DALLCIRC » (dalles circulaires), 507 \n-« DALLRECT » (dalle sur 4 cotes), 484 \n-« DALLRUPT » (dalles quelconques a Ia \nrupture), 522",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 864,
+    "line_start": 32058,
+    "line_end": 32097,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

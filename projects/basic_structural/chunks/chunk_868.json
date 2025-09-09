@@ -1,0 +1,17 @@
+{
+  "id": "chunk_868",
+  "text": "des poutres continues, 92 \n-  poids specifiques, 98 \n-  semelles superficielles, \n342 \n-  semelles sur pieux, 466 \nTableaux-resumes \n-beton arme, 46 \n-  dall\nes precontraintes par cables non adhe-\nrents, 546 \n-  reglements (six codes de calcul nationaux \net \ninternationaux), 765 \n-  semelles superficielles, \n342 \n-  semelles sur pieux, 466 \n-torsion, 761 \n-  types de planchers, \n760 \nTalon (poutre a talons) (nib), 758 \nTassement (settlement), 199 \nTorons (strands) (voir \ncables) \nTorsion, 761 \nTreillis \nsoude (WWM, welded wire mesh) \nTrois moments (three moment method), 9 \nVent (wind), 118 \nWestergaard, 332 \n773 \n\nPROGRAMMES DE CALCUL EN BASIC \n1 -<< STODOLA » Calcul des peri odes de vibration propre suivant Stodola-Vianello ou Ia \nmethode matricielle, calcul des structures au vent suivant NV 65 et au seisme suivant PS \n92 (p. 144). \n2 \n-«RAYLEIGH» Calcul de Ia periode de vibration propre  des structures suivant Ia \nmethode \nde Rayleigh, calcul au vent suivant NV 65, calcul au seisme suivant PS 69 (p. 164). \n3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 868,
+    "line_start": 32210,
+    "line_end": 32249,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

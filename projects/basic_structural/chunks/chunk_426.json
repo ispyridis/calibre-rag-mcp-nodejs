@@ -1,0 +1,17 @@
+{
+  "id": "chunk_426",
+  "text": "2\n) \n'  charges variables \n'fc28 ' \n'  calcul des aciers demande \n'  limite elastique des aciers \n'  portique intermediaire \n'  largeur \ndu demi-panneau inferieur d~ Ia traverse \n'portique supporte en rive gauche (vOile) \n0 \n0 \n'  non supporte en rive droite . \n'pas d'autre portique (en .realite, i1 y au~ait a calcule; le port.tque \nde rive dans cette direction et les porttques dans l  autre direc-\ntion) \n8.5.3. Donnees sur ecran \n_o \nPOCO \nTitre? Plancher haul de rez-de-chaussee \nReglemenl de Cal cui: \nO= BAEL Entre Nus <Charges Slaliques) . \n1-BAEL,Enlre \nAxes au Droit de I 'Appui <Charges Hob1 les) \n2: BAEL:Enlre Axes' <Appuis Poncluei~,Hac~~erie), avec Ecrelage Va/4 \n3= ACI-318,Enlre Axes au Droit de I Appu1 \n4= ACI-318, ld+Decalage Homenl Va/6 \n5= ACI-318,Enlre Axes, avec Ecrelage Va/4 \n6= BS-8110, Entre Axes, avec Ecrelage Va/4 \n7a DIN-1045 , Entre Axes, avec Ecrelag~ Va/~ Axes avec Ecrelage Va/4 \n8= EUROCODE 2,Enlre Axes au Droit de ! Appu1 ou Entre , \n10= BPEL,Dal les de Plancher Precontra1nl",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 426,
+    "line_start": 14951,
+    "line_end": 14982,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

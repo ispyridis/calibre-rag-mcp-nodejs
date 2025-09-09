@@ -1,0 +1,17 @@
+{
+  "id": "chunk_728",
+  "text": "9.6. Effets du retrait \nLes effets du retrait du beton peuvent etre negliges dans Ia verification en ELU pour les \nplanchers mixtes \nde batiment, sauf cas particuliers (Eurocode 4, art. 4.1.1). \nEn effet, Ia plastification du beton intervient de Ia meme fayon et avec la meme resistance \nque s'il n'y avait pas de retrait, mais au prix d'une rotation plastique un peu plus grande de \nIa poutre. \nLe calcul des effets du retrait en ELS peut etre necessaire pour determiner Ia deformation \ndu planchet qui en resulte. L'EC4 dispense de ce calcul pour des travees mixtes isostatiques \nlorsque L \nI H ;5; 20. \n9.6.1. Valeurs du retrait de base er \nLa valeur du retrait est donne par l'Eurocode 2: \n3,25 w-\n4\n: \ndans des atmospheres seches a l'interieur ou a l'exterieur de batiments, \n2,00 w-\n4 \n: dans les autres cas. \nLe BAEL (art. A2.1.22) donnent plus de details : \n1,5 \nw-\n4 \ndans les clirnats tres humides, \n2 \n10-\n4 \ndans les clirnats humides (France sauf quart sud-est), \n3 \nw-\n4",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 728,
+    "line_start": 25462,
+    "line_end": 25493,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

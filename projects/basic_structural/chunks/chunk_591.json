@@ -1,0 +1,17 @@
+{
+  "id": "chunk_591",
+  "text": "~e ~barge P;-R; repnse par Ia poutre passant par le nreud i et parallele a !'axe Oy. \nOn ecn.t alo~ q~e Ia fleche du point i est Ia meme pour les deux poutres passant par ce nreud \nOn obtlent a1ns1 un systeme de n equations a n inconnues. · \n5.2. Plancher nervure ou plancher a poutres croisees ? \nConsiderons le plancher rectangulaire de Ia figure 21, constitue de: \n-deux poutres de longueur L et d'inertie I \nX X \n-  deux poutres de longueur L et d'inertie I  avec L < L \ny Y Y x· \nLes extremites sont supposees articulees, et Ia charge uniforme p est supposee concentree \naux nreuds au travers de quatre charges P = p L   L 19 Les charges r\" art' 't · \nd · \" x y · cp 1es s1 uees pres \nes appws sont supposces transmises directement a ces appuis. \nly \n....... \nix \nLy \nL.x \nJl \n., \n.. \nFig. 21-Plancher a poutres crois~es 3 x 3 \nSi l'inertie I~ des poutres deportees Lx est faible et que Ly « Lx, on est en droit de enser \nque le fonct10~ement de I' ensemble est celui de nervures de portees Lx reposant f'ur des",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 591,
+    "line_start": 20907,
+    "line_end": 20930,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

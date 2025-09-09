@@ -1,0 +1,17 @@
+{
+  "id": "chunk_150",
+  "text": "\\ \n\\ \nI \nFig. 15 -Bielle superieure d'epaisseur 2 s \nRemarque \nEn realite, Ia charge apportee par le poteau n'est pas decomposee en deux charges concen-\ntrees PI 2 aux abscisses -a I 4 et + a I 4, mais en une charge repartie P 1 b sur Ia longueur \na. Le segment horizontal de Ia bielle comprimee, de longueur a 1 2, est a remplacer par un \narc de parabole \nde longueur a, ce qui ne change pas Ia valeur de z, ni de o pour un meme \nangle 8, propriete remarquable de Ia parabole. \nEXEMPLE: Poteau : 0,50 X 0,50 m avec une charge ELUde 3 MN, entre axe de pieux de \n1,80m \na) BLEVOT: d = 1,4 (e I 2-a I 4) = 1,085 m \nLe coefficient 1,4 correspond a un angle 8 = Arctg (1,4) = 54,5° et !'angle 9 correspond a \ntg e = d I (e I 2 -a I 4). \nEffort \nde traction du tirant inferieur T  : \nPe( aJ 3x 1,8 ( 0,5J \nT = 4d \n1\n-2e = 4xl,085 \n1\n-3,6 = \n1\n•\n071 \nMN \nValeur qu'il faut majorer de 15 %pour tenir compte d'une adaptation aux resultats d'essais \ncomme indique supra, soit 1,232 \nMN. \nb) FREMY: Meme hauteur d = 1,085 m",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 150,
+    "line_start": 4893,
+    "line_end": 4924,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

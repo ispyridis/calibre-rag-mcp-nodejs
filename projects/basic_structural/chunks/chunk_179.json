@@ -1,0 +1,17 @@
+{
+  "id": "chunk_179",
+  "text": "8\n~tt 't-1,75 I 1,71 I 1,46 = 0,70 MPa < 0,045 !,\n28 \nI 'Yb = 0 75 MPa \nI Cette condition n 'eta it ' . fi ' c. ' \ntenant d . pas ven ee, on pourratt prendre une contrainte limite majoree en \ncerce _co~~te ~ acte':> trav~rsant Ia surface -  aciers inferieurs de quadrillage et aciers de \ncomormement a l'arttcle A.5 .2.42 du BAEL. \nRemarque \nlln'apas't'  t · \ne e enu compte du poids propre de Ia semelle dans cet exemple. \n430 \n9.6. Action des moments -\nContinuite \nde l'effort de traction \nEn plus de I' action des moments ~xerces_ par les poteau~ qui _se trad~it par. des :fforts de \ncompressi\non ou de traction supplementarres dans Ies pteux, tl est necessatre d effectuer \ndeux verifications : \n-la continuite de la transmission de )'effort de traction eventuel en pied de poteau, \n-Ia torsion pour les semelles sur 2, 3 ou 4 pieux. \n9.6.1. Semelle sur un pieu \nL'effort de traction exerce en pied de poteau doit se transmettre au pieu par recouvrement \ndes attentes",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 179,
+    "line_start": 5992,
+    "line_end": 6015,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_26",
+  "text": "RET WALL.Is a program that sizes and designs the stem, heel and toe of a cantilever retaining \nwall by using the Ultimate Strength Design theory. The program determines the stability of \nthe section i.e. sliding, overturning and uplift pressure at heel and toe. Determines the \nrequired areas of steel reinforcements at base slab, heel and toe. Prints on the monitor \nscreen required equation locate cutting points of steel with given area of steel \nreinforcements and vice versa.  The program is written in advance basica language and can be \nfeed to a wide variety of programmable calculators, personal computers. Can be easily \nincorporated to the E. REVIEW CENTRE OF UC – BCF.  \n                                                           BASIC COMPUTER SYMBOLS \n     + ADDITION ^     RAISED TO THE POWER \n- SUBTRACTION SQR  SQUARE ROOT OF THE NUMBER \nMULTIPLICATION  * \n \nGOTO  =  JUMP LINE NUMBER \n      \\ DIVISION GO SUB =   GO  SUB ROUTINE",
+  "metadata": {
+    "book_id": 34880,
+    "title": "BASIC-STRUCTURAL-388457483-Retaining-Wall-Design-Analytical-and-Computer-Methods-By-Ben-David-CE",
+    "authors": "Ben David",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 39295,
+    "chunk_index": 26,
+    "line_start": 1101,
+    "line_end": 1115,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

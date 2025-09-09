@@ -1,0 +1,17 @@
+{
+  "id": "chunk_553",
+  "text": "-  1 em pour des elements proteges, \n-  3 em pour des elements soumis aux intemperies. \n4.2. Transmission transversale des charges concentrees \nLa nervure n° 3 (Fig.14), situee au droit de Ia charge Ppeut etre insuffisante pour reprendre, \na elle seule, 1' effort con centre, en flexion etfou en cisaillement. En fait, les nervures voisines \nno 2 et n° 4 et, dans une moindre mesure, les nervures n°l et n° 5, participent ala reprise \nde Ia charge P par flexion transversale de Ia dalle. \n635 \n\nu \nu \n2 \n3 \n4 \n5 \nFig. 14 -Piancher nervure \np \nInertial \nR2t I \nt R1 \nt~ \n)./6 = 0,75 \n2 \n){3 = 2,25 \n3 \n2,25 \n4 \n0,75 \nA-=4,50 \nFig. 15-Deformation sous charge concentree \nPar raison de symetrie (Fig.15), on R\n3 \n= R\n2 \nLes \nfl~heslt etfz des nervures no 2 et no 3, pour les poutres deportee L, sont egales a (Voir \nChapttre 2, type de charge 4) : \n-RtL3 \nIt = \n48\nEI (poutre sur deux appuis simples avec une·charge concentree a mi-portee) \n-RzL3 \nlz = 48EI",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 553,
+    "line_start": 19570,
+    "line_end": 19612,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

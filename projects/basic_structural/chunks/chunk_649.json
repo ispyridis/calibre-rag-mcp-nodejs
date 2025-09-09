@@ -1,0 +1,17 @@
+{
+  "id": "chunk_649",
+  "text": "Charge (kN) <ou Nu~ero de Poutre +G ou +D), Abscisse <~>, Coef.Pond. =? P2G,2.8,0 \nCharge <kN) <ou Nu~ero de Poutre +G ou +D), Abscisse (~), Coef.Pond.=? P2G,5.6,0 \n7777777777777777777777777777777777777777777777777777777777777777777777777777777 \nNbre Choix Long. Nc Nt \nNOM ... =P3 \n15 X 2.800 0 2 \nNOM ... =P2 \n4 X g.600 5 0 \nNOM ..• =P 1 \n2 p \n8.400 2 0 \nCharges \nCoeff \n16.00 16.00 0.000 2.800 1.500 \n0.56 0.56 0.000 2.800 1.333 \nP3G \nP3G \nP3G \nP30 \nP3G \n1.600 \n3.200 \n4.800 \n6.400 \n8.000 \n0 . 000 \n0.000 \n0.000 \n0.000 \n0.000 \nP20 2.800 0 .000 \nP2G 5.600 0.000 \n7777777777777777777777777777777777777777777777777777777777777777777777777777777 \nOK? \n678 \n6.4.5. \nResultats \nR£SULTAT5 \nMmax \nCisail. \nContr. \n---Nbre \nProfile \nEli.Tr.(kN) \nMPa \nMpa \nGauche \nDroit \nkNm \n!'I om \n-34.934 \n24.45 \n43.7 \n225.12 \n15 \nJPE160 \n34.934 \n29% \n96% \np3 \n261.52 \n26.6 \n226.13 \nJPE400 \n91.500 \n-91.500 \n4 17% \n96% \nP2 \n263.85 \n27.7 \n228.15 \n-95.144 \n2 \nIPE400 \n95.144 \n18% \n97% \nP1 \nca!cuiS suivant 1es CM 66 \n·te E!astique de rAcier • 235 MPa \nLlJll1 . \n------I 228.1197.1%1 .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 649,
+    "line_start": 22981,
+    "line_end": 23063,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

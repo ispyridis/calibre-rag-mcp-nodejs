@@ -1,0 +1,17 @@
+{
+  "id": "chunk_771",
+  "text": "-6,31 \n5' \nch. unite avec red. \nTravee 3 \n2,10 -1,40 \n-3,15 \n-4,91 \n-8,41 \n(a) \n= g1 +P+g2+q(3+4+5) \nM(a) \n-569,68 \n511,49 \n703,34 \n511,49 -569,68 \n(b) \n= g1+P+g2+q(3+4) \nM(b) \n-680,06 \n585,08 \n868,91 \n769,05 \n-128,15 \n(c) \n= g1+P+g2+q(4+5) \nM(c) \n-128,15 \n769,05 \n868,91 \n585,08 \n-680,06 \n(d) \n~ g1+P+g2+q(3+5) \nM(d) \n-238,53 \n-383,82 \n-345,28 -383,82 \n-238,53 \n(e) \n= g1+P+g\n2\n+q(4) \nM(e) \n-  238,53 \n842,63 \n1034,48 \n842,63 238,53 \n728 \nTravee3 \nCombinaison \nx/L-\n0,000 \n0,333 \n0,500 \n0,667 \n1,000 \ncas de \ncharge x = (m) \n0,000 \n4,833 \n7,250 \n9,667 \n14,500 \n1 \nM{g1iso) \n0,00 \n37,88 \n42,61 \n37,88 0,00 \n2a \nM(Piso) \n248,40 \n-248,40 \n-248,40 \n-248,40 0,00 \n2b \nM(Phyper) \n87,60 \n58,40 \n43,80 \n29,20 \n0,00 \n2 \n-  2a+2b \nM(P) \n336,00 \n-190,00 \n-204,60 \n-219,20 \n0,00 \n3 \ncharge \nunite \nTravee 1 \n3,50 \n2,34 \n1,75 \n1 '17 \n0,00 \n4 \ncharge \nunite \nTravee 2 \n-10,51 \n-7,01 \n-  5,26 \n-3,50 0,00 \n5 \ncharge \nunite \nTravee 3 \n-14,02 \n14,02 \n19,27 \n18,69 \n0,00 \n3' \nch. unite avec red. \nTravee 1 \n2,10 \n1,40 \n1,05 \n0,70 \n0,00 \n4' \nch. unite avec red. \nTravee 2 \n-6,31 \n-4,21 \n-3,15 \n-2,10 \n0,00 \n5' \nch. \nunite avec red. \nTravee 3 \n-8,41",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 771,
+    "line_start": 27337,
+    "line_end": 27473,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

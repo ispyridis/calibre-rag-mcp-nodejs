@@ -1,0 +1,17 @@
+{
+  "id": "chunk_240",
+  "text": "#IIII%\":PCBC/CLO \n8900 \nIF PCBC1<100\"TOL TIIEN 6930 llll MPa\"·SBC1· 6\"FC/ GB \n6910 \nLPR!NT USING\"Contrainte dans Ia Bielle, Cote Poteau Depassee :~11.1111 > llll.ntrainte' Relatlve deviant \n6920 LPRINT USING\"En Tenant Compte de l'Effet de Chroge Localisee. Ia Co \n11#11%\";PCBC1/CLO \n455 \n\n8930RETURN \n8940 \nREM -------\n8950 REM Lecture des Charges \n8960 ELU• l.35:RELI•O:NCH• O \n8970 IF IECR•I THEN PRINT:PRINT'E.L.U.\":PRINT\"-' \n8980 FOR ICH•I TO NTCH \n8990 IF IECR•I THEN 9050 \n9000 \nREAD U(O) \n9010 IF U(O)•O THEN 9130 \n9020 \nREAD U(l).U(2):U(3)• 0:U(4)• 0 \n9030 IF H(KN)>. I THEN READ U(3),U(4) \n9040 \nGOTO 9100 \n9050 \nIF H(KN)> .I THEN INPUT'N(MN) • Ma(MNm) • Mb(MNm) . Va(MN) . Vb(MN) -· ;CL$ \n9060 IF H(KN)<. 1 THEN JNPUT'N(MN) • Ma(MNm) • Mb(MNm) •';CL$ \n9070 GOSUB 1 300 ' Lecture en Format Ubre \n9080 IF U(O)•O THEN 9130 \n9090 \nIF U(O)<O THEN RELI• 1 :GOTO 9310 \n9100 NCH· NCH+ l:PABRCKN,NCH)• U(O):CAR(KN.NCH)-U(l):CBR(KN,NCH)•U(2) \n9110 WVA(KN.NCH)•U(3):WVB(KN.NCH)•U(4):WELU(KN,NCH)•ELU \n9120 NEXT ICH \n9130ELU•J",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 240,
+    "line_start": 7813,
+    "line_end": 7848,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

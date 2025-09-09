@@ -1,0 +1,17 @@
+{
+  "id": "chunk_710",
+  "text": "9.4. Resistance ELU a l'effort tranchant \nOn do it verifier que 1 'effort tranchant de calcul v Sd est inferieur a 1 'effort tranchant resistant \nVRd· \nYsds;yRd \nLa verification est a faire en phase d'exploitation, car i1 est rare que Ia charge de chantier \nsoit superieure a Ia charge d'exploitation et comme Ia section resistante est Ia meme, inde-\npendamment de Ia dalle beton dont on neglige Ia resistance a !' effort tranchant. \nPour \nu.•e poutre isostatique de portee L, des charges de poids mort de poutre et de daile \nrespectivement egales \na gl et g2, une charge d'exploitation q, !'effort tranchant de calcul \nvaut: Ysd = [1,35 (g\n1 \n+ g\n2\n) \n+ 1,5 q] Ll 2. \nL' effort tranchant resistant est donne par : \nYRd = Av/y J3 I 3fra \nLa section Av de calcul a !'effort tranchant est donnee par !'art. 5.4.6 de l ' EC3. \nPour des profils \nen I  ou H lamines et un effort parallele a !'arne, on peut prendre pour \nsection: \nAv = A\n0 \n-\n2 b lj + (tw + 2 r) It \navec: \nA\n0 \n= section totale du profile \nb \n= largeur hors tout",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 710,
+    "line_start": 25046,
+    "line_end": 25079,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

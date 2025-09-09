@@ -1,0 +1,17 @@
+{
+  "id": "chunk_461",
+  "text": "60GOT080 \n70 PRINT USING\"Erreur•fU . LigneUUI!':ERR:ERL:STOP \n80 NC•lO · Nbre de Troncons pour SIMPSON \n90 N9•1 0 · Nornbre de Points de Dessin \n100 DIM A(5l),B(51).H(5l),Z(NC+ 1),Y(NC+ 1).Al(6,51).U(l5),UMY(15) \n110 DIM TX(N9+ 1),TY(N9+ 1) \nJ20CLS \n130 \nCALL TEXTFONT(4):CALL TEXTSIZE(9) \n140 Pl•3.1415926f \nISO INPUT' Souha!tez-Vous Entrer 1es Donnees 1 • au Clavier . 2 • en DATA :•';lOON \n160 PRINT· Souha!tez-Vous Sortlr les Resultats :' \n170 PRINT • 1 • a l'Ecran seulement : \n180 PRINT • 2-a l'Ecran et sur Imprimante.\" \n190 PRINT.-\n3-sur Imprimante seulement :' \n200 INPUT' •';IMPR \n210 GOSUB 1050 · Lecture des Donnees \n220 GOSUB 17 40 ' Repetition des Donnees \n230 GOSUB 2830 ' Calcul S . m  . I des Trapezes \n240 GOSUB 2490 · Calcul S . m • I des Vldes et Aciers \n2SOSEC·S \n260V-M/S \n270VP-H-V \n280 !G• l-S'V'V \n290lV•lG/V \n300 lVP·lG/VP \n310 RO• IV /VP /S \n320 G!R•SQR(IG/S) \n330 GOSUB 1350 · Calcul de m 1 pour Calculer  z \n340M•S\"V-M \n3SOZ·IG/M \n360 GOSUB 3 120 \n370 GOSUB 630 \n380 GOSUB 3380 \n390GOTO 210 \n400END",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 461,
+    "line_start": 16303,
+    "line_end": 16339,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

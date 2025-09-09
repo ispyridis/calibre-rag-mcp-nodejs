@@ -1,0 +1,17 @@
+{
+  "id": "chunk_862",
+  "text": "sionnement \nDispositions constructives (detailing) \n-dalles, 601 \n-pieux, 362 \nEffort tranchant (shear force), 4 \nELS (SLS) \n= etat-Iimite de service (service \nlimite state), 195 \nELU (ULS) = etat-lirnite ultime (ultimate limit \nstate), 195 \nEntrepreneur, 2 \n771 \n\nEntrevous (hollow core) (voir planchers) \nEscalier (stairs) \n-\nvolee (night) \nEtais \nactifs (active proping), 731 \nEtat-limite (limit state), 195 \nExecution des travaux (erection, execution \nof \nworks), 2 \nFleche (deflexion), 5, 745 \nFondations (foundations) \n-superficielles (shallow foundations), 197 \n-  profondes (deep foundations), 391 \nFormulaire (de poutres), 92 \nGlissement (sliding) \n-  des semeUes, 223 \nGoujons (headed studs) (voir connecteurs) \nInteraction sol-structure, 267 \nJoints (settlement joints, structural joints, \nther-\nmal joints) \n-\nde dallages, 322 \nLagrange, 471 \nUvy,482 \nLiaison \n-  semelle-poteau (column-footing \nconnec-\ntion), 368 \n-\ntalon-lime, 758 \n-  table-nervure (web-flange connection), 758 \n-\nelement prefabrique -  element coule sur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 862,
+    "line_start": 31976,
+    "line_end": 32023,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

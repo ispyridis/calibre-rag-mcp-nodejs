@@ -1,0 +1,17 @@
+{
+  "id": "chunk_621",
+  "text": "1850 J<ETI.T_RN ________ _ \n1860 ~Repetition des Donnees \n1870 RJNT:LPRJNT'OONNEES':LPRINT'--' • \n1880 \nLP RJNT USING' U Poutres Paralleles a Ox de Portee IHI.UII m ;NX;LX \n1890 LP RJNT USING\"U Poutres Paralleles a Oy de Portee 1111.111111 m';NY;LY \n1900 LP RJNT USING\"Module d'Young •  IIUIHIII MPa\";E:LPRJNT \n19\n10 \nLP PU>O THEN LPRlNT USING'Charge Repartie •111111.111111 kN/m2';PU \n~~;~ ~RJNT:LPRINT'no lnerti~· E=rtemenr \n1940 \nLPRJNT'Poutre m4 \n1950 \nFOR 1• 1 TO NX+NY \n1960 \nLPRJNT USING\"IIII 111111.111111111111 1111.111111'; I;Xl(I);XE(I) \n1970 NEXT I \n!980 LPRINT \n!990 FOR I• I TO 4 . \n2000 \nLPRINT USING' AppUI no 1111';1; \n2\n010 \nIF XK(I)•l THEN LPRJNT\" ~castre';GOTO 2040 \n2\no20 \nIF XK(I) • 0 THEN LPRINT Articule :GOTO 2040 \n2030 \nLPRINT USING' Encastre a 1111 %';XK(I)'100 \n2040 \nNEXT! \n2050 LPRJNT . , \n206\no LPRJN'I\"'Charges Concentrees (incluant Ia Charge Repartie Eventuelle) \n2070 FOR 1•1 TO NX'NY \n2080 IF P(I)• O THEN 2100 \n2090 LPRJNT USING'Noeud 1111, Charge • 111111.11111111 kN\";I;P(I) \n2100 \nNEXT I",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 621,
+    "line_start": 22126,
+    "line_end": 22165,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

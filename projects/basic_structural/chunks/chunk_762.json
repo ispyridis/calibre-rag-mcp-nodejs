@@ -1,0 +1,17 @@
+{
+  "id": "chunk_762",
+  "text": "3 \nx 0,10 m x 3,50 m = 8,575 kN/m \n723 \n\nLa charge d'exploitation vaut: q = 10 kN/m2 X 3,5 = 35 kN/m \nDonnees \nL-\n14,50 \nm \ng1= \n1,201 \nkN/m \ng2~ \n8,575 \nkN/m \nq= \n35,00 \nkN/m \nP= \n1 080,00 \nkN \ne = \na \n0,23 \nm \ne1 = \n-0,23 \nm \ne2 = \n-0,19 \nm \nEn outre, pour reduire les valeurs absolues des m . \nredistribution \nde 40 %, valeur maximum aut . , oments sur a~puts, nous opererons une \nIe cas ici. Ainsi Ies moments \nsur a uis dus a~r~see pour d~ sect.wn_s de classe 1, ce qui est \ndurcissement \nde Ia dalle, seront J~ores de 40 ~~arges d explOitation, appliquees a pres le \n• Cas de charges et combinaisons de cas de charges \nLes cas de charges etudies sont . \n( 1) : poi.ds pro pre d~ Ia poutre a~ec \n81 \n(\n(;)): \n~~tartognede ~at _vrecol ntrai~te avec P, isostatique et hyperstatique \n· uru e sur a travee 1 \n(4) :charge unite sur Ia travee 2 \n(5) : charge unite sur Ia travee 3 \nOn determinera l'enveloppe des moments pour Ies combinaisons. \nCombi-\nCas \nde charge \nnaison \n1 \n2 \n3 \n4 \na \n1,35g1 \n1,00 p \nb \n1,35 g\n1 \n1,35g2 \n+1,5q \n1,35 g\n2 \n+1,5 q \n1,00 p",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 762,
+    "line_start": 26665,
+    "line_end": 26733,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

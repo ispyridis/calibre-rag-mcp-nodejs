@@ -1,0 +1,17 @@
+{
+  "id": "chunk_124",
+  "text": "IF IMPR>2 THEN 10260 \n10220 \nIF ELU>I.1 THEN PRINT USING\" Contrainte de Ca.lcu! du Beton-##### MPa\"·F9 \n10230 \nIF BP<! OR ELU>1.1 THEN PRINT USING\" Contr. de Ca.lcu! de I'Acier BA-###:## MPa';F5 \n10240 IF BP>O THEN PRINT USING' Limite Eiastique de I'Acier BP •####.#II MPa\";FPEG \n10250 IF BP>O THEN PRINT USING' Resist. Garantie de I'Acier BP •11###.#11 MPa\"·FPRG \n10260 IF IMPR< 2 THEN 10310 , \n10270 \nIF ELU> 1.1 THEN LPRINT USING' Contrainte de Ca.lcu! du Beton-###II# MPa\"·F9 \n10280 IF BP<! OR ELU> 1. 1 THEN LPRINT USING' Contr. de Ca.lcu! de I'Acier BA -##II :u MPa\";F5 \n10290 \nIF BP>O THEN LPRINT USING' Limite Elastique de I'Acier BP •II###.## MPa\";FPEG \n10300 IF BP>O THEN LPRINT USING' Resist. Garantie de I'Acier BP •##II#.## MPa\"·FPRG \n10310 IF FORME> 1.1 THEN 10390 ' \n10320 IF IMPR> 2 THEN 10350 \n10330 PRINT USING\"Section \nCirculaire: Diametre-##.### m';PHIP \n10340 PRINT USING'Armee \nde II# Phi II#';N6;SQR(4\"AIRA/P0'1000 \n10350 IF lMPR<2 THEN 10380 \n10360 LPRINT USING\"Section",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 124,
+    "line_start": 4086,
+    "line_end": 4107,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

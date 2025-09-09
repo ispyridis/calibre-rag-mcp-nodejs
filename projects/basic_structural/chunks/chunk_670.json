@@ -1,0 +1,17 @@
+{
+  "id": "chunk_670",
+  "text": "DATA HEM240.18.270, 199.6,24290,8!53 1060 60 j \n;:~ g~~~ HEM260,!8,290,219.6.313l0, 104sO.l2W.M.9 \nHEM280.18.5.3l0.240.2.39SSO.l3160. 1480 72 I \n3820 DATA HEC300. 16.320.225.1.40950. 13740 1460 6S 5 . \n3830 DATA HEM300.2!.340.303.1.59200.I94<JO 2040 W 6 \n3840 DATA HEM320.21,359,3!2,68140.197l0 2220 94 a· \n3850 DATA HEM340,21.377,315.8,76370.197l0 2300 Q8 6 \n3860 DATA HEM360.21.395,318.8,84870,19520.2490.l02 4 \n3870 DATA HEM400.21.432.325.8.104100.13340 279iJ 110 2 \n3880 DATA HEM450,21.478,335.4 ,131500, 19340.3!70.!19.8 \n3890 DATA HEM500,21,524.344.3. 161900,19160.3550.129.5 \n3900 \nDATA HEM550,21,572,354.4.198000.19160.3970.139.6 \n3\n3910 \nDATA HEM600,21.620.363.7,237400 18980.4390.149.7 \n920 DATA FIN ' · • · \n3930 \nREM Donnees sous Forme de DATA \n3940 DATA 1.235,3.5,1 \n3950 \nDATA P3,15.X,2.8.0,2 \n3960 \nDATA 16.16,0.2.8,1.5 \n3970 \nDATA 0 .56.0.56.0.2.8,1.\n33333 \n3980 \nDATA P2.4.X .9.6,5.0 \n3990 \nDATA P3G, 1.6.0 \n4000 \nDATA P3G.3.2,0 \n4010 \nDATA P3G.4.8.0 \n4020 \nDATA P3G.6.4.0 \n4030 \nDATA P3G.8,0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 670,
+    "line_start": 23681,
+    "line_end": 23719,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

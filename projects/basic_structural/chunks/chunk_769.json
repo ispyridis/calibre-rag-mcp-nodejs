@@ -1,0 +1,17 @@
+{
+  "id": "chunk_769",
+  "text": "~ \n87,60 kNm \nA \ntique de precon-\nOkNm \ntrainte : Mhyper \nMoment total de \n'~? \n336,0 kNm \n-219,2 kNm \nprecontrainte : \nMp \n~ 4 \n19,27 kNm \nCharge \nunite \nsur \n-14,02 kNm \nIa travee 1 \nA \n3,50 kNm \n~ \nCharge unite \n/\\ . \n15,77 kNm \nsur \n-10,51 kNm \nIa travee 2 \n~ \n~~ \n3,50 kNm \nCharge \nunite \n-14,02 kNm \nsur \n19,27 kNm \nIa travee 3 \nIS. \n727 \n\nTravee 1 \nCas de \nCombinaison \nX/L \n0,000 \n0,333 \n0,500 \n0,667 \n1,000 \ncharge \nx = (m) \n0,000 \n4,833 \n7,250 \n9,667 \n14,500 \n1 \nM{g1iso) \n0,00 \n37,88 \n42,61 \n37,88 \n0,00 \n2a \nM(Piso) \n0,00 \n-248,40 \n-248,40 \n-248,40 \n248,40 \n2b \nM(Phyper) \n0,00 \n29,20 \n43,80 \n58,40 \n87,60 \n2 \n= 2a+2b \nM(P) \n0,00 \n-219,20 \n-204,60 \n-190,00 \n336,00 \n3 \ncharge \nunite \nTravee 1 \n0,00 \n18,69 \n19,27 \n14,02 \n-14,02 \n4 \ncharge unite \nTravee 2 \n0,00 \n-3,50 \n-5,26 \n-7,01 \n-10,51 \n5 charge unite \nTravee 3 \n0,00 \n1 '17 \n1,75 \n2,34 \n3,50 \n3' \nch. unite avec red. \nTravee 1 0,00 \n20,56 \n22,08 \n17,75 \n-8,41 \n4' \nch. unite avec red. \nTravee 2 \n0,00 \n-2,10 \n-3,15 \n-4,21 \n-6,31 \n5' \nch. unite avec red. \nTravee 3 \n0,00 \n0,70 \n1,05 \n1,40 \n2,10 \n(a) \n= g1+P+g2+q(3+4+5) \nM(a) \n0,00 \n1013,68 \n1069,18 \n740,98 \n-569,68",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 769,
+    "line_start": 27084,
+    "line_end": 27223,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

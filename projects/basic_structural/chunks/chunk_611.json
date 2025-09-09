@@ -1,0 +1,17 @@
+{
+  "id": "chunk_611",
+  "text": "2 ' \nCoef. d'Encastrement =? 0 \nAppui \n3 ' \nCoef. \nd'Encastrement =? 1  . \nAppui \n4 ' \nCoef. \nd'Encastrement =? 0 \nCharge P du Noeud \ni  a \nj \n: \ni ,j ,P=? 11 \nCharge P du Noeud \ni \na \nj \n: \ni ,j ,P=? 0 \n5.4.3. Resultats \nDONNEES \n4 Poutres Paralleles a Ox de Portee 7.500 m \n3 Poutres Paralleles a Oy de Portee 4.800 m \nModule dYoung -30000 MPa \n11 18 \nQJ \n661 \n\nCharge Repartie -12.000 kN/m2 \nno Inertia Ecartement \nPoutre m4 m \n1 \n0.013050 1.500 \n2 0.013050 1.500 \n3 0.013050 1.500 \n4 0.013050 1.500 \n5 0.001305 1.200 \n6 0.001305 1.200 \n7 0 .001305 1.200 \nAppuJ no I Enoostre \nAppul no 2 ArticuJe \nAppuJ \nno 3 Enoostre \nAppul no 4 Articu!e \nCharges Concentrees (incluant Ia Charge Repartie Eventuelle) \nNoeud I. Charge-21.6000 leN \nNoeud 2. Charge -21.6000 leN \nNoeud 3. Charge-21.6000 leN \nNoeud 4, Charge-21.6000 kN \nNoeud 5. Charge-21.6000 leN \nNoeud 6, Charge-21.6000 leN \nNoeud 7. Charge -21.6000 leN \nNoeud 8. Charge-21.6000 leN \nNoeud 9, Charge-21.6000 leN \nNoeud 10. Charge-21.6000 leN \nNoeud II. Charge  -39.6000 leN",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 611,
+    "line_start": 21629,
+    "line_end": 21686,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

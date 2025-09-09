@@ -1,0 +1,17 @@
+{
+  "id": "chunk_178",
+  "text": "tage \nmtrumum de 4 cm\n2\n/m (Voir en 9.1 ci-dessus). \nHauteur \nde Ia bielle horizontale superieure : \nIS= T I (2 a crb) = 1,346 I (2 X 0,7 I 13,33) = 0,072 m \nHauteur utile d \n= z +IS= 1,333 + 0 ,072 = 1,405 m \net \nhaut~ur totale h = d + 0,05 = 1,455 m valeur arrondie a h = 146m \nNous ~tsposerons d'un minimum de 4 cm\n2 \npar \nmetre de largeUC: soit 5 HA 10 par metre. \nContramte dans \nIa bielle au droit du poteau : \nCJbc = (7 I 4) I (0,7 X 0,7 X sin\n2 \n9) = 5,68 MPa < 13,33 MPa OK \navec tg 9 = z f A = 1 ,3 \net crbc = 7 I (0,7 x 0,7) = 14,29 MPa < 21,66 MPa OK \nContrainte dans Ia bielle au droit du pieu : \ncrbp = 1,7~ I (1t X 0,.62J 4 X sin\n2 \n9) = 9,85 MPa < 13,33 MPa OK \n~ co.ntramte de C!Satllement de poinconnement a Ia distance h I 2 du contour du pieu est \nonnee par (BAEL - Art.A.5.2.42) : \n't = Fp/ (uc h) \nav~ I:_ perimetre uc = D  + 0,30 m + 1t (D +h) 18 =  1,71 m \n8\n8\n~tt 't-1,75 I 1,71 I 1,46 = 0,70 MPa < 0,045 !,\n28 \nI 'Yb = 0 75 MPa \nI Cette condition n 'eta it ' . fi ' c. '",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 178,
+    "line_start": 5961,
+    "line_end": 5996,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

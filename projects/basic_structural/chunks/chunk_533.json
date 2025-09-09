@@ -1,0 +1,17 @@
+{
+  "id": "chunk_533",
+  "text": "Fig.5-Dispositions BAEL \n619 \n\nLes fleches des planchers avec etais, calculees par les methodes classiques, peuvent etre \ndiminuees de 20% pour des hauteurs de plancher :5 0,20 met de 10% au-deJa, pour tenir \ncompte de Ia rigidite apportee par Ies entrevous. \nPour des planchers avec etais, on peut se dispenser de verification de Ia fleche \nsi h/ L2: M,/ (15 M\n0\n), siAsf (b\n0 \nd) 2: 3,61/e et si hf L2: 1/22,5 \nh = hauteur totale du plancher fini (m) \nL \n= portee entre nus (m) \nM, = moment maximum en travee (:5 M\n0 \nen cas de continuite) \nM\n0 \n= moment isostatique de Ia travee \nAs= acier longitudinal (cm\n2\n) \nb\n0 \n= Jargeur de Ia nervure (m) (Fig.5) \nd = hauteur utile du plancher fini (m) \nfe = limite elastique des aciers en MPa \n3.3.3. Dispositions du CPT-Planchers-Titre I \nCe Cahler des Prescriptions Techniques conceme les « planchers nervures a poutrelles pre-\nfabriquees associees a du beton couJe en reuvre ou associes a d'autres constitutuants prefa-\nbriques par du beton coule en reuvre » [1].",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 533,
+    "line_start": 18447,
+    "line_end": 18479,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

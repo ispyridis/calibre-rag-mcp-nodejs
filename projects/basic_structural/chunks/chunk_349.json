@@ -1,0 +1,17 @@
+{
+  "id": "chunk_349",
+  "text": "50510 \n60023 \n73456 \n84512 \n98614 \n1 1 2 6  1 2 6 14.25 \n226323* \n3367* \n476458* \n5946* \n619612* \n12623216 \n2672358* \n36912* \nI 8.1 25 \n20.17.9 \n3 0.1 4.9 \n6.5.3. Donnees (Fig.54) \n'nombre d'elements \n' \n4 points fixes \n, \n' 2 points parametres \n, \n, 3 points intersections de droites \n, \n' 6 triangles \n'3 fissures \n' plage du parametre At \n' plage du parametre ~ \n' plage du parametre ~ \nRemarques : \n8 \nt \n8 \ntilise les coordonnees de 6, \n- le point 6 doit \netre decrit avant le 8, car 6 < e u d ees des points fixes \n-  eviter des valeurs lirnites correspondant exactement aux coor onn \npour eviter des divisions par \nzero dans le programme, l · blancs L'asterisque * \n-  les donnees d'une \nmeme lig~e sont a sep~er par ~~~:ore ~:=me position, \nrem place les valeurs par les \n~utv~ntes de\n1\n, ladhg~e p~e~ fixes puis points parametres et enfin \n- les points doivent \netre numerotes dans or re . pom \npoints intersections de droites, \n• . . \n-  les \nzeros en fin de ligne peuve~t etrelol ~ts(PAS)NPA (PAS = 4 nombre de pas conseille). \n-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 349,
+    "line_start": 12329,
+    "line_end": 12382,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

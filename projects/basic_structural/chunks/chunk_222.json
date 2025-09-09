@@ -1,0 +1,17 @@
+{
+  "id": "chunk_222",
+  "text": "NBIN -O:AS 1-AINFX(IS I ):A 1· A:B l•B:AXY•  I \n5530 \nGOSUB 6430 · Cole A pour Nbre de Banes \n5540 NBINA•NBARI :ACI•O:AXY-3 \n5550 \nNBIN •O:AS 1-AINFY(IS l):A 1• B:B 1-A:GOSUB 6430:NBINB•NBAR 1 :ACI•O \n5560 NBIN•NB!NA:ASI•ASUPX(IS1):Al•A:B1•B:KSUP•l :\nAXY•l \n5570 GOSUB 6430 · Ferraillage Semelle Cote A \n449 \n\n5580 NBAR4•NBAR 1 :PHI4•PHI:JLB4•1LB:IRET4•IRET:AXY•3:LOM l•LOM \n5590 NBIN• NBINB:AS1•ASUPY(1Sl):Al•B:Bl•A:GOSUB 6430 'Ferraillage Semelle Cote B \n5600 DUI•DP \n5610 LPRINT USJNG\"U IUIII 11.1111 11.1111 #.iiii\";NPI(IS1);A;B;H;DU1; \n5620 LPRINT TAB(25);:LPRINT USING\"A.Sup.•llll U HAIIII \";NBAR4;PH14; \n5630 IF NP-3 THEN LPRINT US1NG\"s• II.IIIIII\";C3/NBAR4; :GOTO 5650 \n5640 LPRINT USJNG\"x IIII.U';ILB4; \n5650 LPRINT USING\" Croch-11111111 \";IRET4\"1000; \n5660 LPRINT USING\" If U HAIIII \";NBARI;PHl; \n5670 IF NP•3 THEN LPRINT USING\"s• II.IIIIII\";C2/NBARI;:GOTO 5690 \n5680 \nLPRINT USING\"x IIII.IIII\";ILB; \n5690 LPRINT USING\" Croch•llllllll \";IRET'IOOO",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 222,
+    "line_start": 7333,
+    "line_end": 7356,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

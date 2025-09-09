@@ -1,0 +1,17 @@
+{
+  "id": "chunk_735",
+  "text": "es \nD\nalle: epaisseur 0 ,10 m \nd' is L = 8 86 m \nPo~ee entreu~~e di'lf~ite elas;ique/y = 235 MPa (classe S2351 e~ Fe 360) \nActer dedpol dalle a prendre en compte comme table de compresston \nLarge\nur e a \nb \n= 8 86/4 = 2,215 m. \n~ff I \n3,500 \n3,500 \n100 \n$. I:::;::== \n350~1~ /4 \n... \n... \nI HEA360 I \nFlg.4\n4 \n_ Exemple de plancher mlxte ac/er-Mton \nDonnees \nUnites \nMPa \n25 \nResistance \nbeton fck \nMPa \n235 \nLimite elastique acier \nfy \nMPa \n14,17 \nContrainte de calcul \nbeton-0,85 fck I Yc \nMPa \n213,\n64 \nContrainte calcul acier • fy I Ya avec Ya • 1,1 \nMPa \n500,00 \nLimite elastique acier BA fyk \nmm \n3 500 \nEntre axes des poutrelles b1 \nkNim\n2 \n10,00 \nCharge d'exploitation q \nkNim \n1,00 \nCharge de chantier 01 \nm \n8,86 \nPortee L \n100 \nEpaisseur dalle \nmm \nRemarque . d \n1 \ndall t du choix de profile \nd tr \nde J'epatsseur e  a e  e \nL'optimisation \nde !'entre axe es pou es(E \n1 \nLotus \netc) en faisant varier les valeurs en \npeut etre realisee au moyen d'un tableur xce I t • \nitalique. \n711 \n\nDaile \nPortee \nm \n3,150 \nHauteur utile d \nm \n0,080",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 735,
+    "line_start": 25689,
+    "line_end": 25768,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_27",
+  "text": "A.B.S ABSOLUTE                        VALUE SGN =  SIGNUM NOTATION \n         If true                                                     branch out \n \n                                                             Branch out \n     Main program \n                                   If false \n \n \n       IF THEN ELSE    STATEMENT \n                    \n                     COMPUTER INSTRUCTION CODE \nLINE \nNO \n                       STATEMENT SAMPLE ONLY FOR \nDE-BUGGING \nPURPOSES \n10 CALL CLEAR  \n15 PRINT” THIS IS COMPUTER PROGRAM NO 21 \n“Design of Cantilever Retaining Wall by U.S.D \nmethod” in English units \n \n\n260 \n \n20 PRINT” This program was developed by \nBienvenido C. David, a Civil/Structural Engineer \non May 1, 1984 in Baguio City” \n \n25 PRINT “ For drawing and legend  refer to \nprogram record see attached sheets” \n \n30 PRINT” All units  i.e. material strength \nspecifications in Kips per square inch, Height of \nretaining wall in feet, Linear dimensions of heel \nand toe  i.e length in feet, thickness of stem in",
+  "metadata": {
+    "book_id": 34880,
+    "title": "BASIC-STRUCTURAL-388457483-Retaining-Wall-Design-Analytical-and-Computer-Methods-By-Ben-David-CE",
+    "authors": "Ben David",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 39295,
+    "chunk_index": 27,
+    "line_start": 1116,
+    "line_end": 1150,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

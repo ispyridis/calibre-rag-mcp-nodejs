@@ -1,0 +1,17 @@
+{
+  "id": "chunk_487",
+  "text": "2 \nI 24 \nRemarque \nPour Ia portee b = k a, (Fig.90-c),le moment est le meme que si les deux charges triangu-\nlaires etaientjointives avec une portee double \nde leur longueur d'application. C'est ce que \nnous retiendrons pour la suite. \nLe rapport des deux moments unitaires (par unite de longueur transversalement aux aciers) \nvaut \nIJ. = m\n2 \nI m\n1 \n= k I (3 k -2). \nO,Sa \n-\nb=ka \na) \na \nb) \nc) \npa~ /lpa \nb=ka \nFig.90-Daile rectangu/alre \nPour differentes valeurs du rapport des portees k, on peut calculer les moments suivant la \npetite \nportee et le rapport des moments s~vant les deux.portees selo~ cette methode, la \nmethode elastique \net }a methode des !ignes de rupture {VOli le tableau Cl-apres). \n597 \n\nMethode Methode \nMath. lignes rupture \nMeth.proposee/ \nelastique proposee \navec \nle meme 1.1 \nmeth.lig.de rupt. \nm1/ p a2 \n1.11 \nk \nm2/ P a2 \n1.12 \nmJ/ p a\n2 \n1.13 -1.12 \nm\n2\n/m;j \n1.1211.13 \nref. \n(43] [43) Chap. 6 \na/b \np.107 \np.107 \nart. 6.4-f \n0,0 0,125 0,000 \n00 \n0,125 \n0,333 0,125 \n0,333 1,000 \n1,000 \n0,1 \n0,125 0,003 10",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 487,
+    "line_start": 17186,
+    "line_end": 17249,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

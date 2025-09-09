@@ -1,0 +1,17 @@
+{
+  "id": "chunk_706",
+  "text": "'\" ~ \"\\f!: \n-~2Fa1 \nFa \nFa2 \nEfforts (a) \nEfforts (b) \nLes Fig.4t -Plancher-mixte sous moment negatif \n~e~x sc?e~as d'efforts a) et b) sont identi ues car F = F + . \nAat -a~e d  acter tendu de Ia poutre (partie h qh , d I at Fa2 avec. \nAa2_= ~ue d 'acier comprime de Ia poutre ac uree e  a fig.41) \nAa -atre totale de Ia poutre = A + A \nF = A \" I _ . at a2 \nFat = AalJy 'Ya = effort repr~s par Ia partie tendue de. Ia poutre \nFa~ A aJ/,Iy I 'Ya -effort repns par Ia partie comprimee de Ia poutre \na aJy 'Ya \n~;~ : 1~J: ~ ~s : :Z~~ ~e ~act!on repr!s par les aciers du lit superieur des chapeaux \nY s e action repns par les aciers du lit inferieur des chapeaux \n700 \nLa position de l'axe neutre est donnee par l'egalite des efforts normaux avec Aa\n1 \ncomme \ninconnue. \nF = p\n5 1 \n+ F\n52 \n+ 2 Fa\n1 \nd'ou Fal = 0,5 (Fa-F\n51 \n-Fs2) \ne;Aal = 0,5 [Aa-(Asl + Ad/yk 'Ya I ({y 'Ys)J \npour une poutre de section symetrique, d 'epaisseur d ' arne t..., d' epaisseur d' aile ft. de largeur \nd ' aile",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 706,
+    "line_start": 24949,
+    "line_end": 24982,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

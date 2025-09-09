@@ -1,0 +1,17 @@
+{
+  "id": "chunk_709",
+  "text": "MAd .. Fs1 d1 + Fs2 d2 + 0,5 Fa -\n(tw r +A, t,) fy I Ya \n0,5 b y2 fy ha \nRemarques \n1. La possibilite de prendre en compte Ies aciers de chapeaux est subordonnee a la presence \nde connecteurs entre Ia poutre et le beton tendu. \n2. Moment negatif signifie compression de Ia membrure inferieure de Ia poutre. Si cette \nmembrure a une faible inertie transversale, elle est sujette au flambement lateral (deverse-\nment). En \ngeneral, les zones de moment negatifs sont courtes, situees entre les points de \nm~ments nuls et les appuis. Cependant, il convient de verifier qu 'il n 'y a pas deversement \nSUIVant les dispositions de I'EC3, art. 5.5.2. Si !' on procede a une redistribution des \nmoments, on peut \nreduire Ia valeur absolue des moments negatifs et done leurs longueurs \nd'influence. \n701 \n\n9.4. Resistance ELU a l'effort tranchant \nOn do it verifier que 1 'effort tranchant de calcul v Sd est inferieur a 1 'effort tranchant resistant \nVRd· \nYsds;yRd",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 709,
+    "line_start": 25030,
+    "line_end": 25050,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

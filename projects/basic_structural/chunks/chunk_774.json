@@ -1,0 +1,17 @@
+{
+  "id": "chunk_774",
+  "text": "z = h 12 + h\n0 \n-0,5 y = 0,3 + 0,1 -0,089512 = 0,355 m \n729 \n\nd'ou,le mom~~t.resistant J?<>Utre-~lle.par rapport au centre de gravite de Ia poutre seule, \ncar I excentnc.tte de Ia precontramte tsostattque a ete calculee en supposant que l'effort \npasse \nen ce pomt. \nMRd = (F + P) Z = 4,413 X 0,355 = 1,567 MNm = 1566,6 kNm > 1234,7 kNm OK \n1400 \n-200 \n-400 \n-600 \n-800 \nFig. 53-Mome_nt~ soL!s les cinq cas de charge avec precontralnte P -  1 080 kN (6 T15 S) \net redtstributton des moments de 40 % sur appuis pour les charges d'exploitation \nRemarque \nSi l 'on n'avait pas mis de precontrainte exterieure (Fig.54), ni procede a une redistribution \ndes moments,,les \n~aments extremes auraient ete de 1 347,3 kNm et-1 531,2 kNm. La \npoutre seule n  auratt. pu reprendre un tel moment negatif, puisque son moment resistant est \nde 752 kNm. II aurrut fallu un moment statique au moins ega! a : \n~,5 M Yal 2/y = 0,5 X 1,5312 X 1,10 I 235 106 = 3 584 cm\n3 \nsoit un HEM 550 (278 kg/m au \nlieu de 122 kg/m pour un IPE 600). \n1500",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 774,
+    "line_start": 27562,
+    "line_end": 27589,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_472",
+  "text": "2720 l•I+Ul'RA2/4+U1\"Dl'(Dl +2'G) \n2730 RETURN \n2740' \n2750 U1•UK'PI'RA2 \n2760 IF D1 +R>H THEN H•D1 +R \n27705•5+U1 \n2780 M•M+Ul'Dl \n2790 l•l+U1' D1112+Ul'RI\\2/ 4 \n2800RETURN \n2810 REM------------\n2820 REM 5 , m . I des Trapezes \n2830 S•O:M•O:I•O \n2840 D-O:UK-1 \n2850 IF N·O THEN 2920 \n2860 \nFOR 11•1 TON \n2870 A·A(ll):B•B(Jl):C•C(Il) \n2880 GOSUB 2950 ' 5 , m . I \n2890 D•D+C \n2900 NEXTII \n2910 H·D \n2920RETURN \n587 \n\n2930REM \n2940 \nREM S . m . I 1 Axe superieur pour A . B . C  . D donnes \n2950Cl•A-B \n2960 uJ-a·c \n2970 U2-c1·c;2 \n2980 S•S+(Ul+U2)\"UK \n2990 \nM•M+(Ul.(D+C/2)+U2.(D+C/3))\"UK \n3000 \nI•I+(UJ•(D+Cj2)A2+U2.(D+C/3)A2+A•CA3/12+Cl•CA3/36)\"UK \n3010RETURN \n3020 \nREMI-----------\n3030 REM Simpson \n3040 AR•Z(O)-Z(NC) \n3050 \nFOR J9•1 TO NC STEP 2 \n3060 AR•AR+4.Z(J9)+2\"Z(J9+ I) \n3070 NEXT J9 \n3080 AR•AR/3/NC.(B2-Bl) \n3090RETURN \n3100 \nREM---------------\n3110 REM Largeur Minimum \n3120 LAMI•lE+08 \n3130 FOR 14•0 TO N9 \n3140 Y·I4/N9·H \n3150 D- o \n3160 IF N•O TiiEN 3220 \n3170 \nFOR 11•1 TON \n3180 A•A(Il):B•B(Il):C•C(Il)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 472,
+    "line_start": 16637,
+    "line_end": 16693,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

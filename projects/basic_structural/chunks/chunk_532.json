@@ -1,0 +1,17 @@
+{
+  "id": "chunk_532",
+  "text": "3.3.1. Dispositions generales BAEL (Art. B.6.8.41) \n-Charge de chantier = Max [0,5 kNim ; 1 KN] \n-Le cisaillement est repris par Ia poutrelle seule. \n-Prevoir des chapeaux sur appuis de rive pouvant reprendre 0,15 M\n0\n• \n-Prevoir des aciers d'effort tranchant, sauf dispositions particulieres. \n-Les poutrelles posees sans etais intermediaires sont a etudier en tenant compte des phases \nde construction. \n3.3.2. Dispositions propres aux planchers d entrevous \nBAEL (Art. B.6.8.42) \nOn est dispense d'armatures d'effort tranchant (epingles, cadres ou etriers) si (Fig.5) : \n-Ia construction n'est pas parasismique, \n-Ia contrainte moyenne ultirne de glissement sur le perimetre de liaison est inferieure \na 0,55 MPa, \n-Ia section A \n1 \nest au rnoins egale a 200 I fe si I' entre axe des poutrelles est inferieur \na 0,50 m et 400 E 1 fe pour des entre axes E compris entre 0,50 m et 0,80 m (E en metres \net acier \nen cm\n2\n/m), \n-Ia section A\n2 \nest au moins egale a Ia moitie de A\n1\n. \nsS200 \n• \npt\\rimetre \nd \nh",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 532,
+    "line_start": 18414,
+    "line_end": 18446,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

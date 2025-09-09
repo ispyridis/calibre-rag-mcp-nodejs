@@ -1,0 +1,17 @@
+{
+  "id": "chunk_394",
+  "text": "£ o pour une travee intermediaire \nP \n= 0,1667 y g L I o pour une travee de rive \n1 Calcul en section brute non \nfissurae : \nob = PIS± 6 M I h\n2 \n± 6 M' I h\n2 \n~ 0,5 f\n0\n· \n09 .. PIS± 6 MP I h\n2 \n± 6 MVg I h\n2 \n± 6 M \n1 \nI h\n2 \n~ 0,6 (\n0 \nSt ob ;:: -0,5 fti : pas d'aciers pass its ELS \n1 \n2-Si ob < -1,5 fti \nCalcul en flexion composee de baton arme en section tissuree (voir Projet \nde Beton Arme, p.26) avec : \n. effort normal \ncentre : P \n. \nmof!lent-MP +  M'g (+ M   ) \n. en ftssuration \nprejudiciabYe done \nOsu, .. 202 ~Pa pour f\n9 \n= 400 MPa et Osu .. 216 MPa pour f = 500 MPa \nd'ou \nIa sectton d'acier pass if minimum necessaire As en ELS \n1 -Verification globale pour Ia largeur totale b\n1 \nde Ia dalle \nCalcul \nen flexion composee de baton arme avec : \n. un effort normal \ncentre P' = P + 100 ':-P, (surtension forfaitaire -100 MPa) \nVerifications . un moment Mu -MP. + (1,35 ou 1,0) M'g + (1,5 Mq) . \nELU . methode de calcul i:lu moment M\n1 \npar rapport aux acters tendus : \n% \nmini aciers \nlongitu-\ndinaux \nEffort \ntranchant",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 394,
+    "line_start": 13748,
+    "line_end": 13802,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

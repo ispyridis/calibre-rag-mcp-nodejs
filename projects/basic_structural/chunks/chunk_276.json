@@ -1,0 +1,17 @@
+{
+  "id": "chunk_276",
+  "text": "Ia charge ., 0,00459 MNrn/m ., 4,59 kNmlm. \nOn constate que Ia valeur donnee par Ia methode approchee (15,73) est tres superieure a Ia \nvaleur exacte (4,59). \nRemarque \nLe programme« NAVIER »est valable pour des dalles appuyees sur quatre cotes articules. \nCependant, dans notre exemple, les borcls libres transversaux sont a une distance egale a \n1,5 fois Ia portee; on peut en negliger !'influence. . \n4\n74 \n2.2.3. Application numerique (Fig. 7) \n1 ortant dans une direction de deux travees de 5 m, de largeur b ., 4 m, rece~~t \nSoit une ~\\~~forme ponderee en ELU Pu ., 12 kNim2 et.d'epaisseur h ., 0,20 m, Ia rests-\nune \nchar~et est de 25 MPa et Ia limite elastique des acters de 500 ~a. \ntaJlCC du \n0\ntiJ? aut d ., epaisseur _ enrobage -  derni-diametre de l'acter \nhauteur u e v \nL3 \n0 \n20 \n_ 0,015-0,005., 0,18 m. \nd <= ' \nJlemarque , 1 . .  . \n. ur une dalle situee a I'interieur d'un batiment, l'enrobage reg ementarre mtru-\nBten qu~ pod \n10 \n·1 est prudent de retenir dans les calculs Ia valeur de 15 mm compte",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 276,
+    "line_start": 8791,
+    "line_end": 8818,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_95",
+  "text": "2960 A(l )-B( 1) \n2970 N7-1 \n2980 GOTO 3160 \n2990 \nIF !ECR-2 THEN READ N7:GOTO 3100 \n3000 PRINT:PRIN1\"Trapezes Successils a , b . h' ' Section Quelconque \n3010 PRINT \n3020 PRINT' \na\" \n3030 PRINT' ...... \n3040 PRINT' • .. \n391 \n\n3050 PRINT' \"  •  h\" \n3060 PRINT' • \n•• \n3070 PRINT' ••••••••••••·• \n3080 PRINT' b\" \n3090 PRINT USING\"Nornbre \nde Trapezes (<illlf) •\";NTI;:INPUT N7 \n3100 FORI7•1TON7 \n3110 lF IECR•2 mEN READ A(I7).13(17),C(I7);GOTO 3140 \n3120 \nINPUT' a. b. h (ITI) •\";CL$:GOSUB 2290 \n3130 A(l7)•U(0):13(17)•U(l):C(I7)•U(2) \n3140 \n~T17 \n3150 1F IECR-1 mEN PRINT \n3160RETURN \n3170 \nREM--------------\n3180 REM Lecture des Charges Appliquees \n3190 NMP•l \n3200 IF TOUR>O mEN 3230 \n3210 \nIF BP>O AND IECR•2 TiffiN READ MGP:GOTO 3240 \n3220 \nIF BP>O AND NCR<! TiffiN INPUT'Moment du au Charges Permanentes (MNITI) •\";MGP \n3230 IF IECR•l TIIEN 3260 \n3240 \nIF BP<l OR ELU> 1.1 THEN READ U(O).U(l):GOTO 3380 \n3250 READ U(O).U(l),U(2):GOTO 3380 \n3260 PRINT:PRINT\"Eflort \nNormal (MN) et Moment (MNm) appliques \";",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 95,
+    "line_start": 3068,
+    "line_end": 3111,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

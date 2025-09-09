@@ -1,0 +1,17 @@
+{
+  "id": "chunk_130",
+  "text": "11340 \nPREC• PREC+AP(i)\"SP(I) \n11350 EO•DP(l)-VIB \n11360 \nIF IMPR>2 TI'IEN 11400 \n11370 PRINT US1NG\"IIII ##II'; l;NPT(I); \n11380 PRINT Tl4$; \n11390 PRINT USING' #1111.##11 111111.111111 111111111111 #1111#11 \niiiiiiii.II#';DP(I);EO;AP(I)\"IOOOOOOI;PHIG(I)\"IOOO;SP(O \n11400 IF IMPR<2 THEN 11440 \n11410 LPRINT USING'IIIIIIII#'; I;NPT(I); \n11420 !PRINT Tl4$; \n11430 LPRINT USING' 111111.111111 111111.111111 #11111111# 1111111111 \niiiiiiii.IIII';DP(O;EO;AP(I)\"10000001;PHIG(I)'1000;SP(I) \n11440 NEXT! \n11450 IF IMPR>2 TiiEN 11480 \n11460 PRINT USING' Precontrainte apres Pertes •11#.111111 MN\";PREC \n11470 PRINT USING\" Section Totale d 'Ader de Precontrainte •#11#1111 mm2' ;SECP'10000001 \n11480 IF IMPR<2 THEN 11510 \n11490 LPR!NT USING\" Precontrainte apres Pertes •1111.111111 MN';PREC \n11500 \nLPRINT USING' Section Totale d'Ader de Precontrainte •1111111111 mm2' ;SECP\"1000000! \n11510 \nRETURN \n406 \n11520 REM-----\n11530 REM Trace des Courbes d'lnteraction \n11540 PRINT:INPUT'Suite ';UU:CLS",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 130,
+    "line_start": 4237,
+    "line_end": 4264,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

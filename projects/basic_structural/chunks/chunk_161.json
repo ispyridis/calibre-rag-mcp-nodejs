@@ -1,0 +1,17 @@
+{
+  "id": "chunk_161",
+  "text": "Les pieux sont soumis, l'un a une traction -Fp = -FE I e et !'autre a une compression \nF =FE/ e. \nLeinclinaison des bielles est donnee par tg 9 = 2 z I (e -E) et tg p = E I z. \nOn constate que !'effort de tirant, du a Ia fois a Ia charge verticale et au moment, est obtenu \nen rempla~ant !'effort P du cas sans moment par P +2M I e. \nRemarque \nLe poteau peut ne pas etre au milieu des deux centres des pieux. Dans ce cas, on devra \ns'assurer \nque Ia bielle Ia moins inclinee sur l'horizontale fait un angle d'au moins 45° \n(Fig.18). \nFig. 18 -Seme//e sur deux pleux avec poteau excentre. \n419 \n\nDimensionnement (Fig.19) \nAttribuons a chaque bielle une fraction de la section du poteau au prorata des efforts F I ou \nFP\n2 \nrepris par chaque pieu. Les centres de ces deux zones sont les points A\n1 \net A\n2\n. P \na\n1 \n= OA\n1 \n= 0,5 a Fp\n2\nl (Fp\n1 \n+ Fp\n2\n) et a\n2 \n= OA2 = 0,5 a FP\n1 \nI (F \n1 \n+ F V· \nSoit A-\n1 \net ~ les longueurs honzontales des bielles : P P \nA-\n1 \n= d\n1 \n-\na\n1 \net ~ = ~ -  a2 \nLe bras de levier vaut : z = 1,3 Max [A-\n1 \n; Ail",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 161,
+    "line_start": 5195,
+    "line_end": 5247,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

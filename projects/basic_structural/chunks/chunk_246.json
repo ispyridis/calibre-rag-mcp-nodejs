@@ -1,0 +1,17 @@
+{
+  "id": "chunk_246",
+  "text": "10440 U2•PMB{ll)/PA/PB+U2 \n10450 U1•PMB{Il)/PA/PB/TiiS \n10460 \nIF U1>5BC TiiEN 5BC•U1 \n10470 \nNEXT 11 \n104805BC1•U2 ' IFU2>5BCI THEN5BC1•U2 \n10490 \nPCBP•5BP'GB/.8/FC'100 ·Dans le Pieu \n10500 PCBC•5BC'GB/.8/FC'IOO 'Dans le Poteau \n10510 PCBC1•5BCI'GB/l.3/FC'100 'Dans le Poteau. Somme des Elforts de Bielles \n10520 G05UB 8790 'F.critures \n10530 RETURN \n10540 REM-----------------\n10550 REM Angles Phi et LAP pour Trois Pieux \n10560 0AX1•.15'PA:OAYI•.26'PB \n10570 0AX2•.28'PA:OAY2•0 \n10580 XI•-DIC:Y1•-E1/2 \n10590 X2•E3-DIC:Y2•0 \n10600 \nX3•.0AXI:Y3•.0AYI \n10610 GOSUB 10760:PH1•PHI \n10620 X2•-DIC:Y2•EI/2:GOSUB 10760:PH2•PHI \n10630 LAP{l)•SQR((X3-XI)\"2+(Y3-YI)/\\2) \n10640 LAP(3)•E3-D1C.OAX2 \n10650 \nLAP{2)• LAP(l) \n10660 \nRETURN \n10670 REM------\n10680 REM: T(l) et F(l) pour 3 Pieux \n10690 PH3• PHI +PH2:PHI•PH2 \n458 \n10700 IF PH1>PHI TiiEN PHI• PHI \n10710 \nT(l)•I/TAN(Tii( l)):T(2)•T(l):T(3)•1 / TAN(Tii(3)) \n10720 F(l)•T(l)'5IN(PHI)/51N(PH3):F(2)•F(l) \n10730 PHI•Pl/2-PH3:PH2•PHI:PH3•2'PH1 \n107",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 246,
+    "line_start": 8026,
+    "line_end": 8064,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

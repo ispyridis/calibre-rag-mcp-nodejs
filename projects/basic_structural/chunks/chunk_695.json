@@ -1,0 +1,17 @@
+{
+  "id": "chunk_695",
+  "text": "Fig.38-Flexion de Ia poutre metaflique-Contraintes en ELU \nSoit S le moment statique de Ia partie de Ia poutre situee au dessus de son centre de gravite \npar rapport \na celui-ci. Cette valeur figure dans les catalogues des produits siderurgiques \n[10]. \n696 \nH ns conges s peut etre calcule de Ia fayon \nd \npo\nutres symetriques en \nI ou en '  sa ' \npour es \nsuivante. \nsoient : \n1' '1 \nIa Jargeur totale de al e, \nb, t  ur totale de Ia poutre, . \n/1, Ia ha~ e d l'aile (a dans Jes notations franya1ses) \nt\" l'epal~eur de )'Am~ (e dans les notations franyaises) \nr }'epa1sseur e    a ' _ 2 (b-t ) t \n~';';u..e deJa sect.ion total~ v~~t .= ~~ !//w\n1\n; \n+ \n0 5 \n(b _ L) (h-t\n1\n) \ntf \n1 \nmoment statJque est ega a  . \nw ' \ne d 'par· \nLe moment resistant est onne . v v \nvJ dF = J ybcrdy = cr J bydy = 2cr J bydy = 2crS = 2Sf/Ya · \nM~= Y . o \n-v' -v \n-v' \n9.2. Phase de construction-Deformation \n. ffectue dans le domaine elastique. \nLe calcul \nde Ia deformation est. e 'tai Ia fleche est donnee par: \nPour une poutre sur deux appms sans e    ' .",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 695,
+    "line_start": 24542,
+    "line_end": 24584,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

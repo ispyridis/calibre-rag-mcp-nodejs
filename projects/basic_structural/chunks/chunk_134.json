@@ -1,0 +1,17 @@
+{
+  "id": "chunk_134",
+  "text": "12410 UNE(XO.Y0)-(X1,Y1) \n12420 \nNEXT! \n12430 RETURN \n12440 REM---------·--------\n12450 REM Donnees sous Forme de DATA \n12460 DATA 1,0,6 .81, 195.1.1.0.6,8,3 \n12470 \nDATA 0.91,0.0404 \n12480 \nDATA 0.52,0.0284 \n12490 \nDATA 0.18,0.0477 \n12500 DATA 0,0 \n12510 \nDATA 8,16 \n8.2. Exemple-Etude d'un groupe de pieux \nSoit l'ensemble d'une til d tr · (F' \nd \nI \n. e   e \nots poteaux rg.8) reposant sur des semelles sur pieux reliees \npar es ongnnes avec : \n-un pieu 0600 sur I' axe 1 \n-~eux P!eux 0900 sur l'a~e 2, disposes dans un plan perpendiculaire a Ia file des poteaux \nL eu~ preux 0900 sur I' axe 3, disposes dans le plan de Ia file des poteaux. ' \nes preux ont tous une profondeur de 10,5 m. \n~module d'Yo_un~ du beton est de 30 000 MPa (sollicitations de courte duree). \nmodule de reactron du sol vaut k = 20 MPafm. \n408 \n~~m~----~~o_.•a,~~·~~~--~~~·Lo-ng_r•ne-T~~\n4\n~~~~' \nrt ~,. ...... ~ \"\"' I I ' ~ I I . I I \n= I \n,ill \nIll \n0 \nI 0600 \n2 0900 2 0900 \nFig.B-Ensemble de pieux avec efforts horizontaux.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 134,
+    "line_start": 4379,
+    "line_end": 4419,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

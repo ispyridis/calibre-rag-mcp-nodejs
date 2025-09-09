@@ -1,0 +1,17 @@
+{
+  "id": "chunk_159",
+  "text": "Donnees : Poteau carre de 0,50 m x 0,50 m avec une charge ELU P = 3 MN \nPieux de 0,60 m de diametre \nBetonfc2s = 25 MPa etfe = 500 MPa en fissuration peu prejudiciable. \nResultats :  Entre axe des pieux e = 3 D = 1,80 m \nDimensions \nen plan de Ia semelle: A= e + D + 0,30 = 2,70 met B  = D + 0,30 = 0,90 m \nBras de levier \nz =  1,3 (e /2-a /4) = 1,01 m (le coefficient 1,30 represente Arctg 52,4°, \nvaleur dans Ia fourchette \nconseillee de 50° a 54°) \n·Effort dans le tirant: T = 0,5 P (e /2-a /4) I z = 0,5 x 3 (0,9-0,125) /1,01 = 1,151 MN \n·Acier de tirant: A s = Tys I fe = 1,151 X 1,15 X 10\n4\n/500 = 26,47 cm\n2 \nsoit 6 HA25 \n• Hauteur utile d = z + T I (2 b a b)= 1,01 + 1,151/ (2 x 0,5 x 13,33) = 1,10 met h = 1,15 m \nAngle d'inclinaison de \nIa bielle : tg 9 = z I (e /2 -a /4) = 1,303 et 9 = 52,5° \n·Verification \nde Ia bielle sous poteau: \nabc= PJ (a b sin\n2 \n9) = 1,5/ (0,25 sin\n2 \n52,5°) = 9,53 \nMPa < 0,8 x 25/1,5 = 13,33 MPa OK \n·Verification de Ia bielle sur pieu : \n<Jbp = 2 P/ (1t D\n2 \nsin\n2 \n9) = 6/ (1t 0,36 sin",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 159,
+    "line_start": 5145,
+    "line_end": 5177,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_53",
+  "text": "0.6 6 \n30000 \n1 \n0.032 \n372 \n... \n' donnees au clavier \nI resultats sur l'imprimante seulement \n' pieu circulaire \n'diametre (m) et longueur (m) du pieu \n' module \nd'Young du beton du pieu \n' pieu articule en \ntete \n' effort (MN) horizontal en tete de pieu \nl \n, I \nI \n. \nO.Ql8 \n20 \n1 \n6 10 \n' moment (MNm) en tete de pieu \n' \n20 tronyons de calcul et de trace \n' 1 couche de terrain \nI epaisseur (m) et module de reaction (MPafm) de Ia couche. \nMode d'emploi de« PIEUHOR » \n1° Ligne. \n3° Ligne. \n4° Ligne. \n(si Type=O) \n5° Ligne. \n(si Type=l) \n6° Ligne. \n(si Type=2) \n7° Ligne. \n8° Ligne. \n9° Ligne. \n10° Ligne. \n(si Ena=l) \n11° Ligne. \n12° Ligne. \n13° Ligne. \n(Nc lignes) \nDonnees \n=  1 pour entrer Ies donnees au clavier, \n= 2 pour entrer Ies donnees \nen DATA en fin de programme. \nSortie \n=  1 pour avoir les resultats sur l'ecran uniquement, \n= 2 pour avoir les \nresultats sur l'ecran et sur l'imprimante, \n= 3 pour n'avoir Ies \nresultats que sur l'imprimante. \nType \n0 = section circulaire, \n1 = section rectangulaire, \n2  = section quelconque. \nB,D",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 53,
+    "line_start": 1582,
+    "line_end": 1642,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

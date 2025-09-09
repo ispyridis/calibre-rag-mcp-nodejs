@@ -1,0 +1,17 @@
+{
+  "id": "chunk_360",
+  "text": "Cette methode de calcul de ferraillage et de cablage s'applique aux. dalles de batiments \nreposant \nsur des poteaux, poutres, voiles ou murs. \nLa precontrainte est assuree par des cables post-tendus disposes dans une direction ou dans \ntes deux directions. \nLe calcul est mene conformement a l'annexe 9 des Regles BPEL 91 [60] pour Ia (ou les) \ndirection(s) comportant des cables, et suivant les Regles BAEL \n91 [59] pour Ia direction \neventuellement sans \ncables. \nLes cables utilises sont en general des mono-torons ou bi-torons disposes a plat, graisses et \nenfiles dans des gaines en polyethylene haute densite. \n7 .2. Principe de calcul \nCes dalles sont calculees comme des poutres continues precontraintes par Ia methode \n« exteme »(Voir Chapitre 13 de [45]). Celle-ci consiste a remplacer !'action de Ia precon-\ntrainte par : \n- une charge repartie uniforme \np = P 1 r pour un cable de trace parabolique de courbure 1/ r \n-  une compression uniforme egale a !'effort de precontrainte applique. \nRemarque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 360,
+    "line_start": 12730,
+    "line_end": 12749,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

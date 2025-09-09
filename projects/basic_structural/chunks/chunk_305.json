@@ -1,0 +1,17 @@
+{
+  "id": "chunk_305",
+  "text": "2 \n.. 5,4 \n1,00 \n0,85 \nOK \nEtude de Ia travee centrale (hachuree sur Ia figure 18) \n-largeur de la demi-bande d'appui = 0,25 Min[L\n1\n; \n~] = 0,25 Min[6,4; 5,4] =  1,35 m \n- largeur de Ia bande \ncentrale= 5,4-2  x 1,35 = 2,70 m \n-  moment de fermeture \n= M\n0 \n= p ~ Ln \n2 \nI 8 \navec le poids de Ia poutre \n= 0,4 X (0,50-0,16) X 25 = 3,40 kN/m \nsoit !'equivalent de \n3,40 I 5,4 = 0,63 kN/m\n2 \ng = 0,16 x 25 = 4  kNfm\n2 \netp = 1,4g + 1,7 q + 1,4 X 0,63 =  14,98 kN/m\n2 \nM\n0 \n= 14,98 x 5,4 x 5\n2\n/ \n8 = 252,8 kNm pour Ia travee de rive \net \nM'\n0 \n= 355,1 kNm pour Ia travee centrale. \nRepartition moment sur appuis et moment en travee \nNous sornmes dans le cas 2 de Ia figure 16 (Fig.19) \n0,57 Mo 0,35 M'o \n0,57 Mo \nA \n2i \n2i \nkMo \n-0,16 Mo \n-0,65 t(o \n-0,65 M'o \n-0,7 Mo \n-0,7 Mo \n144,1 \n~ \n-0,16 Mo \n-40,5 \nkNm \n-40,5 \n144,1 \n-230,8 \n124,3 \n-230,8 \nFig. 19-Valeurs des moments \nMoments negatifs dans les bandes de poteaux : travee de rive, appui de rive \n~I L\n1 \n= 5,41 5,4 = 1 \nat ~I L\n1 \n= 2,44 \n495 \n\n( \nx) x\n3\ny \nc = L, 1-o,63_y \n3 \n= o,oo529 \n00,50 \n0,40 \nFig.20-Section",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 305,
+    "line_start": 10284,
+    "line_end": 10363,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

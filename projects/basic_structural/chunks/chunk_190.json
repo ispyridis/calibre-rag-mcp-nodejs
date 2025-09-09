@@ -1,0 +1,17 @@
+{
+  "id": "chunk_190",
+  "text": "centre \ndu poteau au centre de \nN ,., M,.,., M,., (H,.,., H,.,) \nNu = effort (MN) vertical ELU \nChargesELU \ncentre en pied de poteau, = 0 pour fin d'ELU et \npassage en ligne 7 \nMux = moment (MNm) ELU en \npied \nde poteau dans le sens Ox, positif s'il com-\ngrande \nprime le pieu d'abscisse \nIa plus \nMuy = moment (MNm) ELU en \npied de poteau dans le sens Oy, positif s'il corn-\ns grande \nprime le pieu \nd'ordonnee Ia plu \nHux = effort (MN) ELU horizon \ntal en pied de poteau, positif vers les x positifs \nVoir \nIa remarque ci-apres. \nHuy = effort (MN) ELU horizon \ntal en pied de poteau, positif vers les y positifs \nN, M,., M, (H,., Ry) \nN = effort (MN) ELS vertical \nretour \nen ligne 4 \nM,. =moment (MNm) ELSen \nprime le pieu d'abscisse Ia plus \nCharges ELS \ncentre en pied de poteau, = 0 pour fin d'ELS et \npied de poteau dans le sens Ox, positif s'il com-\ngrande \nM\n1 \n= moment (MNm) ELS en \npnme le pieu d'ordonnee Ia pl \npied de poteau dans le sens Oy, positif s'il com-\nus grande \nH,. = effort (MN) ELS horizon \nVoir Ia remarque",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 190,
+    "line_start": 6299,
+    "line_end": 6340,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

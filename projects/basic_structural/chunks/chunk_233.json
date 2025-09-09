@@ -1,0 +1,17 @@
+{
+  "id": "chunk_233",
+  "text": "7650 IF U0>. 1 THEN GOSUB 7700 \n7660 GOTO 7680 \n7670 IF UO>.l OR Ul > .l THEN GOSUB 7700 \n7680 RETURN \n7690 LPRINT' ATTENTION: Verifier que 1es Aciers d e Poteau reoouvrent les Aciers de Pieux plus (Diametre-\nCote Poteau - 6 cm)':RETURN \n7700 LPRINT'ATTENTION: Retourner les Aciers de Poteau en Bas de Semelle et 1es Aciers de pieux en Haut \nde Semelle':RETURN \n7710 REM 1 Pieu-------\n7720 LPRINT USING' \\ \n\\ ';NOM$(KN); \n7730 LPRINT USING' ## 111.#11 !Iii.## l#.#il illlll.ilit # ilit.# #  ilit# .il* ' ; IP;A ;B;H;Dl(KN.l>;AINFX'F4;AINFY'F4; \n7740 LPRINT USING'U#.## #U.U Uf.U 111.1# il*.#l il*.lil*'; \nASUPX'F4;ASUPY'F4;AHOR'F4;SIGPOT;S1GPIEU(1);PM( 1) \n7750 AINFX(KN)• AINFX:AlNFY(KN)• AINFY :ASUPX(KN)• ASUPX: ASUPY(KN)• ASUPY:AHC'R(KN)•AHOR \n77 60 RETURN . \n7770 REM 2 Pieux-----· \n7780 \nLPRINT USING'\\ \\ ';NOM$(KN);:LPRINT USING'U U.U U.U ilit.U'; IP;A;H;D1(KN.1); \n7790 LPRINT USING' ill.## ##II.## ' ;DIC;ASUPX'F4;",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 233,
+    "line_start": 7628,
+    "line_end": 7647,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

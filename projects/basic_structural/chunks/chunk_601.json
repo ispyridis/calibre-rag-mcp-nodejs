@@ -1,0 +1,17 @@
+{
+  "id": "chunk_601",
+  "text": "3 \n1 32 \npour une largeur reprise par Ia nervure de 0,5 a, soit par unite de largeur : \nm = M I (0,5 a)= p a\n2\n/16. Ce resultat peut s'expliquer en disant que le moment isostatique \nd'une poutre sur appui simple p a\n2 \n1 8 est repris pour moitie par une nervure et pour moitie \npar l'autre. \na \nFig 22 -Une nervure \ndans chaque direction \na \n~ \nly \na/3 \n/ \na \na/3 \n., a/3., a/3 •• a/3 .r \na \nFig 23 -Deux nervures \ndans chaque direction \nPrenons maintenant deux poutres dans cha3ue direction. (Fig.23). La charge uniforme est \npet l'inertie de chaque poutre vaut: I= a h /36. \n655 \n\nPar raison de symetrie, on a R  = p-R  = 0,5 p = 0,5 (p a2) /9 = P a2 \n118 \nChrta~ue pod~U:elest done soumise a deux charges concentrees Raux tiers ~t deux-tiers de Ia \npo ee a, ou e moment M : \nM\nM \n: R a/ 3 = P a\n3 \n~54 pour une Iargeur de dalle a /3, soit par unite de Iargeur · \n-p a /18 au heu : · \nP a\n2 \nI 24 par les lignes de rupture (voir chapitre 6) \np a~ I 27 par Ia m~thode ~e Navier pour un coefficient de Poisson nul (BAEL, annexe E3)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 601,
+    "line_start": 21125,
+    "line_end": 21166,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

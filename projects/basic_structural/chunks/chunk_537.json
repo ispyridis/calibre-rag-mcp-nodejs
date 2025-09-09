@@ -1,0 +1,17 @@
+{
+  "id": "chunk_537",
+  "text": "2,87 \nLes contraintes limites (CPT-Planchers) sont les suivantes en ELS : \n• •. en_ cons~ction avec etais, contrainte en partie superieure sous poids propre au droit de \n1 etat, supeneure \na -4 MPa, \n• en phase finale, contrainte en partie inferieure, superieure a -1 MPa. \nDe ~I.us, e~ phase finale et sous !'action de Ia seule precontrainte, Ia contrainte doit etre \nsupeneure a  : \n622 \n• -  3 MPa en partie superieure, \n• 4 MPa en partie stiperieure, \n• \n2 MPa en valeur moyenne. \nLes calculs sont \neffectues suivant Ies differentes phases du tableau ci-apres tenant compte \nde la mise \nen place d 'un etai a mi-portee apres pose de Ia poutrelle mais avant pose des \nentrevous, \net d'un desetaiement entrainant une charge verticale dirigee vers le bas egale a \nIa reaction de I' etai enleve. \nPhases \nCourbes des moments Moments \n1) Fabrication (manuten-\n~ ~ \ng\n0 \nx (L-x) /2 \ntion) lors de Ia detension \ndes aciers \n5,74 \na ]'abscissa X \nL=5,74m \n;. .. \n.. ., \n2) Perte de precontrainte \njusqu'a \nIa pose des pou-\nAPo =Po-p1 \n-AP",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 537,
+    "line_start": 18685,
+    "line_end": 18723,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

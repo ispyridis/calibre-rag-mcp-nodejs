@@ -1,0 +1,17 @@
+{
+  "id": "chunk_207",
+  "text": "1\n600 GOSUB 2440 • Coflrage et Volume \n!610ZS•D \n16\n20 CP!EU•SQR(PI'D(1)112/4) \n1630 ASUPX•-PPMAX'(CPIEU-PA)/8/ZS/SU \n1640 ASUPY•-PPMAX'(CPIEU-PB)/8/ZS/SU \n!650 Ul•-PMXS'(CPIEU-PA)/8/ZS/SLS \n1660 IF Ul>ASUPX THEN ASUPX•Ul \n1670 Ul•-PMXS'(CPIEU-PB)/8/ZS/SLS \n1680 IF Ul>ASUPY THEN ASUPY=Ul \n1690 AJNFX•PPMAX'(CPIEU-PA)/8/ZS/SU \n1700 A!NFY•PPMAX'(CPIEU-PB)/8/ZS/SU \n!710 U1•PMXS'(CPIEU-PA)/8/ZS/SLS \n!720 IF U1>AlNFX THEN AINFX•U1 \n1730 U1• PMXS'(CPIEU-PB)/8/ZS/SLS \n1740 IF Ul>AINFY THEN AINFY-U1 \n1750 GOSUB 1790 • Aciers Minimum et Ttansversaux \n1760 GOSUB 7710 • Fenaillage et Resultats \n1770RETURN \n1780 REMI------------\n1790 REM Pourcentage Minimum \n1800 UMIN•.0004 \n1810 ATST•.0002'H \n1820 A11•A:Bl1• B \n1830 IF NP•3 THEN A11•1:B11• 1 \n1840 IF AINFX<UMIN'B11 THEN AINFX•UMIN'B11 \n1850 IF AJNFX<ATSIB11 THEN AINFX•ATST'B11 \n1860 IF AINFY<UMIN'A11 THEN AJNFY•UMIN'A11 \n1870 IF AJNFY<ATST'A11 THEN AJNFX•ATST'A11 \n1880 IF ASUPX<UMIN'B11 THEN ASUPX•UMIN' B11 \n1890 IF ASUPX<ATST'B11 THEN ASUPX•ATST'B11",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 207,
+    "line_start": 6819,
+    "line_end": 6850,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

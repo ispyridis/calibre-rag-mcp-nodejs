@@ -1,0 +1,17 @@
+{
+  "id": "chunk_495",
+  "text": "Pour des dalles encastrees sur les cotes, on peut prendre, sur appuis et en travee, un \nmoment forfaitaire de 70 % du moment calcule sur appuis simples. \n12. DISPOSITIONS CONSTRUCTIVES \n12.1. 1)rpes d'armatures \nLes armatures de dalles sont realisees avec des barres a haute adherence (HA), mises en \nplace sur le coffrage ou en panneaux prefabriques, ou bien en panneaux de treillis soude \n(TS), prefabriques en usine. \nL'avantage des treillis \nsoudes est un prix au kg plus interessant que pour les aciers HA ; \nl'inconv6nient est que \nle choix des diametres et espacements conduit a un supplement de \npoids d'acier dont il faut tenir compte tors du choix du type d'armatures. \nSi l'on met en place a Ia fois des aciers HA et des TS dans une meme section (pour reprendre \nun meme moment), Ia limite elastique a prendre en compte est Ia plus faible des deux. \n12.2. Aciers sur appuis et en travee \nLa moitie (Ia totalite en presence de charges mobiles) des aciers de travee doivent etre \nprolonges",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 495,
+    "line_start": 17482,
+    "line_end": 17498,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

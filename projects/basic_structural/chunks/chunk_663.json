@@ -1,0 +1,17 @@
+{
+  "id": "chunk_663",
+  "text": "2390 FOR 1• 1 TO NP \n2400 11•NOPF(I) \n2410 TNOMB•TNOMB+NOMB(I) \n2420 PPC• ZZS(I1)'9.81'7.85 \n2430 PTOT•PTOT+PPC\"L(I)\"NOMB(I) \n2440 !.PRINT USING'\\ \\\\ \\ 11!#.11111 ititit.ll llititllllllll.ll 1111111.1 \nitii.IIU';NOM$(1);NOPR$(li);L(I);ZZS(11)'U4;ZZI(I1)'U6;2\"ZZI(Il)/ZZH(Il )'U6;PPC; \n2450 If NC(I)•O THEN 2490 \n2460 \nFOR 11•1 TO NC(I) \n2470 LPRINT TAB(53);USING\"ititii.IIIIIIU.ititll llll.fiiii\";Q(I.I1);AQ(I,I1);KPC(I.ll ) \n2480 NEXTI1 \n2490 IF NT(I)•O THEN 2530 \n2500 FOR 11•1 TO NT(!) \n2510 !.PRINT TAB(53); USING\"ititll. lit ititit .1111111. IIIII lit .IIIII it. itiiii\";Ql(l,ll );Q2CI.I 1 );A 1(1,11);A2(1,11 );KPT(l.l1 ) \n2520 NEXT11 \n2530 IF NCCI)•O AND NT(I)• O THEN !.PRINT \n2540NEXTI \n683 \n\n2550 LPRINT \n2560 LPRINT USING\" Nombre de Poutres -#II##';TNOMB \n2570 \nLPRINT USING\" Poids Total d'Acier-###.## kN C-###11#.# kg)';PTOT;PTOT/9.81'U3 \n2580RETURN \n2590 \nREM--------\n2600 REM: Charges Concentrees \n2610 Q =Q(I.J l ):U1-AQCI.Jl) \n2620 U2- L(I)-\nU1 \n2630 IF X>U1 THEN 2680 \n2640 \nVJ-Q'U2/L(l) \n2650 MJ=Q'U2'X/L(I)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 663,
+    "line_start": 23461,
+    "line_end": 23495,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

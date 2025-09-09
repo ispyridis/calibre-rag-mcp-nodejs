@@ -1,0 +1,17 @@
+{
+  "id": "chunk_309",
+  "text": "La valeur des moments est indiquee sur Ia figure 22-e et f. \nDaUe encastree sur quatre appuis \nR. H. WOOD [26] admet des !ignes de points de moments nuls (points d'inflexion) comme \nindiques par les lignes en pointilles sur Ia figure 23, les zones hachurees correspondent aux \nmoments negatifs. \nII admet que les lignes de moments nuls sont a mi-distance des appuis \net des lignes de discontinuite pour les moments suivant \nIa grande portee, eta 40 % de cette \ndistance pour les moments suivant Ia petite portee (au \nmaximum 0,2 Ly). \nL Ignes des points \nd'lnrlexlon \nLr \nlx \n>I 1J \nlra/21ra/2t \nFig.23-Methode des bandes pour da/le encastree. \nExemple de dalle encastree sur quatre cotes \nSoit une dalle de 6 m par 4,5 m, encastree sur les quatre cotes et sournise a une charge ELU \nde 14 kN/m\n2 \n(Fig.24). \nLes !ignes de discontinuite sont arbitrairement choisies en escalier (Fig.25a). La ligne de \nmoments nuls, parallele au \ncote Lx est a l'ordonnee y\n1 \n= 0,2 Ly (d'apres Ia Fig.23), soit a \n0,90m.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 309,
+    "line_start": 10535,
+    "line_end": 10562,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

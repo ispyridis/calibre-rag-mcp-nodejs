@@ -1,0 +1,17 @@
+{
+  "id": "chunk_244",
+  "text": "9980 IF El>EMINl-.01 THEN 10030 \n9990 PRINT USING\"Entre Axes des Pieux Lu: El •U.IIU m';EI \n10000 PRINT USING\"Entre Axes Minimum des Pieux •1111.111#11 m';EMINJ \n10010 INPUT'Nouvelle Valeur pour El (sinon • 0) •';UI \n10020 IF Ul>. 02 THEN EI•UJ \n10030 IF E2>EMIN2-.0l THEN 10080 \n10040 PRINT USING\"Entre Axes des Pieux Lu: E2 •U.IIIIII m\";E2 \n10050 PRINT USING\"Entre Axes Minimum des Pieux •1111.111111 m\";EMIN2 \n10060 INPUT'Nouvelle Valeur pour E2 (sinon •0) •';Ul \n10070 IF UJ>.02 THEN EJ•UJ \n10080 RETURN \n10090 IF H>HCON5-.0I THEN 10150 \n10100 \nPRINT USING\"Hauteur H Lue •1111.1111# m\";H \n457 \n\n10110 PRINT USING:Hauteur H Conseillee •ilif.#lt# m';HCONS \n10120 \nPRINT USING Hauteur H Minimum •#II.### m';HMJN \n10130 INPurNouvelle Valeur pour H (sinon •0) •';Ul \n10140 IF U1>.02 TiiEN H•Ul \n10150 H•INT(H'I00+.9)/IOO \n10160 D•H-ENRA \n10170 \nRETURN \n10180 IF A>AMIN-.01 TiiEN 10230 \n10190 \nPRINT USING'Longueur A Lue •11#.111111 m';A \n10200 PRINT U5!NG'Longueur A Minimum •llll.ll!rll m':AMIN",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 244,
+    "line_start": 7963,
+    "line_end": 7991,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

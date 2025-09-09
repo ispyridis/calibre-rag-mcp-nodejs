@@ -1,0 +1,17 @@
+{
+  "id": "chunk_813",
+  "text": "bh+nA \n746 \n11.1.2. Section jissuree \nLa courbure est determinee en prenant en compte : \n-  le coefficient \nd'equivalence n = Es I Eb avec Eb = 11 000 v.t;;; pour I~ charges de courte \nduree et le tiers de cette valeur pour les charges de longue duree, \n-  le racourcissement du beton sur Ia fibre Ia plus comprimee : Eb> \n-  l'allongement de l'acier E\n5\n, \n-  Ia distance entre l'acier et Ia fibre de beton Ia plus comprimee : \n1 Es + Eb \n-,. = -d-\non determine Ia position du centre de gravite de Ia section fissuree homogeneisee (fibre \nneutre) par \nsa distance x a Ia fibre de beton Ia plus comprimee [6] . \nLa valeur x est racine de !'equation du deuxieme degre : \nb\n0 \nx2 12 + [n A+ n A' + (b -b\n0\n) \nh\n0\n] \nX -n Ad-n A' cf -(b -b\n0\n) \nh~ 12 = 0 \nLe moment d'inertie est donne par : \nbx3 [ (x-ho)3 l \nI= 3 -Max (b-b\n0\n) \n3 \n; \nOJ +nA(d-x)\n2\n+nA' (x-d')\n2 \ncrb xM \nLe racourcissement du beton vaut : Eb = \nEb = Ebl = \ncrs \nL'allongement de l'acier vaut : £\n5 \n= Es -\n1 Es + Eb \nLa CO!ll'bure est a}ors egale a r = d \nnM(d-x) \nnMx \nESI \n1128",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 813,
+    "line_start": 29185,
+    "line_end": 29238,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

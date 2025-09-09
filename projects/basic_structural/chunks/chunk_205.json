@@ -1,0 +1,17 @@
+{
+  "id": "chunk_205",
+  "text": "I 100 READ U(O). U(l), U(2), U(3). U(4). U(5). U(6). U(7). U(8), U(9), U(!O). U(ll): GOTO 1190 \n1110 PRINT:INPUT\"Nom de Ia Semelle•';NOM$(KN) \n1120 IF NOM$(KN)•'F\" THEN 1250 \n1130 IF NOM$(KN)•'FIN\" THEN 1290 \n1140 PRINIEcrire: Nombre. Dimensions du Poteau (m). Diametre des Pieux (m)' \n1150 PRINrEcartements des Pieux. Dimensions de Ia Semelle A. B.  H ' :PRINr (0 pour chaque Valeur \nlnconnue)' \n1160 REM Si D2. D3 et D4 sent nuls. ils sent egaux a Dl; El et E2 nuls sent Calcules \nII70 INPUT\"Nbre. a. b. D1. D2. D3. D4. El. E2. A.B. 1-f;CL$ \n1180 GOSUB 1300 'Format Libre \n1190 NPI(KN)•U(O):PA(KN)•U(l):PB(KN)•U(2):D l(KN,l)•U(3):Dl(KN.2)• U(4) \n1200 DI(KN.3)•U(5):D1(KN.4)•U(6):EI(KN)=U(7):E2(KN)•U(8) \n1210 A(KN)• U(9):B(KN)•U(l0):H(KN)•U(ll) \n1220 GOSUB 8940 • Lecture des Charges \n1230 GOSUB 4330 · Semelle sur 4 Pieux \n1240 GOTO 1040 \n1250 GOSUB 5410 ·Cage d'Armature en U \n1260 GOSUB 8090:GOSUB 8280 'Metre \n1270 GOSUB 8490 ·Repetition des Donnees \n1280 GOTO 300 \n1290 \nEND \n1300 REM------------------",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 205,
+    "line_start": 6754,
+    "line_end": 6776,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

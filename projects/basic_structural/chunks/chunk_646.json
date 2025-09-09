@@ -1,0 +1,17 @@
+{
+  "id": "chunk_646",
+  "text": "• \n3 'types de poutres calcules . \n• 5 charges concentrees par poutre au maxtmum . \n• 1 charge trapezoldale partielle par poutre au maxtmu~ \n• nom, 15 poutres identiques, profile a dete~~er, portee .= 2.8 m \n• pas de charge concentree et 2 charges trapezotdales parttelles _ \n• 16 kN/m a partir de I' abscisse 0, sur 2.80 m de longueur, coeff.-1.5 \n• 0.56 kN/m a partir de l'absc. 0, sur 2.80 m de longueur, \ncoeff. =  1.333 \n. \n• \nnom, 4  poutres identiques, profile a dete~~~r, portee = 9.6 m \n• 5 charges concentrees, pas de charge tr~pezmdale . \n• charge concentree =reaction de l'appw gauche de Ia poutre P3 a \n1.6 m \n• dito a 3.2 m \n• dito a 4.8 m \n• dito a 6.4 m \n• dito a 8.0 m . 8 4 \n• nom, 2 poutres identiques, hauteur ~ prec~~~t, portee = · m \n• 2  charges concentrees, pas de charge trapezotdale . \n• charge concentree =reaction de l'appui gauche de Ia poutre P2 a \n2.8m \n• dito a 5.6 m \n677 \n\n6.4.4. Donnees sur ecran \nPLRNCM \nVoulez-Vous Entrer les Donnees : I = au Clavier , 2-en DATA? 1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 646,
+    "line_start": 22930,
+    "line_end": 22958,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

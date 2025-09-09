@@ -1,0 +1,17 @@
+{
+  "id": "chunk_493",
+  "text": "5 \n= 626,90 kNm \net le moment par unite de Iargeur pour des aciers perpendiculaires a l'appui de longueur \n10,20m: \nm = 626,90/10,2 = 61,46 kNm/m \nOn procedera de meme pour Jes autres appuis pour obtenir les moments correspondants a \ndes aciers perpendiculaires aux appuis. \nOn admet que les moments principaux d'un panneau sont perpendiculaire et paralleled La \nligne d 'appui, et que le moment d'axe perpendiculaire d l'appui est nul (pas d'aciers paral-\nleles d la ligne d'appui necessaires pour le panneau etudie). Pour des aciers orthogonaux \nAsx et Asy paralleles respectivement d Ox et Oy, te/s que I 'appui du panneaufasse un angle \ne avec les aciers Asxo on a  les moments unitaires : \nm:r = m sin\n2 \n(}pour les aciers Asx paralleles d  /'axe Ox \nmy = m cosl (}pour les aciers Asy paralleles 2 I 'axe Oy \nmxy = m sin (}cos (} comme moment de torsion \nDans notre exemple, e = 0, done mx = m, my= 0 et mxy = 0. . \nOn fera de meme pour chacun des quatre autres panneaux, en determinant les secttons",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 493,
+    "line_start": 17453,
+    "line_end": 17471,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_391",
+  "text": "3 -Les armatures transversales filantes sont en HA 8 , espacees de 0,25 m, a 1' exception de \nIa premiere travee avec un espacement de 0,22 met du premier appui intermediaire : HA 10 \n~~~~m . \n4-La variation de fleche ne depasse pas 15,7 mm et 1/955° de Ia plus grande portee. En \nvaleur absolue Ia fleche ne depasse pas 10,5 mm, soit 1/1428° de la portee. _ \nOn remarquer~ que le gain de hauteur de ce type de dalle pa; r~~port a une dall~ en beton \narme \nqui aurait une epaisseur de 1' ordre de 0,45 m a 0,50 m, repete sur un nombre tmportant \nd'etages peut conduire, \nP<>ur une meme hauteur totale de batiment, a disposer d'un etage \nsupplementaire. \n• \n545 \n\nDalles precontrruntes par torons non-adherents \nNotations \nMateriaux \nL = portae de Ia dalle M = moment de calcul ELS -\nh = epaisseur de Ia dalle Mu .. moment de calcul ELU \ng = charge repartie permanente Mg -: d~ aux charges permanentes \nq =charge d'exploitation Mq • du aux charges d'exploitation",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 391,
+    "line_start": 13662,
+    "line_end": 13682,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

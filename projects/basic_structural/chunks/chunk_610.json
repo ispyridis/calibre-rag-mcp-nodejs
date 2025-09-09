@@ -1,0 +1,17 @@
+{
+  "id": "chunk_610",
+  "text": "2 \net une charge concentree de 18 kN sur le nreud 11 (Fig.27 ter) \nChargerep .. \n4,80= \n4x 1,20 \n7,50 = 5 X 1,50 \nFig.27 ter-Exemple de calcul de plancher a poutres croisees \nLa charge repartie est concentree a chaque nreud et vaut : \n12 kNfm\n2 \nx \n7,50 m X 4,80 m /20 cases = 21,6 kN par nreud \n4  3 1 \n30000 7.5 4.8 \n0.01305 0.01305 12 \n1 0 1 0 \n'  4 poutres paralleles a Oy, 3 paralleles a Ox, type regulier \n'  Young, portees parallele \na Ox et Oy \n'  inertie en m\n4 \nsuivant L.., et L>\" charge repartie \n'  appuis 1 \n= encastre, 2 = articule, 3 = encastre, 4 = articule \n'charge concentree de 18 kN au nreud 11 11 11 18 \n0 'fin \nPOUCROI \nVoulez-Vous Enlrer les Donnees au Clavier=l \n' \nen DATA=2 -? I \nNombres \nde Poulres Parall .a Oy el Ox, Type (I&Regulier>•? 4 3 I \nVoung, Porlees <m> Lx <paral l.a Ox> el Ly <Paral I .a Oy>=? 30000 7.5 4.8 \nlnerlie<m4> Paral 1 .a Oy el Ox, Charg.Reparl.<kN/m2>=? 0.001305 0.001305 12 \nAppui \nI \n' \nCoef. d'Encaslremenl =? t \nAppui \n2 ' \nCoef. d'Encastrement =? 0 \nAppui \n3 ' \nCoef.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 610,
+    "line_start": 21590,
+    "line_end": 21633,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

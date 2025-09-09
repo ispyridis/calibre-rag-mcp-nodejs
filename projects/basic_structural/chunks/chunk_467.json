@@ -1,0 +1,17 @@
+{
+  "id": "chunk_467",
+  "text": "1580 IF 1YP>2 THEN 1620 \n1590 \nIF V<Dl-R THEN 1700 \n1600 \nIF V>•D1 THEN BI•D1-R:B2•D1:GOTO 1690 \n1610 B1•D1-R:B2• V:GOTO 1690 \n1620 \nIF 1YP>3 THEN 1660 \n1630 IFV<D1THEN1700 • \n1640 \nIF V>•D1+R THEN B1•Dl:B2•Dl+R:GOTO 1690 \n1650 B1·D1:B2•V:GOTO 1690 \n1660 IFV<Dl-RTHEN1700 \n1670 \nIF V>•Dl +R THEN GOSUB 2750:GOTO 1700 \n1680 \nBl•Dl-R:B2•V \n1690 GOSUB 2200 \n1700 NEXTil \n1710RETURN \n1720 \nREM------------\n1730 REM Repetition des Donnees \n1740 IF IMPR>2 THEN 1770 \n1750 \nPRINT TIT$:PRINT \n1760 PRIN!DONNEES\":PRINT\"-\" \n1770 \nIF IMPR<2 THEN 1800 \n1780 \n!.PRINT TIT$:LPRINT \n1790 LPRIN!DONNEES':LPRINT\"-\" \n1800 \nIF N•O THEN 1950 \n1810 \nIF IMPR>2 THEN 1850 \n1820 PRINrTrapezes \n:\":PRINT \n585 \n\n1830 PRINT'No a b h s· \n1840 PRINT\" m m m m2\" \n1850 IF IMPR<2 TIIEN 1890 \n1860 \nLPRIN1\"Trapezes :\":LPRINT \n1870 LPRINT'No a b h S\" \n1880 LPRINT\" m m m m2\" \n1890 FOR 11•1 TON \n1900 IF IMPR<3 TilEN PRINT USING\"## #lUlU 1111.111111 IIIUIU illl.llllltii\";Il;A(Il);B(Il);C(Il);(A(ll)+B(Il))j \n2'C(Il)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 467,
+    "line_start": 16496,
+    "line_end": 16545,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

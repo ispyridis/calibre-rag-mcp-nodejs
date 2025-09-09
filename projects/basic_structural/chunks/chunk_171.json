@@ -1,0 +1,17 @@
+{
+  "id": "chunk_171",
+  "text": "soit 4 \nHA25 \nFerra ill age en quadrillage A   = 0 2 x  17 02 = 3 40 cm2 \nN d' 'I ' ' • · \n(F\n~us tsposerons d'un mimmum de 4  cm\n2 \npar metre de largeur soit 5 HA 10 par metre \ntg.26-Fig.27). ' \n426 \nJ UHA 1 o. s•200 \n/H\" I 0, s•200 \n~ \n... ~. \n' \nJ/J \n... n \nUHA I 0, s•200 \n2,460 \n5 \ncadres \nHA I o. s=200 \n~ \nCerces 4HA25 \n~ \nUHA I 0, s=200 \n\"' \nFig.26-Samelle sur 3 pleux-Feffalllage-Coupe vert/cafe \nContrainte dans Ia bielle au droit du poteau : \nabc= 1,67 I (0,6 x 0,6 x sin\n2 \n9\n1\n) \n= 7,38 MPa < 13,33 MPa OK \net abc= 51 (0,6 x 0,6) =  13,89 MPa < 21,66 MPa OK \nContrainte dans Ia bielle au droit du pieu : \nabp = 1,67 I (1t x 0,6\n2\n14 x sin\n2 \n9\n1\n) \n~ 9,28 MPa < ~3,33. MPa OK . \nLa contrainte de cisaillement de pomyormement a Ia dtstance h I 2 du contour du pteu est \ndormee par (BAEL, art. A.5.2.42) : 't = FP I (uc h) \navec le perimetre uc = D + 0,30 m + 1t (D +h) I 6 = 1,88 m \nsoit \n't = 1,671 1',8811,27 = 0,70 MPa < 0,045fc281 'Yb = 0,75 MPa. . . . . , \nSi",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 171,
+    "line_start": 5731,
+    "line_end": 5781,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

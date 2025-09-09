@@ -1,0 +1,17 @@
+{
+  "id": "chunk_317",
+  "text": "f.--\nvaleurs \n1,0 1,1 \n1,2 1,3 \n1.4 \n1,5 1,75 2 \nde Ly/Lx \n~aux intarieurs \nMoments negatifs sur \n0,031 0,037 \n0,042 0,046 \n0,050 0,053 0,059 0,063 \n0,032 \nappui continu \nMoment positif a mi-portee \n0,024 \n0,028 0,032 0,035 \n0,037 0,040 0,044 \nO.D48 0,024 \n'Panneau de rive courte \nMoments negatifs sur \n0,039 \n0,044 0,048 0,052 0,055 \n0,058 0,063 0,067 0,037 \nappui continu \nMoment positif a mi-portee \n0,029 0,033 0,036 0,039 \n0,041 0,043 0,047 0,050 0,028 \n'Panneau de rive longue \nMoments negatifs sur \n0,039 0,049 0,056 \n0,062 0,068 \n0,073 0,082 0\n,089 0,037 \nappui continu \nMoment positif a mi-portee \n0,030 \n0,036 0,042 \n0,047 \n0,051 0,055 0,062 0,067 0,028 \nPanneau d'angle \nMoments negatifs sur \n0,047 0,056 0,063 \n0,069 0,074 \nO.D78 \n0,087 0,093 0,045 \nappui continu \n0,036 0,042 \n0,047 \n0,051 0,055 \n0,059 0,065 0,070 0,034 \nMoment positif a ml-portee \nPanneau A deux bords \ncourts non-continus \nMoments negatifs sur \n0,046 0,050 0,054 \n0,057 0,060 0,062 \n0,067 0,070 \n. \nappui continu \nMoment positif a mi-portee \n0,034 0,038 0,040 \n0,043 0,045",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 317,
+    "line_start": 10868,
+    "line_end": 10930,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_367",
+  "text": "2 \n-de lA a Is. Po-P I r\n0\n-\n2 0\n0 \nPI L\n0 \n'-\n' \n:----~4-~----~==~~====~----~~~--~ \n: ' : I ' I ' \n~~fui!I IIIII II fii'L: I Ill !Ill !llllli~ml,. \nFig. 57 -Action radiale de Ia precontrainte \nRemarques \nI. Les longueurs AlA et Bl\n8 \nsont en general comprises entre 0,05 Let 0,10 L . La condition \nde courbure minimum \ndu cable sur appui est tres generalement respectee (r min = 1 m pour \nles mono-torons et r min = 2 m dans le cas contra ire). \nEn effet, on a les relations (Fig.57) : \nL~ OA LA 2LA \nr = -or -----+ --\n2oA oA +8\n0\n-\nLA +L\n0\n/2 L \n533 \n\nPosons 0 = OA + Oo = h-2 d' (d' =distance minimum du centre de gravite du cable ala fa \nde Ia dalle). On en tire r = LA L 1 ( 4 d). ce \nAvec LA= 0,05 L, on obtient rmin = 0,05 L\n2 \n1 (4 o) \nExemple: L = 6 m, h = 0,20 m, d' = 0,03 m, d'ou: \n8 = 0,14 met r min = 0,05 x 361 (4 x 0,14) = 3,21 m » 1 m \n2. Le calcul d'une poutre continue soumise a des charges reparties uniformes partielles \np\n8 \net Po est plus complique que pour une charge uniforme p sur toute Ia travee. Pour c ~ A•",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 367,
+    "line_start": 12860,
+    "line_end": 12902,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

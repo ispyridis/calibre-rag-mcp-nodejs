@@ -1,0 +1,17 @@
+{
+  "id": "chunk_550",
+  "text": "de 1 ma2,5 m \nFig. 12 -Plancher nervure a poutrelles prefabriquees et predalles \n634 \nLe calcul, en phase definitive, est effectue comme pour une poutre en Te, en respectant les \nconditions \nde largeur de table a prendre en compte (BAEL 91, § 4.1.3): \n_  on ne peut attribuer Ia meme zone de table a deux nervures differentes, ce qui veut dire \nque Ja largeur to tale de Ia table ne peut exceder I' entre axe des nervures, \n_ le debord \nde Ia nervure ne peut depasser le dixieme de la portee d'une travee, \n_ le debord ne peut depasser, a une abscisse donnee, les 2/3 de la distance de Ia section \netudiee a I' axe de J'appui le plus proche. \nOn doit verifier la qualite de la reprise de betonnage entre elements prefabriques et beton \ncoule \nsur place, en particulier pour les questions de cisaillement. Des aciers eventuels \ndevant reprendre !'effort de cisaillement doivent traverser cette reprise et \netre calcules sui-\nvant la \nregie des coutures. \nLes appuis",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 550,
+    "line_start": 19530,
+    "line_end": 19549,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_701",
+  "text": "v \nv' \n-fy/ra \nI \nFig. 39-Moment positif-Axe neutre dans Ia dalle \nLe beton tendu est neglige. \nLa largeur de beton comprime a prendre en compte, dite largeur efficace beff (EC4, \nart. 4.2.1), \nest limitee par Ia distance entre axes des poutrelles et par le quart de Ia distance \nL\n0 \nentre points de moments nuls de Ia poutre. \nbe.ff = Min [bl ; L\n0 \n/4] \nPour une travee de rive sans console de poutre continue, Ia longueur L\n0 \npeut etre prise \nforfaitairement \negale a 0,8 fois Ia portee; pour une travee intermeruaire, L\n0 \negale 0,7 fois \nIa portee. \nPour une hauteur \nde beton comprime y, Ia resultante de compression du beton vaut \nFe = hejJY O\"c \navec O\"c = contrainte de calcul du beton = 0,85 lck I Yc ( = 0,85 fc\n2\ns I Yb en notation franyaise) \net Yc =  1,5 en combinaisons fondamentales. \nLa \nresultante de traction est ega! a Fa = A a/y I Ya puisque toute Ia section Aa de Ia poutrelle \nest sournise \na Ia meme contrainte de traction.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 701,
+    "line_start": 24744,
+    "line_end": 24777,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

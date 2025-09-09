@@ -1,0 +1,17 @@
+{
+  "id": "chunk_442",
+  "text": "L' ordre de grandeur des portees \nest de 50 fois I' epaisseur. \nLes betons utilises ont des resistances de I' ordre de 25 a 35 MPa a moins d 'un jour, lors de \nIa mise \nen precontrainte et de 50 a 70 MPa a 28 jours. On obtient ainsi une bonne resistance \nau cisaillement, sachant que ces elements, comrne les dalles pleines, ne sont pas armes \nverticalement. \nEn France, en general, les dalles sont livrees avec des aciers depassant de 8 a 15 em (10 em \nIe plus courant) aux. extrernites, permettant ainsi : \n-  une \nreduction de Ia longueur d'appui, \n-  une prise \nen compte des elements comrne chainage. \nA \nvantages \n- economie de fourniture et de poids (influence sur les fondations, sur I' epaisseur des plan-\nchers), \n- meilleure qualite \nliee a Ia fabrication sous controle en usine, \n-  rapidite de fabrication, gains sur les delais d'execution des planchers, \n-  moindre etaiement \n(pas d'etaiement sauf pour les grandes portees), \n-  suppression de tous coffrages. \nInconvenients \n-",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 442,
+    "line_start": 15547,
+    "line_end": 15571,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

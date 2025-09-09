@@ -1,0 +1,17 @@
+{
+  "id": "chunk_871",
+  "text": "a Ia rupture. Calcul des sollicitations. (Presses de l'ENPC) (p. 522). \n14 \n-« PLBP » Planchers precontraints par post-tension avec des cables non-adherents. \nCalcul des sollicitations, contraintes et aciers. (ITBTP) \n15 -« PLADA » Planchers-dalles suivant BAEL. Calcul des sollicitations, contraintes et \naciers (ITBTP) (p. 561). \n16-« CARAMEC » Caracteristiques mecaniques de sections quelconques (p. 580). \n17 \n-« POUAPELAS » Poutres sur appuis ponctuels elastiques (p. 637). \n18-« INERTORS »Moments d'inertie de flexion et de torsion de section rectangulaire ou \nen Te (p. 646). \n19-« POUCROI » Planchers a poutres croises (p. 659). \n20 -« PLANCM » Planchers metalliques. Calcul des sollicitations, contraintes et determi-\nnation des \nprofiles (p. 675). \n21 \n-« FLECHE2 » Calcul des fleches de poutres en Te sous differents chargements a dif-\nferentes dates (Presses des \nPonts) (p. 748). \n22 -« POCO » Ensemble de programmes chaines avec :  BAEL, EC2, ACI, DIN, BS, \nPLADA, PLBP, CM (ITBTP). \n775",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 871,
+    "line_start": 32279,
+    "line_end": 32301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

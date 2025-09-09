@@ -1,0 +1,17 @@
+{
+  "id": "chunk_486",
+  "text": "On remarquera que le moment donne par Ia methode des lignes de rupture est un moment \nmoyen, \ncar Ia section d'acier par unite de largeur est supposee Ia meme sur toute Ia largeur, \n596 \nalors que Ia methode elastique donne un mdment maximum a mi-portee, bien qu'inferieur \na la valeur moyenne de celui des lignes de rupture. \n11.2. Exemple 2 : dalle rectangulaire \nOn decoupe 4 panneaux (Fig.90-a) dans Ia dalle de petit cote a et de grand cote b = k a. \nSuivant Ia petite portee a (Fig.90-b), on a un moment total pour toute la largeur b = k a: \nM\n1 \n= p a (k-1) (a I 2) (a I 4) + 0,5 p a (a I 2) (a I 6) = p a\n3 \n(k-2 I 3) I 8 \nsoit par unite de largeur : \npa\n2 \n( \n2) · \nml = 8 \n1\n-\n3k \nSuivant la  grande portee b = k a (Fig.90-c), on trouve le moment total : \nM\n2 \n= 0,5 p a (a I 2) (a I 6) = p a\n3 \nI 24 et par unite de largeur m\n2 \n= p a\n2 \nI 24 \nRemarque \nPour Ia portee b = k a, (Fig.90-c),le moment est le meme que si les deux charges triangu-\nlaires etaientjointives avec une portee double",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 486,
+    "line_start": 17155,
+    "line_end": 17190,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

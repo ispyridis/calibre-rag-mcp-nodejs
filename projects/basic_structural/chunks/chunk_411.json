@@ -1,0 +1,17 @@
+{
+  "id": "chunk_411",
+  "text": "Fig. 71 -Exemple de plancher-da/le \nL'encastrement de Ia troisieme travee dans l'appui 3 est faible car Ia dalle situee a dro~te ~e \ncet appui est une dalle portant dans deux directions et son ferraillage de chapeau sera redutt. \n555 \n\n1\"1 \n1'!. \nt \n,., \n' \n••• \n'·~ \nFig. 72 -Trois travees \nLe moment sur appui de rive doit etre au moins egal a 0,20 M\n0\n, \npuisque la largeur d'appuj \nde 0,20 m est inferieure a 2 h = 0,50 m. \nMoment sur appui 1 (methode de Caquot) : \n5,4\n3\np\n1 \n+ (0,8 X 5,4) \n3\np\n2 \nMl = 8,5 (5,4 + 0,8 X 5,4) = - ( \n1\n•\n906\nPt + 0,976p2) \nLe moment maximum sur appuis 1 et 2 est obtenu avec p\n1 \n= p\n2 \n= Pu sur les deux travees. \nMmaxappui =-(1,906 + 0,976) X 14,04 =-40,46 kNrnfm \nMoment en travee : \nLe moment isostatique vaut \nM\n0 \n= Pu L\n2 \nI 8 = 14,04 X 5,4\n2 \nI 8 = 51,18 kNrnfm \nM\n11 \n= 0,5 p\n1 \nx (L-x) + M\n1 \nxI L \nMa = 0,5 p\n2 \nx (L-x) + M\n2 \nxI L + (1 -xI L) M\n1 \nLe moment maximum en travee 1 est obtenu avec p\n1 \n= 14,04 kNim\n2 \netp\n2 \n= 1,35 x 7,62 = \n10,28 kNim\n2 \nLemomentsurappui 1 vautalors: M\n1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 411,
+    "line_start": 14276,
+    "line_end": 14346,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

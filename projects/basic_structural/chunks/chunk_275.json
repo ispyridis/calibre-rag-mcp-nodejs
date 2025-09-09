@@ -1,0 +1,17 @@
+{
+  "id": "chunk_275",
+  "text": "Fig. 6-Charge concentree sur dalle. \nPour plus de precision, on pourra utiliser le programme« NAVIER »en donnant une largeur \nsuffisamment grande pour que les deux \nextrernites appuyees soient sans influence sur les \npoints \ncalcules. \nEXEMPLE: Daile de 4 m deportee, 12m de largeur, 0,16 m d'epaisseur, recevant une \ncharge concentree \nde 20 kN appliquee sur un carre de 0,10 m x 0,10 m, situe au quart de \nIa portee, a rni-largeur. \nLa methode simple enoncee ci-dessus donne : \n-moment total M., 20 kN X 1,00 m X 3,00 m I 4., 15,0 kNm \n-  largeur \nde calcul b'., 0,10 m + 0,16 m + 1,00 m., 1,26 m \n-moment par metre de largeur., 15 I 1,26., 11,90 kNrnfm. \nLe \nprogramme« NAVIER »donne les resultats suivants: \n-  moment maximum au droit de \nIa charge ., 0,00459 MNrn/m ., 4,59 kNmlm. \nOn constate que Ia valeur donnee par Ia methode approchee (15,73) est tres superieure a Ia \nvaleur exacte (4,59). \nRemarque \nLe programme« NAVIER »est valable pour des dalles appuyees sur quatre cotes articules.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 275,
+    "line_start": 8773,
+    "line_end": 8795,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

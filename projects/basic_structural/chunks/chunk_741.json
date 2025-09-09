@@ -1,0 +1,17 @@
+{
+  "id": "chunk_741",
+  "text": "4 \n73 833,3 \n141 082,5 \n151 805 \n144 657 \nv (centre de gravite c.d.g.) \nmm \n119,17 \n178,50 \nv' \nmm \n330,83 \n271,50 \nMoment d'inertie par rapport au c.d.g. \ncm\n4 \n85 838,8 \n64 988,3 \nllv \ncm\n3 \n7 203,00 \n3 640,75 \n1/V' \ncm\n3 \n2 594,66 \n2 \n393,70 \nOn constate que Ia fibre neutre est dans Ia poutre  metallique car v > h \n(178,5 > 119, 17 > 100) \n0 \nEn exploitation ELS \nCourte duree \nLongue duree \nCharge d'exploitation q \nkNim \n35,00 \n35,00 \nFleche \n(q) \nmm \n15,58 \n20,58 \nsoit 11 \n568° \n430° \nFleche due au retrait \nEn retenant un retrait de base E = 2 I0-\n4 \nr \nCette valeur du retrait correspond a un climat tempere humide, par exemple Ia moitie nord \nde Ia France. \n2 \n10-4 X 210 000 \n= ~~--~~~~~~ ~--------\n104 (0,1785-0,5x0,1)\n2 \n20,655 \n---+ + -----\n250·03 64 988,3 w-\n8 \n2 215 w-\n4 \nLe moment vaut: M, = F, (vh-0,5 h\n0\n) \n= 0,265 (0,1785-0,05) = 0,0340 MNm \nM L\n2 \n2 \net \nIa \nfl\n'   h · · f. ___ , _ _ 0;0340 X 8,86 \nec e Isostatique \nr -\n8\nE)h -    8 X 210 000 X 64 988,3 10-\n8 \n= \n0\n•\n00245 \nm \n= 2,45 mrn. \n714 \nFleches \n_neche initiale: 11,17 mrn, soit I I 793°",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 741,
+    "line_start": 26049,
+    "line_end": 26137,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

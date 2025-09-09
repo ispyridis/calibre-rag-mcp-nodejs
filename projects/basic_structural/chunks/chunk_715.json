@@ -1,0 +1,17 @@
+{
+  "id": "chunk_715",
+  "text": "fc1c: resista~ce carac.teristique a Ia compression du beton en MPa (le j, du BAEL \nYc -coefficient du beton =  1,5 en combinaisons fondamentales c28 ) \nAepere \nfigure \n42 \nType de connecteur \na \nb \nc \nd \ne \nf \ng \nh \nButees \nCrochets \nCornieres \nGoujons \ndiametre de Ia \ntete ?. 1 ,5 d \nhauteur de Ia tete ?. 0,4 d \nEC4, art.3.5.2 (7) \nResistance \nPAd \nPAd= Tl Af1 fck he \navecTJ= J A\n12\n; A\n11 \n~ 2,5 \nLa section Af2 est deduite de Att par un elargisse-\n~ent d~ pente 1 ::; vers l'arriere. Cette section doit \netre \nenMrement tncluse dans le baton \nPAd • As fyd cos PI J1 + sin\n2\na \na et P sont Ius sur Ia figure 42 \nfyd = fyk I Ys \navec Ys = 1,15 en combinaisons fondamentales \nPAd .. 10 b h314 fck 2/31 Yv \nPAd en Newtons \nbeth sont Ius sur Ia figure 42 ( ,...., '~ ~ \nYv = 1,25 · IJ \nPAd = Minimum des deux valeurs {*) : \n0,8 fu (1t d\n2\n14) hv \net 0,29 a d\n2 \nJ\ntckEcm 1 Yv \n~u = contrainte resistante ultime de l'acier du gou-\nJOn (~ 500 MPa) \na = 0,2 (hId+ 1) pour 3 ~ h 1 d ~ 4 (**) \na =_1 , pour h I d ?. 4 (***)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 715,
+    "line_start": 25157,
+    "line_end": 25212,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

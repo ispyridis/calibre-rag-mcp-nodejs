@@ -1,0 +1,17 @@
+{
+  "id": "chunk_866",
+  "text": "144 \n-« TASSOL )) (calcul des tassements de \nsols), 203 \nPuits \n(shafts), 364 \nRadiers (rafts, mats), \n330 \nRayleigh, 125 \nRedistribution des moments (redistributio.t \nof \nmoments), 14 \nRefend (shear wall, crosswall) \nReglements \n-allemand: DIN 1045, 765 \n-\namericain: ACI 318-89,489,614,765 \n-  britannique: BS, 501, 601,765 \n-CB 71,737 \n-CCTG -  Fasc. 62, 223, 235, 359, 363 \n-\nCEB code modele 90, 765 \n-\nCM 66,672 \n-  DTU 13-2,225, 359, 360, 362 \n-  Eurocode 2 (beton), 765 \n-  Eurocode 3  (acier), 672 \n-  Eurocode 4  (mixte acier-beton), 695, 698 \n-  Eurocode \n5 (bois), 737 \nRegles forfaitaires, 16, 28 \nRelevage de charges, 759 \nResistance des materiaux (structural analysis), 3 \nRetrait (shrinkage), \n605, 708 \nRotation, 5 \nSeisme (earthquake), 129 \nSemelles (footing, pile cap), 197 \n-a niveaux decales, 209 \n-avec charges excentrees, 211 \n-  circulaires, 291 \n-\ndecalees, 278 \n-  dimensionnement, 226, 236 \n-\nexcentrees, 271 \n-\nen flexion deviee, 212 \n-filantes \nsous poteaux (isolated footings), \n306",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 866,
+    "line_start": 32125,
+    "line_end": 32174,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

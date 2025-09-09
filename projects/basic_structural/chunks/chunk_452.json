@@ -1,0 +1,17 @@
+{
+  "id": "chunk_452",
+  "text": "avec une condition complementaire (Art. \n106.24) concernant Ies zones d'extrernites. \nMethode simplifiee \nL' Annexe Ill du CPT expose Ia methode simplifiee suivante. \nOn assirnile Ia geometrie de Ia dalle alveolee a une poutre en double Te (ou I) dont Ia hauteur \nde Ia table de compression est prise egale a l'epaisseur minimum du beton situe au-dessus \ndes \nalveoles. \n576 \nDans notre exemple : \nh = 0,20m \nh\n0 \n= (h-0) /2 = (0,2-0,145) /2.., 0,0275 m \nb = 1,196 m \nb\n0 \n= 0,330m \nd' = 0,0315 m \nd = h-d' = 0,1685 m \ncrbc = 0,85 x 25 f 1,5 = 14,17 MPa (a cause de Ia resistance du beton coule en place) \nPosons: \ncr =/peg I 'Yp =  1 660 I 1,15 = 1 444 MPa \nC: = Ap crp 1 (b d abc)= (4 x  93 x 10-\n6 \nx  1444) 1 (1,196 x 0,1685 x  14,17) = 0,1881 \nPuis calculons Ia variable intermediaire N. \nSi h\n0 \nf d ~ ro, l'axe neutre est dans Ia table de compression et N  = 0,208 db CJbc-AP CJP \nsinon N = [0,208 d b\n0 \n+ (b-b\n0\n) h\n0\n] crbc-AP CJP et l'axe neutre est dans Ia nervure. \nlei, h\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 452,
+    "line_start": 15972,
+    "line_end": 16010,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

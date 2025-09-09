@@ -1,0 +1,17 @@
+{
+  "id": "chunk_674",
+  "text": "8.1. Dispositions constructives \nL'epaisseur de Ia predalle ne peut, pour des predalles en beton anne, depasser Ia moitie de \nl'epaisseur \nde Ia dalle finie. Cette epaisseur doit, au minimum, etre de 5 em, exception faite \ndes petites predalles \nou l'epaisseur peut descendre jusqu'a 4  em (BAEL, art. B.7.6). \nLa longueur d'appui est au minimum de: \n-2 em pour des appuis en beton arme, \n-\n4  em pour des appuis en ma~onnerie. \nLe poids propre de Ia dalle peut etre calcule avec un poids specifique de 23,5 kNfm3 \n(2400 kg/m\n3\n, \nd'apres Ie CPT-« Planchers-Titre II», art. 100). \n8.2. Flexion en situations d'execution et d'exploitation \nLa predalle peut etre posee sur des etais intennediaires ou bien directement sur Ies appuis \ndefinitifs \nd'extremite. Le fait de disposer d'etais permet de reduire Ia portee de calcul sous \n!'action des charges pennanentes, mais introduit des charges concentrees \nau droit des etais \nqui apparaissent lors de leur enlevement. \nSoient: \n8\n1 \n= poids propre de Ia predalle \n8\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 674,
+    "line_start": 23790,
+    "line_end": 23817,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

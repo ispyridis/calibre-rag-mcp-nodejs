@@ -1,0 +1,17 @@
+{
+  "id": "chunk_201",
+  "text": "90 INPUT\"Nombre de Pieux sous Ia Semelle (I .2 • 3 ou 4) •\";NP \n400KN• O \n410 \nON NP GOTO 420,620,830,1040 \n4\n20 KN•KN+I:NCH•I \n4\n30 IF KN• I THEN GOSUB 7210 ' Titre de Semelle sur I  Pieu \n440 IF !ECR•I THEN 490 \n450 READ NOM$(KN) \n460 IF NOM$(KN)•\"F\" THEN 600 \n470 IF NOM$(KN)•\"FIN\" THEN 1290 \n480 READ U(0).U(l),U(2).U(3).U(4),U(5),U(6):GOTO 560 \n490 PRINT:!NPUT'Nom de Ia Semelle•\";NOM$(KN) \n500 IF NOM$(KN)-\"F\" THEN 600 \n510 IF NOM$(KN)=\"FIN\" THEN 1290 . . • \n520 PRINT'Ecrire: \nNombre • Dimensions du Poteau (m), D1ametre du Pieu (m) • \n530 PRINT'et Dimensions de Ia Semelle A. B, H (0 pour chaque Valeur ln=nnu e) \n540 !NPUT'Nbre • a  . b , D , A • B • H\";CL$ \n550 GOSUB. 1300 ' Format Ubre \n560 NPI(KN) • U(O): PA(KN) • U(l): PB(KN) •  U(2): Dl(KN,I) •  U(3): A(KN) •  U(4): B(KN) • U(S): H(KN) •  U(6) \n570 \nGOSUB 8940 ' Lecture des Charges \n580 GOSUB 1500 'Calcul et Resultats de Semelles sur 1 Pieu \n590GOT0420 \n600 GOSUB 5410 ' Cage d'Armature en U \n610 GOTO 1260 \n620 KN•KN+ 1 :NCH-1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 201,
+    "line_start": 6672,
+    "line_end": 6700,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_54",
+  "text": "Type \n0 = section circulaire, \n1 = section rectangulaire, \n2  = section quelconque. \nB,D \nB = diametre (m) du pieu, \nD = longueur (m) du pieu. \nB,h,D \nB = largeur (m) du pieu dans le sens perpendiculaire a I' effort, \nh = epaisseur (m) du pieu dans le sens parallele a I' effort, \nD  = longueur (m) \ndu pieu. \nB,In,D \nB = largeur (m) du pieu dans le sens perpendiculaire a ]'effort, \nIn= moment d'inertie (m\n4\n) \nde la section du pieu dans le sens de I' effort, \nD  = longueur (m) du pieu. \nE \n=module d'Young (MPa) du beton. \nEn a \n=  1 pour un pieu articule en tete, \n= 2 pour un pieu encastre en tete. \nHt \n= effort horizontal (MN) en tete de pieu . \nM \n=  moment (MNm) applique en tete, positif s'il ajoute ses effets a ceux de \nI' effort horizontal. \nNt \n= nombre de tronyons de calcul et de trace du dessin. \nN., \n= nombre de couches de terrain de caracteristiques differentes. \nh,k \nh = epaisseur (m) de Ia couche, \nk = module de reaction du sol (MPafm). \n373 \n\nDonnees a l'ecran de« PIEUHOR » \nPIEUHOR",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 54,
+    "line_start": 1638,
+    "line_end": 1677,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

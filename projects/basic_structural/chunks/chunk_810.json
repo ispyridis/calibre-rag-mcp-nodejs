@@ -1,0 +1,17 @@
+{
+  "id": "chunk_810",
+  "text": "Metal, bois ou baton Formulas de ADM, voir Chapitre 1 Programmes « NAVIER » \nprecontrain! \net Formulaire chapitre 2 et « DALLRECT » \nBeton arme Programme « FLECHE2 >> \nVoir ci-apres \nPour le calcul de Ia fleche d ' une dalle en beton arme appuyee sur quatre cotes, on peut \ncalculer Ia \nfleche de Ia dalle non-fissuree supposee appuyee sur deux cotes par les methodes \nde Ia RDM puis appliquer au resultat obtenu un coefficient egal au rapport : \nfleche de Ia dalle non-flssuree appuyee sur quatre c6tes \nfleche \nde Ia dalle non-flssuree appuyee sur deux cotes \nOn trouvera une formule approchee donnant la valeur de ce rapport dans le chapitre 3, \narticle 7 .2.1. \n11.1. Calcul de Ia fleche d 'une poutre \nLa deformation d'une poutre flechie est obtenue par double integration de la formule clas-\nsique de Ia Resistance des Materiaux (chap.  1, eq. 12): \nM 1 \ny\" = EI = r \nDans cette formule, M represente le moment flechissant applique a Ia section etudiee, E le",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 810,
+    "line_start": 29094,
+    "line_end": 29113,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

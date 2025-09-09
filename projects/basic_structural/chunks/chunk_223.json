@@ -1,0 +1,17 @@
+{
+  "id": "chunk_223",
+  "text": "5660 LPRINT USING\" If U HAIIII \";NBARI;PHl; \n5670 IF NP•3 THEN LPRINT USING\"s• II.IIIIII\";C2/NBARI;:GOTO 5690 \n5680 \nLPRINT USING\"x IIII.IIII\";ILB; \n5690 LPRINT USING\" Croch•llllllll \";IRET'IOOO \n5700 IF NP•3 THEN LPRINT TAB(33);:LPRINT USING\"Long. Moy.-1111.111111 m Long.Moy.•IIII.IIU \nm\";LOM1;LOM \n5710 AS1•AlNFX(ISI):A1•A:BJ•B:KSUP=O:AXY•1 \n5720 NBIN· NBINA:GOSUB 6430 'Ferraillage Semelle Cote A \n5730 NBAR4• NBARI :PH14·PHI:ILB4-ILB:IRET4=IRET:AXY•3:LOM1•LOM \n5740 NBIN•NBINB:ASI•AINFY(IS1):Al•B:Bl-A:GOSUB 6430 'Ferraillage Semelle Cote B \n5750-IF NP•2 THEN LPRINT TAB(l9);:LPRINT USING'UII \";Dl(ISI,2); \n5760 LPRINT TAB(25);:LPRINT USING'A.Jnf.•llll U HA#II';NBAR4;PH14; \n5770 IF NP•3 THEN LPRINT USING's•II.IIIIII';C3jNBAR4;:GOTO 5790 \n5780 LPRINT USING'x IIII.##';ILB4; \n5790 LPRINT USING' Croch•lllllll# ' ;IRET4\"1000; \n5800 LPRINT USING' 1111 U HAIIII \";NBAR1;PH1; \n5810 IF NP•3 THEN LPRINT USING's•II.IIIIII';C2/NBAR1;:GOTO 5840 \n5820 LPRINT USING\"x IIII.IIII' ;ILB;",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 223,
+    "line_start": 7352,
+    "line_end": 7370,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

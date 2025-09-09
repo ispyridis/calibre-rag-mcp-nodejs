@@ -1,0 +1,17 @@
+{
+  "id": "chunk_13",
+  "text": "NEXT K  \nNEXT I  \nREM ************************** Bending moment envelope  \nFOR I = 1 TO NumberOfSpan  \nFOR K = 1 TO 21  \nREM ********************************* Hogging envelope  \nIF MN(I, K) > MS(I, K) THEN MN(I, K) = MS(I, K) \nIF MN(I, K) > 0 THEN MN(I, K) = 0 \nREM ********************************* Sagging envelope \nIF MP(I, K) < MS(I, K) THEN MP(I, K) = MS(I, K) \n\nIF MP(I, K) < 0 THEN MP(I, K) = 0 \nNEXT K \nNEXT I \nRETURN \nREM **************************************************",
+  "metadata": {
+    "book_id": 34887,
+    "title": "BASIC-STRUCTURAL-227171226-Casio-Fx-880p-Continuous-Beam-Analysis-Qbasic-Freebasic-Structural-Analysis-Civil-Engineering",
+    "authors": "user",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 11261,
+    "chunk_index": 13,
+    "line_start": 316,
+    "line_end": 332,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

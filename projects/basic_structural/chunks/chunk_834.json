@@ -1,0 +1,17 @@
+{
+  "id": "chunk_834",
+  "text": "et peut s'ecrire : z = <p P. \nPar exemple, pour Ia demi-travee d'une poutre isostatique: <p = L\n3 \n1 (48 E I) \nPour alleger le raisonnement, supposons que Ia structure soit une poutre. Soient/\n0 \nIa fleche \nstatique sous \ncharge P (au point A\n1\n, \nfig.60). Prenons ce point At comme origine des cotes. \nt z \nI \nI \n1 cote Zo =fo \n--£--~----~~~~----~ \nAt I \n¥cotez=-Z• \nA2 \nFig. 60 -Fleches sous charges dynamiques \nSoulevons la charge pour la remonter a Ia cote Zo· en A\n0 \n(defonnee nulle). U.chons-la subi-\ntement, \nsous I' action de Ia pesanteur, elle descend en prenant de Ia vitesse. Mais au fur eta \nmesure apparait une force elastique de rappel egale a z 1 <p. \n756 \nConsiderons !'instant t = 0 lorsque Ia defonnee atteint le point At (de cote nulle). Ace \nmoment, Ia force resultante est nulle car Ia reaction de la poutre fo I <p equilibre la force P. \nAu-dessous de At, on a une force de rappel F egale a-z I <p. Elle vaut P pour z = fo en A\n0 \net-p pour z =-fo en A\n2\n•",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 834,
+    "line_start": 30015,
+    "line_end": 30049,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

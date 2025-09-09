@@ -1,0 +1,17 @@
+{
+  "id": "chunk_718",
+  "text": "• effort tranchant. \nLes connecteurs sont \nconsideres comme ductiles ;;'ils permettent un glissement relatif d'au \nmoins 6 riun sous l'effort de glissement correspondant a leur resistance caracteristique. \nSections \ncritiques et longueurs critiques \nOn appelle sections critiques : \n-  les sections \noil les moments sont maximum, \n-  les sections d'appuis, \n-  Ies sections soumises \na des charges concentrees importantes, \n-  Ies sections \nde changements brusques <.:e caracteristiques geometriques \n-  les sections \nde moment nul. \nUne longueur critique Lcr est Ia distance separant deux sections critiques successives. \nEffort de glissement global V\n1 \nV\n1\n= Min [effort resistant de traction dans Ia poutre; effort resistant de compression de Ia \ndalle] \nce qui correspond respectivement aux cas  axe neutre dans Ia dalle et axe neutre dans Ia \npoutre. \nV/= Min [Aa/yl Ya; 0,85 Acfc~c!Ycl \navec: \nAa = aire de Ia poutre \n/y =limite elastique de l'acier de Ia poutre",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 718,
+    "line_start": 25255,
+    "line_end": 25283,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

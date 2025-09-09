@@ -1,0 +1,17 @@
+{
+  "id": "chunk_185",
+  "text": "acier longitudinal de torsion \npar metre de perimetre u \n9. 7.2. Semelle sur trois pieux \nII n 'y a  de torsion que pour un moment My Cette demiere est reprise par les deu~ pieu.x \ndisposes suivant \n!'axe Oy. Le calcul est identique a celui de Ia semelle sur deux pteux c1-\n433 \n\ndessus en rempla~nt B par Ia Jargeur de Ia semelle suivant 0 dr · d t ( · \nFig. 23) : y au ott u po eau vmr \nB = e, (d +03+ D, (e3-d,) +Dzdt) \ne ' ' 2 \n3 e3 \nEXEMPLE: La semelle de !'article 9.4 ci-dessus avec un moment T = M = 0 9 MN \nOna:DI=Dz=0,60m e,=e2=1,80m P=5MN u Y' m \ne3 = el J3 I 2  = 1,559 m d\n1 \n= 0,52 m h =  1,29 m \nLe B du cas de Ia semelle sur deux pieux est a remplacer par : \nB _ \n1,80 ( O 0,6 ( 1,559-0,52) + 0,6 x 0,52 J \n-    1 559 •\n52 \n+ \n0\n•\n3 \n+ 2 -   1,293 m \n, X 1,559 -\nbo = Min[B; h] I 6 = 0,215 m d = h-0,05 m = 1,24 m \nn = (B-b\n0\n) \n(h-b\n0\n) \n= 1,159 m\n2 \nu = 2 (B + h -2 b\n0\n) \n= 4,306 m \n'tT = Tu I (2 n bo) = 0,9 I (2 X 1,159 X 0,215) = 1,806 MPa \n'tv= 2 PI (3 B d)= 10 I (3 x 1,293 x 1,24) = 2,08 MPa",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 185,
+    "line_start": 6113,
+    "line_end": 6156,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

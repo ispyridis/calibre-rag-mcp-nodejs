@@ -1,0 +1,17 @@
+{
+  "id": "chunk_69",
+  "text": "!1#11!111.!1# \nililililil.ilil \n379 \n\n2570 FOR J•O TO 3 \n2580 FOR 1• 0 TO NX \n2590 IF ABS(FL(J,I))>U(J) THEN U(J)•ABS(FL(J,I)) \n2600 \nNEXT! \n2610 NEXT J \n2620 PRINT' Fleche maxi Rotation maxi Moment maxi Eft. Tl:anch. maxi' \n2630 PRINT USING' ***·*** mm *****·*** rd/ 1000 *****·**** kNm *****·**** \nleN'; U(O)' 1 000; U( 1 )' 1 000; U(2)' 1 000; U(3)' 1000 \n2640 FOR J•O TO 3 \n2650 XA•(2' J+ l)/8'LA \n2660 FOR 1• 1 TO INT(L) \n2670 Yl•LB/ 8+1'31/40'LB/ L \n2680 LINE (XA-3,Y1)-(XA+3,Y1) \n2690 NEXT! \n2700 LINE (XA,.9'LB)-(XA.LB/ 8) \n2710 FOR 1• 0 TO NX \n2720 X1•XA+LA/10'FL(J.J)/U(J) \n2730 \nY1• 1'31/40'LB/ NX+LB/ 8 \n2740 UNE -(Xl,Yl) \n2750 NEXT! \n2760 LINE -(XA,.9'l.B) \n2770 NEXT J \n2780 IF IPE> 1 THEN LCOPY \n2790 INPUT Ul$ \n2800RETURN \n2810REMI------------------------------------------\n2820 REM: Conversion Lecture Format Libre \n2830 FOR 1· 0 TO 12 \n2840 U(I)•O \n2850 NEXT! \n2860 n -o \n2870 IF CL$--OR CL$--THEN 2970 \n2880 J-1 \n2890 IF INSTR(J.CL$,' ')•J THEN J•J+ 1 :GOTO 2890",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 69,
+    "line_start": 2161,
+    "line_end": 2200,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

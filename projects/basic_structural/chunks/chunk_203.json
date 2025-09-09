@@ -1,0 +1,17 @@
+{
+  "id": "chunk_203",
+  "text": "760 NPI(KN)•U(0):PACKN)=U(I ):PB(KN)•U(2):DI(KN. I )• U(3):DI(KN,2)•U(4) \n770 E1(KN)• U(5):A(KN)- U(6):B(KN)• U(7):H(KN)•U(8):DIC•U(9) \n780 GOSUB 8940 ·Lecture des Charges \n790 GOSUB 28 10 ' Semelle sur 2 Pieux \n800GOT0620 \n810 GOSUB 54 10 • Cage d'Armature en U \n820 GOTO 1260 \n830 KN•KN+ I :NcH- 1 \n840 IF KN•I THEN GOSUB 7370 ·Titre de Semelle sur 3 Pieux \n850 IF lECR- 1 THEN 900 \n860 READ NOM$(KN) \n870 IF NOM$(KN)•\"F\" THEN 1020 \n880 IF NOM$(KN)•\"FIN\" THEN 1290 \n890 READ U(0),U(l),U(2),U(3),U(4),U(5),U(6),U(7),U(8):GOTO 970 \n900 PRINT:INPUT\"Nom de Ia Semelle•\";NOM$(KN) \n910 IF NOM$(KN)•\"F\" THEN 1020 \n441 \n\n920 IF NOM$(KN)•'FIN\" THEN 1290 \n930 PRINrEcrire: \nNombre • Dimensions du Poteau (m). Diametres des Pieux (m)' \n940 PRINIEcartements des Pieux,  Hauteur de Ia Semelle H • Position du Poteau ':PRINr (0 pour chaque \nValeur lnconnue)' \n950 INPUT\"Nbre. a. b. Dl • D2. El • E2. H. d1';CL$ \n960 GOSUB 1300 ·Format l.J.bre \n970 NPI(KN)•U(O):PA(KN)•U(I):PB(KN)=U(2):D1(KN.1)•U(3):D1(KN.2)•U(4)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 203,
+    "line_start": 6715,
+    "line_end": 6740,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

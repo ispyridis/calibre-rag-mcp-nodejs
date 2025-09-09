@@ -1,0 +1,17 @@
+{
+  "id": "chunk_365",
+  "text": "e sont celles des Regles BPE \nL avec les amenagements et simplifications suivantes : \n532 \n_ !'effort de precontrainte est pris avec sa valeur probable P m \n_ on pourra ne prendre en compte que les combinaisons rares et « pseudo-pennanentes >> ; \nces dernieres valent g + q' ou g represente I' actioJJ. des charges pennanentes et q' vaut : \nq' = 0 si q ~ 5 kNim\n2 \nq' = q -5 kNim\n2 \ndans le cas contraire. \n7.3.3. Calcul des sollicitations \npJanchers-dalles : cal cui en portique (voir la methode suivant Ia Resistance des Materiaux \ndu chapitre \n8 ci-apres) comme les planchers-dalles en beton anne avec une portee de calcul \nmesuree entre \naxes pour les ban des de dalles de largeur L~, et hauteur de dessus de plancher \na dessus de plancher pour les poteaux. Le calcul est a ettectuer independamment dans les \ndeux directions. \nPlanchers sur voiles, murs ou poutres : calcul en portique dans une seule direction. \nOn peut negliger les effets de portique et calculer Ia dalle comme une poutre continue sur",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 365,
+    "line_start": 12819,
+    "line_end": 12839,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

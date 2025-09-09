@@ -1,0 +1,17 @@
+{
+  "id": "chunk_438",
+  "text": "de fabrication, gains sur les delais d'execution des planchers, \n-  moindre etaiement (pas d ' etaiement sauf pour les grandes portees), \n-  suppression \nde tous coffrages. \nlnconvenients \n-couts de transport eleves si l'usine est loin du chantier, \n-\nnecessite de disposer de moyens de levage importants pour les elements de grande portee \n(160 kN pour une portee de 15m en 2,40 m de largeur), \n-  limitation \ndes porte-a-faux, \n-  percements \nou trernies lirnitees en position et taille. \n9.3. Calculs \nLe calcul est effectue suivant les prescriptions des Regles BAEL 91 et BPEL 91, completees \npar celles du CPT-Planchers-Titre III-Dalles alveolees [61]. \nLa portee est calculee entre nus d'appuis. La longueur des elements est obtenue a partir de \nIa portee entre nu, majoree des deux longueurs d'appui L\n8\n• \nLa longueur d'appui L\n8 \ndoit etre superieure aux deux valeurs A\n1 \net A\n2\n• \nValeur deA\n2 \nDaile appuyee \nValeur \nen em en fonetion de Ia \nsur poutre beton ou acler \ndeA\n1 \nportae Len m \nou voile en beton \nL$10 \nA\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 438,
+    "line_start": 15392,
+    "line_end": 15431,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

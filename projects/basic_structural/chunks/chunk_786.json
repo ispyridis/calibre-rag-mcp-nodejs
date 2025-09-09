@@ -1,0 +1,17 @@
+{
+  "id": "chunk_786",
+  "text": "0,5 y ei y = Aa/y 'Yc I (Ya belf0,85 fcv si l'axe \nneutre est dans Ia dalle, c'est-a-dire si y < h\n0 \n(voir !'article 9.3 ci-dessus) \nlei : \ny = 0,07951 < 0,08 m OK L'axe neutre est bien dans Ia table. \nd'ou z = 0,29024 met MRd2 = 719,3 kNm \n734 \nCalcul des moments (kNm) et des Oeches (mm) \nValeur \nde Ia charge X \nL/3 \ncas de charge \n(kNim et kN) \n= 4,00 m \n1 \ng1-0,893 \nMg\n1\n-\n14,29 \nfg1 =-2,07 \nMp= \n161,0 \n2 \np =-40,24 \nfp = 21,20 \n3 g2 = 4,31 \nMg\n2 \n= 6,90 \nfg2 = 0 \nR = 59,21 \nMR = 236,8 \n4 \nfA= -12,89 \n5 \nq \n= 22 \nMq-352,0 \nfq = -21,07 \n6 \nq \n= 22 \nMq 352,0 \nfq = -27,33 \nretrait \nM,-95,2 \n7 \nt, = -8,06 \nCombinaisons des cas de charges \nMoments \nCombinaison \nEtape \na X -L I 3 = 4,00 m \nax•L/2=6,00m \n19,29 \n(a) \nApres pose poutre \n21,70 \n198,0 \n(b) \nApres pose etaiement \n-195,6 \n207,3 \n(c) \nApres coulage de Ia dalle \n-193,3 \n112,4 \n(d) \nApres desetaiement \n126,5 \nAvec charges d'exploita-\n640,4 \n(e) \ntion \na court terme \n720,4 \n207,6 \n(f) \nApres retrait a long terme \n221,7 \nAvec charges d'exploita-\n735,6 \n(g) \ntion a long terme 815,7 \nPoutre \nseule : \n207,3 \nMaximum",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 786,
+    "line_start": 28056,
+    "line_end": 28145,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

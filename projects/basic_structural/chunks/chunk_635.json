@@ -1,0 +1,17 @@
+{
+  "id": "chunk_635",
+  "text": "+ poids propre) \ncharge non \nponderee = 1,6 x 10 + 1,6 x 0,35 + poids propre = 16,56 kNim\n2 \n+ pp \nEn negligeant, en premiere approximation, le poids propre de la poutrelle, on trouve \np = 24,75 kNim avec les coefficients de ponderation et p' = 16,56 kNim sans majoration. \nD'ou le moment maximum pondere M = p L\n2 \n18 = 24,75 x 2,8\n2\n18 = 24,25 kNm. \nPour \nun acier de limite elastique cre = 235 MPa, le module d'inertie necessaire vaut: \nIlv;;:: M I (Je = 24,25 X 10-\n3 \nI 235 = 103,2 X 10-\n6\nm\n3 \n= 103,2 cm3, valeur que !'on peut \nsatisfaire avec un \nIPE 160: lfv = 108,6 cm\n3 \nI= 869 cm\n4 \net sectionS= 20,1 cm\n2\n• \nLe poids propre de Ia poutrelle est ega! a : \n20,1 X 0,785 X 9,81 I 1 000 = 0,155 kNim \net une fois pondere: 413 x 0,155 = 0,206 kNim \nLe moment total corrige du poids propre vaut : \nM  = 24,25 \n+ 0,206 x 2,8\n2 \n1 8 = 24,45 kNm, ce qui entraine une contrainte de traction et \ncompression \negale a : \ncr = M I (lfv) = (24,45 x 10-\n3\n) \nI (108,6 x 10-\n6\n) \n= 225,2 MPa < cre = 235 OK",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 635,
+    "line_start": 22568,
+    "line_end": 22613,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

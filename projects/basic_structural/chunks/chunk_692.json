@@ -1,0 +1,17 @@
+{
+  "id": "chunk_692",
+  "text": "BETON COULE SUR PLACE \nOn appelle planchet mixte une dalle en beton reposant sur des poutres en acier dont elle est \nsolidaire (Fig.37). \nCe type de structure \nn'est traite dans aucun reglement fran~ais de calcul, mais dans I'Euro-\ncode 4 (EC4) [8]. \nhot I t ; ~ \nh ~~,=f---------JL-,--------~I--~ \nFig. 37-Coupe sur p/ancher mixte acier-Mton \nL'idee est venue d'associer deux materiaux complementaires: \n-  le \nbeton qui resiste bien a Ia compression et mal a Ia traction, \n-l'acier qui resiste bien a Ia traction et mal a Ia compression (flambement et deversement). \nEn outre, !'ensemble est  facile \na poser, surtout lorsque Ia poutre peut supporter seule le \npoids propre \nde Ia dalle sans etai et que l'on peut coffrer les dalles sur des predalles ou des \nbacs nervures en acier, done sans coffrage \na realiser sur place. \n695 \n\nPour que )'ensemble travaille de fayon monolithique, il  faut s'assurer que les efforts sont \nbien transmis entre \nIa poutre et le beton de Ia dalle. C'est le rOle des connecteurs.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 692,
+    "line_start": 24470,
+    "line_end": 24493,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

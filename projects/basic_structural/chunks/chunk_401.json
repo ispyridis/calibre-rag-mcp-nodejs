@@ -1,0 +1,17 @@
+{
+  "id": "chunk_401",
+  "text": "91 [59]. \nElle consiste \na considerer un fonctiormement en portique, dans les deux directions indepen-\ndamment \nl'une de l'autre et pour chaque file de pot~ux. \nLes dalles de chaque niveau, comprises entre deux plans  paralleles verticaux a la direc-\ntion \netudiee et situes a rni-distance des axes de poteaux representent les traverses du por-\ntique. \nLes poteaux de la file \netudiee representent les membrures verticales du portique. \n8.2.1. Conditions \nCertaines conditions de regularite de Ia structure sont exigees pour pouvoir faire cette trans-\nposition (Fig.65) : \n549 \n\nFig. 65 -Domaine d'application \n-  la maille est reguliere, \n-  des elements porteurs filants peuvent exister en rive seulement, \n-  des porte-a-faux sont \nautorises, \n-  la dalle est d'epaisseur constante, \n-  tous les poteaux \ninterieurs sont identiques, \n-. les poteaux de rive ont une section au moins egale a la moitie de celle des poteaux inte -\nneurs,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 401,
+    "line_start": 14036,
+    "line_end": 14061,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

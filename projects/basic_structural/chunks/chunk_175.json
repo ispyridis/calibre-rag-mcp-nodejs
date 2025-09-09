@@ -1,0 +1,17 @@
+{
+  "id": "chunk_175",
+  "text": "29): \na \nb \nFig.29-Semelles sur 4 pieux-Types de ferraillage. \n• Cerces et quadrillage (Fig.29a) \nLa majoritede l'effortestrepris par les cerces (proportion yde 75 %a 85 %). Le quadrillage \nreprenant I' effort restant, est dispose pour limiter Ia fissuration de la partie inferieure de la \nsemelle. \nL'effort de traction dans la cerce au pied de chaque bielle \ni vaut (Fig.28) : \nTci = Max[sin(cpa;) ; sin(cpb;)] T; I sin( cpa;+ cpb;). \nD'ou !'effort de traction a prendre en compte, qui en est le maximum avec Ia fraction y: \nTc = yMax[T\n1\n; \nT2; T3; T\n4\n]. \nLes armatures de quadrillage reprendront le restant majore de \n20 % pour tenir compte de \nleur moindre efficacite, soit : \nT q = 2,4 (I -y) T C' \nCe type de ferraillage est conseille de preference au suivant. \nPour une semelle carree, \non obtient Tci = 0,707 T;. \n• \nCerces et medianes (Fig.29b) \nUne partie notable des efforts des bielles (fraction ycomprise entre 50% et 65 %) peut etre",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 175,
+    "line_start": 5867,
+    "line_end": 5894,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

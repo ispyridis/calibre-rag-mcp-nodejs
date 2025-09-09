@@ -1,0 +1,17 @@
+{
+  "id": "chunk_824",
+  "text": "a des activites industrielles. \nSi Ia \nfrequence de Ia source est voisine de Ia frequence propre de Ia structure, il y  a un \nphenomene de resonance qui peut provoquer de grands deplacements et l'effondrement de \nIa structure. Par exemple, le pont suspendu de Tacoma au Canada sous !'action du vent, ou \nl'effondrement d'un pont sous le passage au pas cadence d'une troupe. \nII faut proceder \na deux verifications : \n-\nen ELS, les vibrations peuvent provoquer des accelerations provoquant de Ia gene pour \nles occupants ou les voisins, \n-  en \nELU, Ia deformation et done les contraintes peuvent entrainer une rupture des mate-\nriaux. \n75 1 \n\n·-\n12.1. Verification en ELS \nI.:a flec~e y ?'~ systeme masse-r~ort de raideur k (rapport force/deformation), de coeffi \nctent d  affatbhssement \n13 et de frequence propref\n0\n, \nsous l'action d'une charge sinusoi'dale \nconcentree Q sin(21tft-q>) de frequencefet d'angle de phase q> est donnee par (14]: \nQ sin (21tft-<p) \nY = k J [1 + (fifo) \n2\n) \n2 \n+ [213fl f\n0\n] \n2 \n(\n1\n)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 824,
+    "line_start": 29627,
+    "line_end": 29663,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

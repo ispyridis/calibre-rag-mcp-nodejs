@@ -1,0 +1,17 @@
+{
+  "id": "chunk_65",
+  "text": "1500 I)(ll,J2)•MT1 \n1510 RETURN \n1520 REM: Effort Trcmchcmt \n1530 \nI)(ll,Jl)• (U2-U3)/Ul\"BE\"LAA3 \n1540 D<ll.J1 + l)•(U2+U3)/U1\"BE\"LAA3 \n1550 I)(!l,J1 +2)•-(U2+ U3)\"U1\"BE\"LAA3 \n1560 I)(!l,J1 +3)•(U2-U3)\"Ul\"BE\"LAA3 \n1570 I)(!l.J2)•VT1 \n1580RETURN \n1590 \nREM----------------------\n-----------\n1600 REM Co!culdes Coefficients inconnus A, B, A', B', A1,Bl,A'J,B'l,A2,B2,A'2,B'2 \n1610 REM par les Conditions de Compatibilite-Equations 5 a MM \n1620 REM Colcul des Coefficients de La Matrice I)(--) pour les Points B. c .... \n1630 BE•!# \n1640 J2•MM+ 1 \n1650 J5•INC \n1660 FOR J6•1 TO 4 'pour f. Omega, M, V \n1670 \nFOR J7• 1 TO 2 'Gauche et Droite \n1680 Ll•HC(J5):Kl-KC(J5+J7-l):BE•lil \n1690 IF J7=2 THEN BE•-lii:Ll-0 \n1700 LA=(Kl\"B/4ii/D)A.25il \n1710 Ul•EXP(LA\"Ll):U2•COS(LA\"Ll):U3•SlN(LA\"Ll) \n1720 \nIl•J5\"4+J6 \n1730 Jl- (J7-1)\"4+(J5-1)\"4 +1 \n1 7 40 IF J6• 1 THEN GOSUB 1310 ' Fleche \n1750 IF J6•2 THEN GOSUB 1380 ' Rotation \n1760 IF \nJ6•3 THEN GOSUB 1450' Moment \n1770 IF J6•4 THEN GOSUB 1520 ' Effort Trcmchcmt \n1780 NEXT J7:NEXT J6",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 65,
+    "line_start": 2023,
+    "line_end": 2057,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

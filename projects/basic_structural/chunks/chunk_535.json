@@ -1,0 +1,17 @@
+{
+  "id": "chunk_535",
+  "text": "de gravite \ndes aciers 3 05 est a (2 X 25 + 60) /3 = 36,7 mrn du bas de Ia poutrelle. \nFig. 6 -Plancher fini \n620 \n70 \n., v \nK \" \n305 \n140 \n40 \nr--K \n120 \nll \n\" \nFig. 7-Poutrelle precontrainte avec 3 05 \n40 \n200 \nI \n~ entre axes 0,62 m \nFig.B-Poutrelle et corps creux (entrevous) \nLes caracteristiques geometriques et mecaniques figurent dans Jes tableaux suivants. \nBeton \na Ia fabrication \na Ia pose \n28 jours \napres pose \nCaracteristiques mecaniques \nlargeur table \nlargeur \narne \nNotation \nUnite \nfcjo \nMPa \nftjo \nMPa \nfcj1 \nMPa \nftj1 \nMPa \nfc28 \nMPa \nft2a \nMPa \nPoutre \nlie \nseule \n30 \n2,4 \n40 \n3,0 \n1\n0,12 \n0,07 \nPoutrelle \n+ dalleCSP \n25 \n2,1 \n1\n0,65 \n0,07 \n621 \n\nCaracterlstlques mecanlques \nHauteur table \nho m \n0,04 \n0,04 \nHauteur totale \nh \nm \n0,14 \n0,24 \nA ire \ns \nm2 \n0,01180 \n0,04000 \nInertia \nI \nm4 \n0,0000204 \n0,0001812 \nCentre de gravite \nv m \n0,0785 \n0,0620 \ndo \nv' \nm \n0,0615 \n0,1780 \nModule d'inertie \n1/v \nm3 \n0,000260 \n0,002922 \ndo \n1/V' \nm3 \n0,000332 \n0,001018 \nDistance a Ia fibre inferieure \nd' \nm \n0,0367 \n0,0367 \nExcentricite \ne \nm \n-0,0248 \n-0,1413 \nEntre axes \nE \nm \n0,6200 \n0,6200",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 535,
+    "line_start": 18494,
+    "line_end": 18610,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

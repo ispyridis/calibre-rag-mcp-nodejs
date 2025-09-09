@@ -1,0 +1,17 @@
+{
+  "id": "chunk_387",
+  "text": "necessaire, du fait \nque l'on ne decoffre pas avant cette mise en tension. \nLes \nfleches extremes sont 10,5 mm vers le bas et de 5,2 nun vers Ie haut. \nL'amplitude de variation maximum de fleche est de 15,7 rnm, soit pres \nde un pour mille (1/955) de Ia porfee de 15m et de 10,8 mm pour 13m, \n1/1 203 de Ia portee de 13 m. Resultats tout a fait remarquables pour une \ndalle de cette epaisseur \nen portee de 15 m. \n543 \n\nTravee 1 \nCalcul des aciers \n(absc. \nAppui 2 \nMi-travee 2 \nAppui 3 \n0,4 L) \nAclerELU \nmoment I acier tendu \nM\n1 \n=  M + P'(hl2-d') (*) \n-=M+131,6 \nkNm 237,7 \n2S3,0 \n226,S \n225,1 \nll1 =  M1l(d\n2 \n<Jbu) < 0,39 \n0,166 0 ,19S \n0,159 \n0,157 \nz \n.. 0,5 d (1 +  J 1 -2).1.) \nm 0,263 0,25S \n0,265 \n0,265 \nAs= (M1 I z-P) I crsu \ncm\n2 \n-2,52 \n1,9S -3,59 \n-2,S7 \nAcier ELS \nmoment I acier tendu \nM\n1 \n=  M + P(hl2-d') \n= M + 123,1 \nkNm \n16S,O 1S2,S 167,2 \n1S5,6 \n~ =  M\n1 \nI (d\n2\n) < 3 MPa MPa 2,00 2,17 1,99 \n2,21 \nz,d(0,856+cr\n5\n13 800-~138) m 0,249 0,24S 0,249 \n0,248 \nAs= (M1 I z -P) I crs \ncm\n2 \n-12,22 \n-9,29 -12,3S \n-S,73 \nAcier passif retenu cm\n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 387,
+    "line_start": 13499,
+    "line_end": 13570,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

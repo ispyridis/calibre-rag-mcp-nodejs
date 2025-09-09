@@ -1,0 +1,17 @@
+{
+  "id": "chunk_838",
+  "text": ") \n= 49,1 MPa sous Ia seule action \nde Ia charge dynamique de 1 kN. \nEn realite, beaucoup de materiaux constituant !'objet qui tombe sont deformables: mar-\nchandises, sauts de personne (souplesse des articulations), vehicules (pneus, ressorts), I' ef-\nfort a prendre en compte est done moins eleve. \n13. POINTS PARTICULIERS \nSchema CAS Ref. \n1 -  Liaison table-nervure [6] \nDebord de table : b\n1 \n-(b -b\n0\n) \nI 2 \np.71 \nb \nVb\n1 \nI' K \n11 !ho \nCisaillement: 't\n1 \n= hobz \n'.a. us \nA, \nho'Ys \nAcier:  -= \n('t,-0,3k/,j) -,-\n•• \ns \n8 \n-\navec k\n1 \n~ 1  sauf si fissuration prejudi-\nbo \n~ \nciable, tres prejudiciable ou reprise de \ncoulage \nll~l:li~l~ \nI, \n2 -  Liaison talon-a me \n[6] \nI \nI \nf4 \nVAs1 \np.71 \nA s1 \nCisaillement : 't\n1 \n= \n0 9\ndh A \n. , 1 s \n}1 ll---~ .. ~ \nA, h1'Ys \n~ \nAt/s \nAcier :  -= 't\n1\n-  , -\nb1 \nAs \ns 8 \n* \n-A \n758 \nSchema \nPu \nd1 \n--~----,­\nZt+L• \nz \nCAS \n3 -Relevage de charges ponctuelles \n-  Solution 1 : barres relevees \nh1Pu'Ys \nA---\ns   -ht6J2 \nEn plus des cadres et etriers correspon-\ndant a une charge placee en partie \nhaute",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 838,
+    "line_start": 30139,
+    "line_end": 30222,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

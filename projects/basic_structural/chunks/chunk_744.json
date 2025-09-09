@@ -1,0 +1,17 @@
+{
+  "id": "chunk_744",
+  "text": "Si nous choisissons des goujons de 22 mrn de diametre (718\") et de 89 mm de hauteur, de \nIa classe Fe E 510 (resistance a Ia rupture de 510 MPa et limite elastique de 355 MPa, mais \nl'EC4, art. 6.3.2.1, limite Ia valeur a prendre en compte a 500 MPa), Ia resistance unitaire \nPRd vaut: \navec a= 1,0 car hauteur totale = 89 mrn;;:: 4 d = 89 mrn (connecteurs ductiles) \nPRd = Min [0,8 fu (1t J2 I 4) I 'Yv ; 0,29 <X J2 JfckEcm I 'Yv] \nPRd =Min [0,8 ~ 500 X 3,14 10-\n4 \nI 1,25; 0,29 X 1,0 X Jr-25_x_3_0_5_00_ I 1,25] X 0,022\n2 \n=Min [0,1216; 0,0981] = 0,0981 MN \n7 15 \n\n9.8.7. Espacements des connecteurs \nConditions \ndia~etr~ d. 22,2 mm et hauteur ~ 89 mm = 4 d OK \na a1re a1le mf. I aire aile sup. ~ 1 pour un profil symetrique < 2,5 \nMoments \n~r -L I 2 8,861 2 -4,43 m \nMpi,Ad = moment resistant de Ia section de plancher mixte = 690 65 kN \npour une connexion complete ' m \nMsd = moment flechissant maximum = 643,31 kNm \nk = _!:! = Fsd = Msd-Mpl,a _ 643,31 -444,36 \nN, FAd M I Ad-M I -690 65-444 36 = 0,808 \nP, p ,a ' ,",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 744,
+    "line_start": 26183,
+    "line_end": 26207,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_141",
+  "text": "Fig. 11 -Semelle sur un pieu \n~onnees.: Poteau 0,20 x 0,60 m transmettant une charge ELUde 1,6 MN, \npteu de dtametre D = 0 60 m \nbeton de resistance fc\n2\ns, = 25 MPa et acier de 500 MPa de limite elastique. \nResultats: \nCotes de Ia semelle : A = B = D + 0,3 = 0,90 m \nCote du pieu carre equivalent : c = Jrcn\n2 \n14 = 0,53 m \nd~ IC-bll4 \"'0,017 metd~ (C-a)l4 = 0,0825 m; \nnous prendrons d = 0,9 D = 0,54 m, soit h = 0,59 m \nIa section d'acier avec 8 d crs = 8 x 0,54 x 500 1 1,151 10\n4 \n= 0,1878 vaut: \nAsx ~ P (C-a) I (8 d crs)\"' 1,6 (0,53-0,2) I 0,1878 = 2 81 cm\n2 \nen partie inferieure car C > a ' \n412 \netA ~PIC-bl I (8 d crs) = 1,610,53-0,61/ 0,1878 \"'0,60 cm\n2 \nen p~rtie superieure car C < b. . \n2 \nLe mimimum de 4 cm\n2 \npar m conduit a une se~tion m~.mum d'~cte.r ~e 3,6 ct? que nous \ndisposerons \ndans Ies deux directions, en parttes supeneure et infeneure, s01t 5 HA 10 \n(Fig.12). \nl \nFig. 12 -Cages de ferraillage en panier \nLes aciers de repartition horizontaux seront realises sous forme de cadres, \n2",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 141,
+    "line_start": 4637,
+    "line_end": 4670,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

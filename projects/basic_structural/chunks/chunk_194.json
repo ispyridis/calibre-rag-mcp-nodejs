@@ -1,0 +1,17 @@
+{
+  "id": "chunk_194",
+  "text": "MN en ELU, pas de moments \n0 \n, fin de description des charges ELU \n0 \n• \nfin de description des charges ELS \nS25 \n' nom de Ia semelle . es valeurs nulles \n1 0,5 0,5 0,6 I ' 1 semelle, poteau 0,5x0,05,4dMNtametre Otr,6 mva'lae: nulles (en ELU) \n'  3 MN et moment Mx =   , m, au e \n~ \n0\n•\n4 \n, fin de description des charges ELU \n0 \n, \nfin de description des charges ELS . \nF , fin de description des semelles sur 2 pteux \nFIN ' fin du calcul · les \n11 est conseille de rentrer les donnees en DATA en fin de programme pour pouvorr \nconserver et les modifier ulterieurement. \n437 \n\nSEMPIEUH \nUoulez-Uous Lire les Donnees: \nI = sur I · Ecran, \n2  = sous For~e de DATA en Fin de Progra~~e , \n= ? 1 \nLimite Elastique des Acier <MPa> fe=? SOD \nResistance Caraclerislique du Beton de Semel le<NPa> fc28=? 25 \nFissuration peu Prejud.=O, Prejud.=l, Tres Prej .=2 :  ? 0 \nTitre de I 'Elude=? Balimenl A \nHombre de Pieux sous Ia Semel le (I ,2, 3 ou 4 ) a? 2 \nNom de Ia Semel le=? S24",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 194,
+    "line_start": 6439,
+    "line_end": 6473,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_395",
+  "text": "mini aciers \nlongitu-\ndinaux \nEffort \ntranchant \nM1 -Mu + P' ~0,5 h -0,03 m) \nll -M\n1 \nI (b\n1 \nd obu) avec obu -0,85 fc; 11,5 et d -  h -0,03 m \nz = 0,5 d (1 + J 1 -2!l) etAs· (M1I z-P') I Osu avecosu .. f\n9 \n11,15 \n2-Verification locale des bandes d'appui des planchers-dalles \n. b • largeur du poteau dans le sens de Ia largeur de Ia banda etudiee \n. ~ • largeur de Ia bande generale (de demi-distance entre poteaux a demi-\ndistance entre poteaux) \n. da • bp + 3h \n. a  • da (g + 4 q) I db I (g + q) \n. d, • Min[da +db 110; a db] \n. P ... effort de precontrainte de Ia bande de largeur db \n. Mu .. moment de calcul de Ia bande de largeur db \n. M'u .. a Mu -moment de calcul de Ia bande d'appui de largeur d, \n. P'u -  effort normal centre de calcul = (P + 100 Ap) d, I db \nVerification en flexion composee de beton arme avec M'u et P'u \n1 -Toutes les zones tendues en ELS \net en ELU (sauf si ob;::-0,5 ttl en ELS \net si  acier d'ELU nul) \nAs;:: 0,003 Abt avec Abt-section de baton tendu en ELS de Ia section droite",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 395,
+    "line_start": 13798,
+    "line_end": 13827,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

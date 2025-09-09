@@ -1,0 +1,17 @@
+{
+  "id": "chunk_753",
+  "text": "Flg.46 -Poutre avec etals -Moments dus aux charges permanentes \net aux reactions d'etals en/eves \nLes etais soot en general ?toques, mais non forces sous l'action du poids propre de la poutre \nui agit done sur \nIa portee L. \n~ar contre, le moment dft au poids propre g2 de la dalle donne, pour un calcul avec Ia seule \nsection de la poutre : \nR == \n1\n1 \n82 \nL 130 pour Ia reaction d'etai, \nM,\n1 \n== \n82 \nL\n2\n1120 a mi-trav~e 1, \nM == _ 8\n2 \nL\n2 \n1 90 sur appUI, \nMa == \n82 \nL2 1 360 a mi-travee 2. ~ . \na \n1 \nt. res' \n1\n·stantc de !'ensemble poutre et dalle, on aura le moment du a Ia \nPuis, avec a  sec ton \nreaction \nd'etai, soit : \nM == R L I 3 = 11 82 L \n2 \n190 . . , \nE \ne dditionnant les deux courbes, on retrouve evidemment le moment 1sostat1que d  une \nn a , d , L \ncharge repartie \n82 sur une travee e portee . \n9.11. Coffrage de Ia dalle et prefabrication \nDifferentes solutions peuvent et~e proposees au probleme du coffrage ce la dalle pour eviter",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 753,
+    "line_start": 26367,
+    "line_end": 26411,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

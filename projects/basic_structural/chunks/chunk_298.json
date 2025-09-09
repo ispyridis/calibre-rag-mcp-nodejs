@@ -1,0 +1,17 @@
+{
+  "id": "chunk_298",
+  "text": "-Ia methode du portique equivalent, \n-Ia methode des bandes. \n4.5.1. Dalles portant dans une direction \n(one-way \nslabs)-Methode simplifiee \nLa methode forfaitaire evite de calculer tous les cas de chargements. \nLes portees de calcul correspondent aux portees entre nus d'appuis. \n489 \n\nDeux travees (Fig. 14) \nd \n. \n2 \nSur poutre e nve = -plt/24 \n• 2 \nSur poteau de nve = -plt/16 \nEermeture: \n,~ \nLt \n1,190 \nou 1,286 \n1,252 \nFig.14-Reg/esACI-Regles forfaitaires-Dalles de deux travees \nTrois travees et plus (Fig.l5) \nSur poutre de rive \n= -pl~/24 \nSur poteau de rive \n= -pl~/16 \nEerroeture: \n1,138 \nou 1,221 \n1,227 \n1,227 \n1,127 \nFig. 15-Regtes ACt-Regles forfaitaires-Dalles de trots travees et plus \nRemarque \nLes coefficients de fenneture, rapportes a  M\n0 \n= p L \n2 \n1 8, sont nettement superieurs a ceux \ndes Regles BAEL. \n4.5.2. Methode directe («Direct Design Method») \nLes panneaux sont decoupes en bandes centrales et en bandes de poteaux de largeurs egales \na 0,25 Min [L\n1 \n; \n~] de chaque cote de I' axe des poteaux.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 298,
+    "line_start": 9883,
+    "line_end": 9930,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_64",
+  "text": "1190 D(1,J2)•MT1 \n1200 \nD(2,l)• LAA3:D(2,2)• LAI\\3:D(2,3)• -LAI\\3:D(2.4)-LA113 \n1210 D(2,J2)•VT1 \n1220 \nMT1•0:VT1• 0 \n1230 REM Idem en Pied -Equations 3 et 4 \n1240 K1•KC(NC):LA=(K1'B/411/D)A.2511 \n1250 \nJ1•MM-3:Ll=HC(NC):U1•EXP(LA'L1):U2•COS(LA'L1):U3• SIN(LA 'L1) \n126011•3:GOSUB 1450 'M-0 \n1270 11• 4:GOSUB 1520 ' V -0 \n1280 RETURN \n1290REM---------------------------------------\n1300 REM Calcul des Coef1icients D(- ) \n1310 REM: Fleche \n1320 D(Il,J1)•U2/ U1'BE \n1330 \nD(Il,J1 + 1)•U3/U1'BE \n1340 D(Il,J1 +2)• U2'U1'BE \n1350 D(Il,Jl+3)•U3'Ul'BE \n1360 D(Il,J2)-0 \n1370 RETURN \n1380 REM : Rotation \n1390 D(Il,J l)•-(U2+ U3)/U l'BE'LA \n377 \n\n1400 I)(Il,J1 + 1)• (U2-U3)/U1\"BE\"LA \n1410 \nI)(Il,J1 +2)•(U2-U3)\"U1\"BE\"LA \n1420 \nI)(Il,J1 +3)• (U2+U3)\"U 1\"BE\"LA \n1430 \nI)(Il,J2)=0 \n1440RETURN \n1450 \nREM :Moment \n1460 I)(ll,J1)•U3/U1\"BE\"LA\"LA \n1470 \nI)(ll,J1+ l)•-U2/ Ul\"BE\"LA\"LA \n1480 \nI)(ll,Jl +2)•-U3.Ul\"BE\"LA\"LA \n1490 \nI)(ll,Jl+3)•U2\"Ul\"BE\"LA\"LA \n1500 I)(ll,J2)•MT1 \n1510 RETURN \n1520 REM: Effort Trcmchcmt \n1530 \nI)(ll,Jl)• (U2-U3)/Ul\"BE\"LAA3",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 64,
+    "line_start": 1979,
+    "line_end": 2027,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

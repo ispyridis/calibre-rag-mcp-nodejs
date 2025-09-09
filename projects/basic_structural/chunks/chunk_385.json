@@ -1,0 +1,17 @@
+{
+  "id": "chunk_385",
+  "text": "Cas (absc. \nAppui 2 \n0,4 L) \n2 \nCharge \np AmrmtMIIIIIIYIIIIIRmm! \n1 \n-106,3 \n173,3 \n-78,4 \n45,6 \n0,0 \n34,2 \nCharge \ng R1111W111111W11111WIIII~ 2 \n109,2 \n-178,2 \n80,6 \n-47,1 \n0,0 \n-35,2 \nChargeq M \nzPIDD1! 2l \n3 \n43,3 \n-18,5 \n-20,5 \n-7,6 \n0,0 \n6,2 \nCharge \nq \n6 ~ \n~ \n4 \n-12,7 \n-31,6 \n43,2 \n3,2 \n0,0 \n-9,5 \nCharge q RlllllP!Iilll~ \nptmA \n5 \n28,3 \n-56,1 \n30,9 \n-3,8 \n0,0 \n-  5,8 \nChargeq \nd \n0 \nR'\"ll9s \nA \n6 2,4 \n6,1 \n-8,3 \n-0,6 \n0,0 \n2,5 \nChargeq ptq \nzs !1IIIli! \n7 \n39,3 \n-28,3 \n-7,1 \n-6,6 \n0,0 \n2,1 \nCharge q \n0 \nJSIIIII!!~IIIIII~ \nQ \n8 \n-8,7 \n-21,7 \n29,7 \n2,2 \n0,0 \n-5,4 \n542 \nAppuia \n156,8 \n0,0 \n-161,2 \n0,0 \n-22,6 \n0,0 \n-22,6 \n0,0 \n-22,6 \n0,0 \n-22,6 \n0,0 \n14,2 \n0,0 \n-59,4 \n0,0 \n.-\nTravee 1 \nMoments en kNm \nCas \n(absc. \n. \nAppui 2 \nMi-travee \nAppui 3 \nFleches en mm \n0,4 L) \n2 \nMoment maximum ELS cas \n1+2+3 1+2+6 1+2+4 \n1+2+7 \nmoment \nkNm \n46,2 \n1,2 45,4 \n9,8 \nfleche \nmm -9,1 0,0 -10,5 \n0,0 \nMoment minimum ELS \ncas 1+2+4 1+2+5 \n1+2+3 \n1+2+8 \nmoment \nkNm \n-9,8 -61,0 -18,3 \n-63,8 \nfleche \nmm \n1,7 \n0,0 \n5,2 0,0 \nMoment maxi ELU \ncas 1+2+3 1+2+6 1+2+4 \n1+2+7 \ncoefficient \n1 \n;1,35;1,5     1 ;1,35;1,5 1 ;1,35;1,5 \n1 ;1,\n35;1 ,5",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 385,
+    "line_start": 13318,
+    "line_end": 13460,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

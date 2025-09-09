@@ -1,0 +1,17 @@
+{
+  "id": "chunk_802",
+  "text": "1 \n0,80 0,50 0,25 \nContreplaque \n2 1,00 0,60 0,30 \n3 2,50 1,80 0,90 \nPanneaux de particules selon prEN 312-6(**) 1 1,50 1,00 0,50 \net -7, OSB selon CEN{fC 112.107, grades 3 2 2,25 1,50 0,75 \net 4 \n3 \n-\n--\nPanneaux de particules selon prEN312-4(**) 1 2,25 1,50 0,75 \net -5, OSB selon CEN{fC 112.107, grades \n2 \n3,00 2,00 1,00 \n2(**) \nPanneaux de fibres selon prEN 622-2 3 \n---\n(emploi exterieur) \nPanneaux \nde fibres selon prEN 622-2 \n(emploi interieur et exterieur), \npanneaux 1 \n3,00 2,00 1,00 \nmedium de prEN 622-3 (emploi exterieur \n2 \n--\n-\nhumide ou protege), panneaux de fibres \n3 \n-\n--\nfabriques a sec selon prEN 622-5 (emploi \nexterieur humide ou protege) \nCourt \nterme \n0,00 \n0,00 \n0,30 \n0,00 \n0,00 \n0,40 \n0,00 \n0,30 \n-\n0,00 \n0,40 \n-\n0,35 \n-\n-\n. \n.. \n( ) Pour les bo1s mass1fs qUI sont poses ll une hum1d1te proche de Ia saturation, et sont dest1nes ll secher sur place \nIa valeur de kdef doit normalement litre augmentee de 1 ,0. ' \n( \n.. ) Ne peuvent litre utilises en classe de service 2. \n10.4.3. Verification de l'effort tranchant en ELU",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 802,
+    "line_start": 28852,
+    "line_end": 28909,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

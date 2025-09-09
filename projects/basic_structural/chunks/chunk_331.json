@@ -1,0 +1,17 @@
+{
+  "id": "chunk_331",
+  "text": "/ \n8, \nformule bien connue. \n512 \nB\"iste-t-il d'autres modes de rupture ? . \npar exemple avec deux !ignes de rupture paralleles (~t~-~7). . \npour une meme denivelee maximum o\n1 \n(~ < o\n1 \n), le lmea~e de hgnes de rupture est double. \n---------\nFlg.37 \n(7) \n(8) \n(9) \nd'ou un 'systeme de trois equations a trois inconnues At,~ et mR. . , \nOn \nmontre que la solution de ce systeme est donnee par 1..\n1 \n= ~ = L /2. On est alors ramene \nau cas \nprecedent \n6.4.2. Exemple 2. Daile carrie portant \ndans deux directions (Fig.38) \nLe long des diagonales, la rotation vaut : \n2o 2oJi \n(1):::--=--\naJiii a \nLe travail resistant (ou travail interne) vaut: \nTR == MRro = (2aJimR) (2oJil a \npour une longueur de lignes de rupture egale \na2afi \net un moment resistant mR par unite de lon-\ngueur. \nLe travail agissant vaut : \nT \nA= 4 panneaux (p a\n2\nf4 ) (0 f 3 ) = p a\n2 \n0 /3 \nd'ou mR = p a\n2 \n/24, formule bien connue. \n• \nFig.38-Daile carree \n513 \n\nRemarque. Les armatures ne sont generalement pas \ndisposees perpendiculairement a Ia Jigne de rupture",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 331,
+    "line_start": 11569,
+    "line_end": 11619,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

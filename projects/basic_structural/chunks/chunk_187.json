@@ -1,0 +1,17 @@
+{
+  "id": "chunk_187",
+  "text": "434 \n9.8. Programme « SEMPIEU » \n9.8.1. Domaine d'application \ne Semelle sur deux pieux : les deux pieux peuvent etre de diametres differents. Le poteau \nrectangulaire peut \netre centre, ou bien au centre de gravite des aires des pieux, ou bien a une \nposition quelconque imposee entre les deux pieux. \n• Semelles sur trois pieux : Ia semelle doit avoir un plan de symetrie comprenant un pieu. \nLes diametres des pieux peuvent etre different en respectant Ia symetrie. Le poteau rectan-\ngulaire peut etre centre, ou bien au centre de gravite des aires des pieux, ou bien a une \nposition quelconque \nimposee sur I' axe de symetrie. \n• Semelle sur quatre pieux: Ia semelle est rectangulaire. Les pieux soot au sommets d'un \nrectangle dont le centre est le centre du poteau rectangulaire. \ne Les charges peuvent etre donnees en ELU et ELS. On peut entrer plusieurs cas de charges \npar semelle. \n•  Pour les notations, voir les figures 11 ( 1 pieu), 20 (2 pieux), 22 (3 pieux), 28 ( 4 pieux). \n9.8.2. Donnees",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 187,
+    "line_start": 6180,
+    "line_end": 6197,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

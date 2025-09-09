@@ -1,0 +1,17 @@
+{
+  "id": "chunk_374",
+  "text": "pour les planchers-dalles (Fig.60-c), \n-  distribution concentree des cables \nsur appuis dans deux directions et ferraillage passif \ndans Ia partie centrale pour les planchers-dalles (Fig.60-d), \n-  distribution \nconcentree des cables sur appuis et repartie en travee dans deux directions \npour les planchers-dalles (Fig.60-e), \n-  distribution repartie \ndes cables dans deux directions pour les planchers-dalles (Fig.60-t). \nRemarque \nPour des cablages concentres dans une direction, sans cable dans !'autre (Fig.60-b), on \ndisposera des aciers passifs dans \ncette derniere direction pour transmettre les charges sur \nles bandes d'appui constituees par les zones ou sont concentrees les cables. \nPour des cablages concentres sur appuis, (Fig.60-d), le rectangle de dalle sans cable doit \netre calcule en flexion composee et ferraille comme une dalle encastree sur ses quatre cotes, \nen disposant des armatures passives en travee et sur appuis. Ces derniers sont representes",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 374,
+    "line_start": 13033,
+    "line_end": 13049,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

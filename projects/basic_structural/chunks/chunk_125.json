@@ -1,0 +1,17 @@
+{
+  "id": "chunk_125",
+  "text": "Circulaire: Diametre-##.### m';PHIP \n10340 PRINT USING'Armee \nde II# Phi II#';N6;SQR(4\"AIRA/P0'1000 \n10350 IF lMPR<2 THEN 10380 \n10360 LPRINT USING\"Section \nCircu!aire: Diametre-##.#I# m';PHIP \n10370 LPRINT USING'\nArmee de 1111 Phi IIII\";N6;SQR(4'AIRA/PO'IOOO \n10380 GOTO 10510 \n10390 IF 1MPR>2 THEN 10420 \n10400 PRINT:PRIN'I\"Trapezes':PRlN'I\"\n---\":PRIN'I\"No a   b h' \n10410 PRIN'I\" m   m m' \n404 \n10420 IF !MPR< 2 THEN 10450 \n10430 LPRINT:LPRINT\"Trapezes':LPRIN'I\"-\n-':LPRIN'I\"No a   b h' \n10440 LPR!Nr m   m m' \n!0450 Ul•O \n10460 FOR 1• 1 TO N7 \n10470 U1•U1+C(0 \n10480 IF !MPR< 3 THEN PRINT USING'#II 1111.1111111111.111111 II*.IIII*';I;A(I);B(l);C(l) \n10490 IF !MPR> 1 THEN LPRINT USING'IIII 1111.1111111111.111111 #II.IIII#';J;A(I);B(I);C(O \n10500 NEXT! \n10510 IF !MPR>2 THEN 10560 \n10520 PRINT \n10530 \nIF FORME>! THEN PRINT USING' Hauteur Totale •  ##.111111 m';Ul \n10540 PRINT \n10550 \nIF ENR>O THEN PRINT USING'Eruobage a I'Axe des Aciers •##.# cm\";ENR\"100 \n10560 \nIF IMPR<2 THEN 10610 \n10570 \nLPRINT",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 125,
+    "line_start": 4103,
+    "line_end": 4137,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

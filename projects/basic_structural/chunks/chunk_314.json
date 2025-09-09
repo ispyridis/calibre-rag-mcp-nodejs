@@ -1,0 +1,17 @@
+{
+  "id": "chunk_314",
+  "text": "drrectmns. \n4.6.1. Charges concentrees \nLargeur effective de calcul (BS 8110, art. 3.5.2.2) . \nLa Jargeur effective de Ia dalle sous charge concentree \nvaut : (Fig.27) \nbe= a + 2,4 x (1 -xI L) \nEXEMPLE: Charge concentree de 20 kN au quart de Ia portee de 4 m. (voir en 2.2.2 ci-\ndessus) \nx = L I 4 donne be = a + 0,45 L \na = 0,10 m, on trouve \nbe= 1,90 m \nMoment \ntotal= 15 kNm \nmoment par \nunite de largeur : \nM = \n15 I 1,9 = 7,89 kNm/m, \nvaleur superieure au 4,59 \nkNmfm \ntrouve par la methode elastique (Navier). \nFig. 27-BSI-Charge concentree sur dalle \n, ... \nl \nL \nJar eur effective \nL \n501 \n\n4.6.2. Dalles rectangulaires jlechies dans une direction \n(art. 3.5.2.4) \nDes valeurs forfaitaires des moments dispensent de l'etude des differentes combinaisons de \ncharges (Table 3.13 \nduBS 8110, transcrit ci-apres). \nTableau 6 \nMoment ultima et effort tranchant des dalles « sur 2 appuis ,, \nAppui \nPres milieu \nPremier \nMilieu \nAppui \ntravee \nappui \ntravee \nexterieur \nde rive \ninterieur interieure \ninterieur \nMoment",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 314,
+    "line_start": 10750,
+    "line_end": 10797,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

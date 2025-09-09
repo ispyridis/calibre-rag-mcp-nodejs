@@ -1,0 +1,17 @@
+{
+  "id": "chunk_545",
+  "text": ">·3 OK \n-{),16 \n0,10>-3 OK \n12,04> 4 OK \nLa contrainte moyenne PIS= 0,0740910,04 =  1,85 MPa < 2  MPa n'est pas verifiee, ce \nqui nous obligerait de disposer de 4 fils 05 au lieu de 3 05. \nCette condition n 'est pas justifiee de maniere explicite et no us semble trop severe. Le futur \nCPT-Plancher, \na mettre a jour avec le BAEL 91 (voire 1 'Eurocode 2), sera peut-etre moins \nexigeant sur \nce point. \nVerification \nen ELU (voir le BPEL 91 ou le chapitre XV de Ia reference [45] du chapitre 6 \nci-dessus). \nLa section de calcul est celle de Ia figure 9. \n.. \n520 \n.. \n'I \n'I \n$40 \n'I \nJ~ \n<LJ \n203,3 \n36,7 \nA \nFig. 9 -Section de calcul simplifiee en ELU \n3.4.1. La courbe contrainte-defonnation (aP'tp) \nde l'acier peut etre representee par lafonnule: \n(Jp \nEP = E pour <JP < 0,9 /peg I 'Yp = 0,9 X 1658 I 1,15 = 1 298 MPa \np \nou \n. (Jp ('Yp<Jp )5 \nEP = E + 100 -f. -0,9 pour crP > 1 298 MPa \np epg \navec: \n/peg= limite elastique garantie de l'acier = 1 658 MPa (voir tableau en debut d'exemple) \n'Yp = 1,15",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 545,
+    "line_start": 19402,
+    "line_end": 19441,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk_686",
+  "text": "gene par la presence de Ia partie de beton CSP qui n'etait soumis a aucune con-\ntrainte \nau debut du fluage. \nUne partie de I' effort de compression passe dans Ia partie de beton CSP par cisaillement le \nlong \nde Ia surface de reprise. A l'equilibre final, au bout d'un temps infini, Ia variation de \ndeformation doit etre Ia meme pour le beton de predalle et pour le beton CSP. \nComme les sections restent planes, \non doit avoir un diagrarnme de deformations tel qu'in-\ndique sur Ia figure 35. \nA partir des deux inconnues Ebla et Esla• on trouve deux equations d'equilibre: \n-  moments resistants des deux parties beton predalle et beton CSP = moment exterieur \n-  efforts \nresistants des deux parties beton predalle et beton CSP = effort de traction de \nl'acier. \nA partir de coefficients d'equivalence de longue duree = E I (1 + K~ \nsoit E\n1 \n= 11 393 Mpa, ~ = 10 721 MPa et Es = 200 000 MPa \ncontrainte \nbeton predalle: crbla = Ebla E\n1 \ncontrainte acier : \ncrsla = Esla Es \nfibre neutre : x\n1 \n= d\n1",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 686,
+    "line_start": 24274,
+    "line_end": 24301,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

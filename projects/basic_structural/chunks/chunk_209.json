@@ -1,0 +1,17 @@
+{
+  "id": "chunk_209",
+  "text": "2100 IF Ul>EMIN1 THEN EM1Nl•U1 \n2110 EMIN2•1.5\"(D(l)+D(4)):Ul•l.5\"(D(3)+D(2)) \n2120 \nIF Ul> EMIN2 THEN EM1N2•U1 \n2130 IF El•O THEN El•EMINl \n2140 IF E2· 0 THEN E2•EM1N2 \n2150 GOSUB 9980 'Verification El et E2 \n2160 IF NP· 2 AND DlC•O THEN DlC• El.D(2)A2/(D(1)A2+D(2)A2) \n2170 IF NP·3 THEN E3•SQR(E2.E2-E1.El/4) \n2180 IF NP• 3 AND DlC•O THEN DlC•E3.D(2)A2/(2.D(l)A2+D(2)A2) \n2190 ON NP GOTO 2200.2220.2250.2260 \n2200 E1•0:E2•0:AMIN•D(1)+.3:BMIN•AMIN \n2210 GOTO 2320 \n2220 AMIN•El +(D( 1)+0(2))/2+ .3 \n2230 BMIN• DP+.3 \n2240 \nGOTO 2320 \n2250 GOSUB 9400:GOTO 2400 ' Dimensions Semelle sur 3 Pieux \n2260 Ul•D(l)+D(2):U2• D(3)+D(4) \n2270 IF U2>U1 TiiEN Ul•U2 \n2280 AMIN-2·Ul+.3 \n2290 U1•D(l)+D(4):U2• D(2)+D(3) \n2300 IF U2>UI THEN Ul•U2 \n2310 BMIN·2•UJ ++.3 \n2320 IF PA+.2>AMIN THEN AMIN• PA+.2 \n2330 IF PB+.2>BMIN TiiEN BMIN·PB+.2 \n2340 IF A • O THEN A•AMIN \n2350 IF B·O THEN B• BMIN \n2360 GOSUB 10180 'Verification de A et B \n2370 AlRE·A·B \n2380 IF NP-1 THEN 2430 \n2390 IF NP•2 THEN H•(D(1)+D(2)):UB(l)=PB:UB(2)~UB(I):D•H-ENRA",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 209,
+    "line_start": 6873,
+    "line_end": 6904,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

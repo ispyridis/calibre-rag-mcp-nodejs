@@ -1,0 +1,17 @@
+{
+  "id": "chunk_237",
+  "text": "8230 \nFOR I• ! TO 10 \n8240 \nU1• Dl0(!)112\"PI/4\"7850\"XL(l):U2•U2+Ul \n8250 LPRINT USING\"  ####.II\";UI; :NEXT I \n8260 LPRINT:LPRINT:LPRINT USING\"Poids Total• 11#11###.11 kg\"·U2 \n8270 \nRETURN ' \n8280 REM------------\n8290 REM Sortie Metre \n8300 FOR IN• I TO KN·I \n8310 NSEM•NPI(!N) \n8320 VOLS•VOLS(IN) \n8330 \nAC!•AC!(!N) \n8340 COFS•COFS(IN) \n8350 \nIF VOLS>O THEN DENS·ACI/ VOLS \n8360 LPRINT USING\"\\ \\ \";NOM$(IN)::LPR1NT USINGo ## ## ###.#1111 #####.# ###.### \n##II.##\";NSEM;NP:VOLS;AC!;COFS;DENS \n8370 TNSEM•TNSEM+NSEM:TVOLS•TVOLS+ VOLS\"NSEM \n8380 \nTCOFS• TCOFS+COFS\"NSEM \n8390 TAC!• TACI+ACI\"NSEM \n454 \n8400 \nTPlEU• TPIEU+NP\"NSEM \n841\no NEXT IN \n8420 \nREM Total du Metre \n8430 LPRINT \n8440 \nLPLP~ ~~r:\"#~ll #II# 11##11.1111# IIIIIIU.IIIIIIIIII.IIIIII 111111.1111\" ;TNSEM;TP!EU;TVOLS;TACI;TCOFS;TACI/ \n8450 l<L<\" \nTVO~EM-O:TPIEU-O:TVOLS•O:TAC!•O:TCOFS•O \n8460\n0 \n~'\"\"'UB 6150 ' Tableau des Aciers par Diametre \n847 l;:lo.Jo> \n6480 RETURN \n8490 REMI-----------\n500 \nREM Repetition des Donnees • \n6 \n.",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 237,
+    "line_start": 7711,
+    "line_end": 7756,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

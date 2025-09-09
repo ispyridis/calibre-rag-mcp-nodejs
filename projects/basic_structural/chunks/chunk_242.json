@@ -1,0 +1,17 @@
+{
+  "id": "chunk_242",
+  "text": "REM--------------\n9330 REM Tableau des Longueurs de Barres \n9340 REM Donnees: Longueur L9, Diametre D9. Nombre N9. NSEM semelles \n9350 FOR 19• 1 TO 10 \n9360 \nIF D9•DIO(I9) THEN XL(I9)•XL(I9)+N9\"L9\"NSEM \n9370 NEXT 19 \n9380RETURN \n9390 \nREM----------\n9400 REM Cotes de Ia Semelle sur 3 Pieux \n9410 Dl•D(l):D2•0(2) \n9420 BETA•ATN(El/2/E3) \n9430 IF OJ •02 THEN GAMA•O:GOTO 9450 \n9440 GAMA • ATN(l /SQR((2\"E2/(0 l -02))A2-l)) \n9450 DELTAI•BETA-GAMA \n9460 XE• (Dl/2+DST)\"SIN(DELTA1) \n9470 \nYE•-{Dl/2+DST)\"COS(OELTA1) \n9480 ALPJ•TAN(DELTAJ) \n9490 BET! • YE-ALP l\"XE \n9500 XG•-DI/2-DST \n9510 YG•ALPl\"XG+BETI \n456 \n9520 \nXC•(EI/2-BETl)/ ALP! \n53\novC•El/2 \n~S40 XJ• D2/2+DST+E3 \n95\n50 YJ•El/2 \n9560 xa-XJ \n570 \nYB·ALPI\"XB+BETI \n~\n580 \npHJ•Pl/4-DELTAl/2:PHI5=PHI \n9590 \nALP2•-TAN(PHI) \n600 XK•-<Dl/2+DST)\"SIN(PHJ) \n~\n610 \nYK•-<Dl/2+DST)\"COS(PHJ) \n9620 ALP2•-TAN(PHI) \n9630 \nBET2•YK-ALP2\"XK \n964\n0 GQSUB 9920 \n9650 \nXF•X:YF•Y \n9\n66QXH•XG \n9670 YH• YK\"2-YF \n9680 \nwc-xc-xJ \n9\n690 WB•YJ-YB \n9700 A•SQR((XF-XB)A2+(YF-YB)A2) \n9710 Cl•2\"SQR((XF-XK)A2+(YF-YK)A2) \n9720",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 242,
+    "line_start": 7873,
+    "line_end": 7932,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

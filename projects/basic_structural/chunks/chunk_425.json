@@ -1,0 +1,17 @@
+{
+  "id": "chunk_425",
+  "text": "0.5 \n0.5 \n0.5 \n0.5 \n564 \n'  poteaux de rive non-identiques aux poteaux centraux \n'largeur poteau de rive gauche (voile) \n'  epaisseur du poteau \n'coefficient d'encastrement \nen tete du poteau superieur \n'coefficient d'encastrement en pied du poteau inferieur \n'  largeur poteau \nde rive droite \n'  epaisseur \ndu poteau \n'coefficient d'encastrement en tete du poteau superieur \n'coefficient d'encastrement \nen pied du poteau inferieur \n'  largeur poteaux centraux \n'  epaisseur \ndes poteaux \n'coefficient d'encastrement \nen tete des poteaux superieurs \n'coefficient.d'encastrement en pied des poteaux inferieurs \n3.2 \n3.2 \n0.25 \n0.23 \n5.25 \n0 \n1 \n5.4 \n1 \n7.625 \n2.5 \n25 \n1 \n500 \n2 \n2.75 \n1 \n'hauteur de l'etage superieur \n'  hauteur de I' etage inferiett£ \n• \nepaisseur totale de Ia dalle \n'  hauteur utile \nde Ia dalle \n'  Jargeur \nde Ia traverse \n'  pas \nde console \n'  travees \nde memes portees \n'portee \n'  charges permanentes identiques \n'  charges permanentes (non \nponderees en k:N/m\n2\n) \n'  charges variables \n'fc28 ' \n'  calcul des aciers demande",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 425,
+    "line_start": 14894,
+    "line_end": 14955,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

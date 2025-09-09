@@ -1,0 +1,17 @@
+{
+  "id": "chunk_651",
+  "text": "61.63 \n61.63 \n90 NK-2 · Nombre de Troncons de Calcul \n• Le cisaill· ement est Calcule sur 100% de Ia Hauteur (CM66) \n100 COFHT•1 . (0 65 CM66) \n110 COV•.65 ·Coefficient de Reduction du Cisaillement · en \n120 GAMA•l.l · Coeficient sur I'Acier (EC3) \nFlee \nhe \nsolt \nrnm \n-7.33 \n1/  382 \n52% \n-34.\n04 \n1/  282 \n71% \n-27.56 \n1/  305 \n66% \na CkN KN/ m et m) Coeff. \np2 a1 a2 \n16.00 0.000 2.800 1.500 \n0.56 0 .000 2.800 1.333 \n1.600 1.493 \n3.200 1.493 \n4.800 1.493 \n6.400 1.493 \n8.000 1.493 \n2.800 1.485 \n5.600 1.485 \n130 U3•1000:U4•10000:U6•1()(){)0()()!:U8•1E+08 \n140 \nCALL TEXTFONT(4):CALL TEXTS1ZE(9) , Propre au Macln~~ DATA\";IDON \n150 INPUT\"Voulez-Vous Entrer les Donnees: 1 • au Cl<IVler. 2   e \n160 GOSUB 260 ·Lecture des Profiles NormaliseS \n170 \nGOSUB 530 • Lecture des Donnees Generales \n180 GOSUB 710 ·Lecture Donnees des poutres \n190 GOSUB 1090 · Tetiere des Resultats . \n200 GOSUB 1190 · Calcul des Sollicitations et contramtes \n210 GOSUB 2230 ·Repetition des Donnees \n679 \n\n220 INPUT UU$ \n230END \n240RruM----------------------",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 651,
+    "line_start": 23117,
+    "line_end": 23164,
+    "has_formulas": true,
+    "has_tables": false
+  }
+}

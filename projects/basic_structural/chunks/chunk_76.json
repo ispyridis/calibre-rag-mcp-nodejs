@@ -1,0 +1,17 @@
+{
+  "id": "chunk_76",
+  "text": "0\n, \ndeformations (ELS) ou \ncontraintes (ELU) pour toute position de Ia fibre neutre X de -00 a + oo, \n= 3 pour le dessin de Ia courbe d'interaction (N, M), \n= 4 pour dessiner les abaques d'interaction pour n Gusqu'a 8) pourcenta-\n19° Ligne \n(si BAP=1) \n20° Ligne. \n(si Sortie= \n1,2 ou 3) \nges d'acier (dans ce cas il ne peut y avoir qu'un ou deux lits d'aciers). \nMg \n= moment (MNm) du aux seules charges permanentes. \nN,M, (Comb) \ncouples de sollicitations appliques (FIN = 0 0 ou 0 0 0) \nN = effort normal (MN) autre que Ia precontrainte, \nM \n=moment flechissant (MNm). \nComb (si \nBAP=let ELU=1) \n= 0 pour Ia situation d'execution, \n= 1 pour \nIa combinaison quasi permanente \n= \n2 pour Ia combinaison frequente \n= 3 pour la combinaison rare. \n21° Ligne. Enr \n(si Sortie=4) et Enr = enrobage (em) pour les abaques en section rectangulaire ou quel-\n(si Forme=2 \nou 3)conque. \n~~~ ~ . \n(si Sortie=4) et pour les aciers des sections rectangulaire ou quelconque de Ia sortie aba-\nques \n(si Forme=2 ou 3)n\n0",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 76,
+    "line_start": 2411,
+    "line_end": 2446,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

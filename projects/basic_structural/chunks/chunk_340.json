@@ -1,0 +1,17 @@
+{
+  "id": "chunk_340",
+  "text": "6.4.8. Exemple 8. Dalles avec ouvertures \nLa methode des lignes de rupture appliquee a ces dalles pennet de distinguer les systemes \nmecaniques les plus defavorables : \n-  par exemple pour une dalle 4 \nx 8 m, comportant une ouverture rectangulaire centree de \n1o~:m&e~~\n0\n1ar~r 2m, on ~uv§Wwn~ (Fig«~\n4 \n§· \n... \"''·\" \nFlg.44 -Daile rectangulalre \navec ouvertures \nde differentes dimensions. \n518 \n6.4.9. \nFlg.45 -Da/ie avec poutres de rive \npjfferent.S scbemas sont possibles. (Fig.46) \nBW \nOJJD \nFig.46 _ Ditterents scMmas de rupture \n1 h . (1) de Ia figure 46 Ie moment resistant m de Ia dalle: \n:~;:,•[ra::v:ca':s(c\n1 \n~mJ + \n3\n~~,]~ • \n8J.1. 3J.1.b a )j \nPuis avec le schema (2), le moment M de rup~u~e d'une poutre de longueur ~ : \nT R = 2 ( \nm a + 2 M )(2/ b ) = p a b /2 = TAd ou \nM \n= p a If/16-m a /2 \nLe mecanisme (3) est moins defavorable que le (2). \nLe cas (4) donne, avec TA = TR: \npal fb \nm--(3-2a\n2\n)aa-ama aveca=a \n-24 \n6.4.10. Exemple 10. Dalle. appuyees sur quatre cotes. \nUtilisation de tableau~(FJ.g.47)",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 340,
+    "line_start": 11979,
+    "line_end": 12020,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}

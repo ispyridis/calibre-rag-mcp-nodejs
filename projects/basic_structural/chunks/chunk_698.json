@@ -1,0 +1,17 @@
+{
+  "id": "chunk_698",
+  "text": "-  les effets du retrait en ELS \n-Ia deformation en ELS sous charges permanentes et d'exploitation, et retrait dans certains \ncas. \n9.1. Phase de construction-Resistance ELU a Ia flexion \nLa poutre metallique supporte seule, avec (ou plutot sans) etais, son poids propre, celui de \nla dalle et Ia charge d'ex:ploitation de chantier. Cette demiere peut etre prise egaJe au plus \ndefavorable \nde 0,50 kNim\n2 \nou de 1 kN par metre de largeur de dalle, situe a rni-portee. \nLe calcul des moments est a effectuer selon Ia resistance des materiaux:. Le moment resistant \nest calcule suivant I'Eurocode 3. La section est supposee plastifiee, si l'on satisfait des \nconditions particulieres relatives \na Ia minceur des parois (sections de classes I et 2 seule-\nment). Ainsi les contraintes \nsont egales a /y I \"fa dans toute Ia partie comprimee et -/y I 'Ya \ndans toute la partie tendue (Fig.38). \nb1 \n'I \nfh; \n-\n-   -\nr-\n-   -   --\nJ \n-/ \n-/ \n-\n..t:t. \n-\nv \nh \n.., \n~ \naxe neutre \n-   -\nv' \n~AireAa \nFa1 \n: I· \n-fy/Ya",
+  "metadata": {
+    "book_id": 34848,
+    "title": "BASIC-STRUCTURAL-Henry-Thonier-Tome-2",
+    "authors": "Unknown",
+    "project": "basic_structural",
+    "content_source": "ocr",
+    "content_length": 756676,
+    "chunk_index": 698,
+    "line_start": 24634,
+    "line_end": 24674,
+    "has_formulas": false,
+    "has_tables": false
+  }
+}
