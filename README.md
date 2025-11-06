@@ -2,6 +2,10 @@
 
 Enhanced Calibre MCP server with RAG (Retrieval-Augmented Generation) capabilities for project-based vector search and contextual conversations.
 
+<a href="https://glama.ai/mcp/servers/@ispyridis/calibre-rag-mcp-nodejs">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ispyridis/calibre-rag-mcp-nodejs/badge" alt="Calibre RAG Server MCP server" />
+</a>
+
 ## Features
 
 - **RAG-Enhanced Search**: Vector-based semantic search using FAISS and Transformers
